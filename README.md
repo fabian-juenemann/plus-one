@@ -2,7 +2,7 @@
 
 [Play +One](https://fabian-juenemann.github.io/plus-one/) · [Play locally](#play-locally) · [Add music](werkzeuge/YOUR-MUSIC.md) · [GitHub Pages](docs/PAGES.md) · [Credits](#credits) · [Deutsch](README.de.md)
 
-![Elise Indoor from the DJ booth](docs/elise-indoor.png)
+![Waterbridge from the DJ booth with English typing cues and a US keyboard](docs/waterbridge.png)
 
 **Learn to touch type while you DJ.** Start with your index fingers on F and J. As you learn the keyboard, you take your crew from a party behind a barn to the biggest dance floors in town. Each keystroke shapes the lighting. Finish a phrase to cue an effect or bring in the next record.
 
@@ -22,6 +22,8 @@ The game opens in English. Press **F2** to switch to German. Your browser rememb
 | **Free play** · for exploring | Press F, then Enter. Try any of the twelve rooms. Your story progress stays intact. |
 
 Preview both records before choosing one. **Esc** pauses and takes you back one step at a time. **F4** opens the credits and **F9** switches to softer lights.
+
+**3D graphics** defaults to Auto on a new device. It fits the full scene to your window and adjusts the rendering resolution to aim for 30 FPS. If you already chose a fixed resolution, select **Settings → 3D graphics → Auto** before entering a room.
 
 ## Play locally
 

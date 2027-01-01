@@ -80,6 +80,7 @@ function steuern(b,r){
    return vorher.call(this)
   }
   r.draht.visible=!!globalThis.elise3d?.netz
+  kandidat.netz.uniforms.feinPixel.value.set(1/p.width,1/p.height)
   r.netz.material=kandidat.netz
   p.mesh.material=kandidat.fern
   r.anzeige.feinlicht='direkt'

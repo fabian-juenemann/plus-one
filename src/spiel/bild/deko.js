@@ -22,10 +22,10 @@ const u = value => ({ value }), FELDER = ['farbe', 'seiten', 'tiefen', 'glut'], 
 const hole = async (p, art = 'json') => { const a = await fetch(p); if (!a.ok) throw Error(`${p}: ${a.status}`); return a[art]() }
 
 const ECKEN = `
-uniform vec4 kasten;uniform vec3 lage;uniform vec2 angel,schirm;
+uniform vec4 kasten;uniform vec3 lage;uniform vec2 angel;
 out vec2 at;
 // Alles hängt in einer Ebene quer zur Blickrichtung: eine Drehung um den Haken ist eine Drehung im Bild. lage: Kosinus, Sinus, Breite
-void main(){at=position.xy;vec2 p=mix(kasten.xy,kasten.zw,at)-angel;p.x*=lage.z;p=vec2(p.x*lage.x-p.y*lage.y,p.x*lage.y+p.y*lage.x)+angel;gl_Position=vec4(p.x/schirm.x*2.-1.,1.-p.y/schirm.y*2.,0.,1.);}`
+void main(){at=position.xy;vec2 p=mix(kasten.xy,kasten.zw,at)-angel;p.x*=lage.z;p=vec2(p.x*lage.x-p.y*lage.y,p.x*lage.y+p.y*lage.x)+angel;gl_Position=vec4(p.x/1920.*2.-1.,1.-p.y/1200.*2.,0.,1.);}`
 const METER = `
 uniform sampler2D saltGuide;uniform vec2 saltDepthRange,schirm;uniform mat4 saltProjection;
 float meter(vec2 uv){return min(saltDepthRange.y,saltDepthRange.x/max(dot(textureLod(saltGuide,uv,0.).rg,vec2(65280.,255.)/65535.),1.e-6));}
@@ -34,7 +34,7 @@ float tiefenwert(float m){float e=-min(m,saltDepthRange.y*.999);return .5-.5*(sa
 /** @param haken siehe Buehne.haken @param {{ordner?:string, lies:()=>object}} o lies: Schnittstelle des Mottos (kern/motto.js, z) */
 export function deko(haken, { ordner = location.pathname.startsWith('/spiel/') ? '/spiel/mottos/' : '/mottos/', lies = () => null } = {}) {
   const P = haken.plate.uniforms, W = haken.plate.weights, leer = new CompressedArrayTexture([{ data: new Uint8Array(16), width: 4, height: 4 }], 4, 4, 1, RGBA_BPTC_Format), grau = new DataTexture(new Uint8Array(1), 1, 1, RedFormat); leer.needsUpdate = grau.needsUpdate = true
-  const teilen = { ...haken.uniforms, saltGuide: P.saltGuide, saltDepthRange: P.saltDepthRange, saltProjection: P.saltProjection, saltEye: P.saltEye, saltRays: P.saltRays, schirm: u(new Vector2(haken.breite, haken.hoehe)), angel: u(new Vector2()), lage: u(new Vector3(1, 0, 1)),
+  const teilen = { ...haken.uniforms, saltGuide: P.saltGuide, saltDepthRange: P.saltDepthRange, saltProjection: P.saltProjection, saltEye: P.saltEye, saltRays: P.saltRays, schirm: u(haken.optik?.view ?? new Vector2(haken.breite, haken.hoehe)), angel: u(new Vector2()), lage: u(new Vector3(1, 0, 1)),
     licht: u(Array.from({ length: 6 }, () => new Vector3())), haengt: u(new Vector4(5, 1, 6, 0)), glut: u(new Vector4()), glimmen: u(1) }      // haengt: Tiefe, Spanne, Obergrenze der Glut; glut: rgb der Lämpchen, w Lauf der Welle
   const form = new BufferGeometry().setAttribute('position', new BufferAttribute(new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0]), 3)).setIndex([0, 1, 2, 2, 1, 3])
   const stoff = (name, uniforms, fragmentShader, mehr) => new ShaderMaterial({ name, glslVersion: GLSL3, transparent: true, side: 2, blending: CustomBlending, blendSrc: OneFactor, blendDst: OneMinusSrcAlphaFactor, uniforms, vertexShader: ECKEN, fragmentShader, ...mehr })

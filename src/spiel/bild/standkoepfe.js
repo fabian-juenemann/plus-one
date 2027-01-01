@@ -129,7 +129,7 @@ export class Standkoepfe {
     const vier = () => ({ value: Array.from({ length: 4 }, () => new Vector3()) })
     const U = this.U = {
       ...haken.uniforms, ort: vier(), ziel: vier(), linse: vier(),
-      frei: { value: new Vector4() }, bild: { value: [haken.breite, haken.hoehe] },
+      frei: { value: new Vector4() }, bild: { value: haken.optik?.view ?? [haken.breite, haken.hoehe] },
       raum: { value: new Vector3() }
     }
     const g = geraet()

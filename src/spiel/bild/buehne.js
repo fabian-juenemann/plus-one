@@ -1,3 +1,5 @@
+import { Bildautomatik } from './aufloesung.js'
+
 const anteil2168=(function wahl2326(suche){
  const p=new URLSearchParams(suche)
  const q=p.getAll('sonnenluft2326').concat(p.getAll('hof2168'))
@@ -840,12 +842,21 @@ export class Buehne {
   }
   /**
    * takt 60 oder 30: bei 30 zeichnet zeichne() nur jedes zweite Anzeigebild und gibt sonst false zurück.
-   * innen: Punkte in der Breite, mit denen gerechnet wird. Weniger als 1920 zieht das fertige Bild scharf auf die volle Größe hoch (Engine, EASU). Steht für die ganze Seite fest, nie im Raum umschalten. Die Tafel ist ein eigenes Bild und bleibt voll.
+   * innen: Punkte in der Breite, mit denen gerechnet wird. Weniger als 1920 zieht das fertige Bild scharf auf die volle Größe hoch (Engine, EASU). 'auto' regelt vor den Lichtdurchgängen nach. Die Tafel ist ein eigenes Bild und bleibt voll.
    * menschen: async (haken) => {mesh oder meshes, zeichne(zustand, zeit, dt), raum(raum)}. haken enthält Lichtbausteine, Uniforms und Kamera.
    */
   constructor({ canvas, takt = 60, ordner = '/spiel/raeume/', schriften = '/spiel/bild/schrift/', menschen = null, deko = null, glut = .10, korn = .032, laser = 2, innen = BREITE } = {}) {
     this.ordner = ordner; this._takt = new Bildtakt(takt); this._schriften = schriften; this._menschen = menschen; this._deko = deko; this._alt = 0; this.zeit = 0; this.nebelwacht = new Nebelwacht(); /** steigt mit jedem wirklich gezeichneten Bild um eins, danach taktet das Strobo */ this.nr = 0; this.raeume = new Map()
-    this.stage = new Stage({ canvas, adaptive: false, fps: 0, maxPixels: BREITE * HOEHE, width: BREITE, height: HOEHE, autoResize: false }); if (innen < BREITE) { this.stage.scaling = 'internal'; this.stage.budget.scale = innen / BREITE; this.stage.resize(BREITE, HOEHE, false) }
+    this.stage = new Stage({ canvas, adaptive: false, fps: 0, maxPixels: BREITE * HOEHE, width: BREITE, height: HOEHE, autoResize: false })
+    if (innen === 'auto') {
+      this.automatik = new Bildautomatik()
+      innen = this.automatik.breite
+    }
+    if (this.automatik || innen < BREITE) {
+      this.stage.scaling = 'internal'
+      this.stage.budget.scale = innen / BREITE
+      this.stage.resize(BREITE, HOEHE, false)
+    }
     this.innen = { breite: this.stage.dimensions.x || BREITE, hoehe: this.stage.dimensions.y || HOEHE }
     const { renderer, camera, scene } = this.stage; this.renderer = renderer; this.kamera = camera; this.szene = scene
     this.lichter = new MovingLights(); this.wacht = new FlashGuard({ columns: PLATE_MAP[0], rows: PLATE_MAP[1] }); this.auge = new PlateEye({ key: .029, strength: .3, min: .3, max: 4 }); this._laser = laser; this._einst = { glut, korn }; this.weissanteil = .1; this.kugelkraft = 2.2; this.kugelstrahlen = .4; this.tafelruhe = .5; this.neonarten = { rombus: 'projektion', housegarden: 'kreide', barn: 'kreide' }; this.streuanteil = { sonne: .7, lampen: .36 } // Feste Lampen leuchten im Dunst schwächer als gerechnet, sonst verschwinden die Strahlen und das Dunkel
@@ -943,6 +954,12 @@ export class Buehne {
       this.nahbild = this.anfaenge ? new Nahbild(this) : null
       this.szene.add(this.plate.mesh, this.funkeln.mesh, this.spiegel.mesh, this.neon.mesh, this.pult.mesh, this.staub, ...this.laser.map(l => l.mesh), ...this.feuer.meshes)
     } else { this.dunst.setHaze(d.dunst); this.dunst.setRoom?.(nebelraum(id)); this.plate.setPlate(d.plate) }
+    // A native first frame can become smaller later. Keep normalized UVs for the whole room.
+    if (this.automatik && this.plate._pixels) {
+      this.plate._pixels = false
+      delete this.plate._open.defines.SALT_PIXELS
+      this.plate._open.needsUpdate = true
+    }
     this.birnen?.ende()
     this.birnen = id === 'barn' ? birnen(this.plate) : null
     {const echt=this.plate._pixels;if(d.texturen.rollo)this.plate._pixels=true;try{haengeJalousien(d, this.plate, this.renderer)}finally{this.plate._pixels=echt}}raumFlaechen207(T207,this,d,projektor)
@@ -975,7 +992,7 @@ export class Buehne {
     if (erst) await this._waerme(d); else { this.menschen?.raum?.(d); this._farbe?.(id) }
     // Der verlassene Raum geht, was schon für später geladen ist, bleibt. Der Gang kommt mehrmals in der Nacht und bleibt auch.
     const alt = this._hier; this._hier = id; if (alt && alt !== id && alt !== 'gang') { const x = this.raeume.get(alt); if (x?.oben) { raeumeWeg(x.daten); this.raeume.delete(alt) } }
-    this.pruefe1304(d); this.stage.announceCut(6); return d
+    this.pruefe1304(d); this.stage.announceCut(6); this.automatik?.neuerRaum(); return d
   }
 
   /**
@@ -1044,20 +1061,38 @@ export class Buehne {
   get takt() { return this._takt.takt }
   set takt(t) { this._takt.takt = t }
 
+  _bildgroesse(breite) {
+    if (breite === this.innen.breite || this.stage.lost) return
+    this.stage.budget.scale = breite / BREITE
+    this.stage.resize(BREITE, HOEHE, false)
+    const { x, y } = this.stage.dimensions
+    this.innen.breite = this.plate.width = this.feuer.breite = x
+    this.innen.hoehe = this.plate.height = this.feuer.hoehe = y
+    this.halo?.bild.set(x, y)
+    this.neon.uniforms.schirm.value.set(x, y)
+    this.feuer.uniforms.schirm.value.set(x, y)
+    if (this.feuer.da) this.feuer.raum(this.raum, this.kamera)
+    this.decke?.haut?.update({ width: x, height: y })
+  }
+
   /** Einmal je Anzeigebild. Gibt false zurück, wenn bei 30 Bildern dieses ausgelassen wurde. */
   zeichne(zustand, jetzt = performance.now()) {
     if (!this.lens || !this._takt.dran(jetzt)) return false
+    const beginn = this.automatik ? performance.now() : 0
     const roh = this._alt ? Math.max(0, jetzt - this._alt) : 1000 / this.takt; this._alt = jetzt; const dt = Math.min(.1, roh / 1000); this.zeit += dt; this.nr++   // die Uhr darf auch einmal zurückspringen
-    for (const r of this.raeume.values()) if (r.daten && !r.oben && !r.daten._messfehler1304) { r.oben = hochladen(this.renderer, r.daten); break }
+    let laden = zustand.moment === 'uebergang'
+    for (const r of this.raeume.values()) if (r.daten && !r.oben && !r.daten._messfehler1304) { laden = true; r.oben = hochladen(this.renderer, r.daten); break }
     if (this.dunst?.gust) {
       let offen = zustand.moment === 'uebergang'
       if (!offen) for (const r of this.raeume.values()) if (!r.oben) { offen = true; break }
       this.dunst.rest = this.nebelwacht.bild(roh, this.takt, offen) // kommt der Rechner nicht mit, ruht die Nebelmaschine. Beim Laden und unterwegs zählt nichts
     }
+    if (this.automatik) this._bildgroesse(this.automatik.bild(jetzt, roh, this._takt.ruhe, laden))
     this._zustand(zustand, this.zeit, dt)
     // Auch im Dunkeln zeichnet der normale Gang das Pult.
     this.stage.draw(dt, roh)
     if (zustand.pixel && zustand.sanft === false) this.schutz.lauf('Pixelbild', () => this.pixelbild.zeichne(zustand.pixel)) // nur bei vollem Licht
+    if (this.automatik) this.automatik.cpu = performance.now() - beginn
     return true
   }
 
@@ -1137,7 +1172,7 @@ export class Buehne {
     // Nebelmaschine: Knopf, Luftstoß im Drop, Abzug
     if (this._sonnen.length > 1) { let q = this._sonnen[0]; for (const x of this._sonnen) if (x.platte >= 0 && (q.platte < 0 || w[3 * x.platte] > w[3 * q.platte])) q = x; this._sonnenGruppe = q.platte; this.staub.material.uniforms.dustGroup.value = q.dunst }
     for (let i = 0; i < this._nebelVon.length; i++) { const g = this._nebelVon[i]; if (g < 0) continue; const m = g === this._sonnenGruppe ? this.streuanteil.sonne*(this.raum.id==='rombus'?4/7:1) : this.streuanteil.lampen*streu424; for (let c = 0; c < 3; c++) W[3 * i + c] = w[3 * g + c] * m }
-    for (let i = 0; i < this.laser.length; i++) { const f = this.laser[i], q = z.laser?.[i]; if (!q) f.colour.set(0, 0, 0); else { f.colour.fromArray(q.farbe); f.position.fromArray(q.ort); f.direction.fromArray(q.ziel).sub(f.position); f.across.set(1, 0, 0); if (q.quer) f.across.fromArray(q.quer); f.spread = q.winkel } f.update(HOEHE) }
+    for (let i = 0; i < this.laser.length; i++) { const f = this.laser[i], q = z.laser?.[i]; if (!q) f.colour.set(0, 0, 0); else { f.colour.fromArray(q.farbe); f.position.fromArray(q.ort); f.direction.fromArray(q.ziel).sub(f.position); f.across.set(1, 0, 0); if (q.quer) f.across.fromArray(q.quer); f.spread = q.winkel } f.update(this.innen.hoehe) }
     const g = this._sonnenGruppe; this.staub.visible = g >= 0 && !!this.raum.dunst.layers && w[3 * g] > 1e-3
     if (this.staub.visible) { const s = 9 * Math.min(1, D.density * 3), U = this.staub.material.uniforms; U.dustLight.value.set(w[3 * g] * s, w[3 * g + 1] * s, w[3 * g + 2] * s); U.dustTime.value = zeit % 7200 }
     // W kommt bereits aus den gedimmten Gruppen. Zwischen zwei harten Blitzen bleibt auch der Dunst dunkel.

@@ -286,7 +286,7 @@ export function starte(eintritt) {
   tor.eingang2073 = eintritt?.eingang2073
   tor.wand2113=eintritt?.wand2113??new URLSearchParams(globalThis.location?.search).getAll('wand1978')
   tor.einlass1905 = eintritt?.einlass1905 ?? wahl1905(globalThis.location?.search)
-  if ([1920,1600,1440,1280].includes(eintritt?.werte?.bildbreite)) tor.menueBreite = eintritt.werte.bildbreite
+  if (['auto',1920,1600,1440,1280].includes(eintritt?.werte?.bildbreite)) tor.menueBreite = eintritt.werte.bildbreite
   tor.menuesprache ??= eintritt?.menuesprache ?? SPRACHE.id
   if (typeof eintritt?.ladefortschritt !== 'function') return tor.starte(lade)
   return beimLaden(eintritt.ladefortschritt, fort => tor.starte(t => einlass3104(t, wache => lade(t, fort, eintritt.grafik887, wache))))
@@ -740,7 +740,7 @@ async function lade(tor, fort, grafik887, wache3104) {
   }
   let buehne = null
   if (q.get('bild') !== '0') { const [{ Buehne }, { menschen }, { deko }] = await Promise.all([import('./bild/buehne.js'), import("../szene/publikumhand.mjs"), import('./bild/deko.js')]); tor.signal.throwIfAborted()
-    buehne = new Buehne({ ladeplan, deko: haken => deko(haken, { lies: () => mottos.z }), menschen: q.get('menschen') === '0' ? undefined : haken => menschen(haken, { filmEnde: tor.signal, fensterplatz, zweiterBarn, eigeneBoxen, vera, crewPlatz }), canvas: $('raum'), ordner: BILDER, schriften: '/bild/schrift/', takt: +(q.get('takt') ?? 30), innen: tor.menueBreite ?? sparbreite201(q,globalThis) ?? (q.has('innen') ? Math.max(640,Math.min(1920,+q.get('innen')||1600)) : ([1920,1600,1440,1280].includes(einstellungen.bildbreite) ? einstellungen.bildbreite : 1600)) }); Object.assign(buehne.auge, { strength: .40, brighter: 2.4, darker: 7 })
+    buehne = new Buehne({ ladeplan, deko: haken => deko(haken, { lies: () => mottos.z }), menschen: q.get('menschen') === '0' ? undefined : haken => menschen(haken, { filmEnde: tor.signal, fensterplatz, zweiterBarn, eigeneBoxen, vera, crewPlatz }), canvas: $('raum'), ordner: BILDER, schriften: '/bild/schrift/', takt: +(q.get('takt') ?? 30), innen: tor.menueBreite ?? sparbreite201(q,globalThis) ?? (q.has('innen') ? Math.max(640,Math.min(1920,+q.get('innen')||1600)) : ([1920,1600,1440,1280].includes(einstellungen.bildbreite) ? einstellungen.bildbreite : 'auto')) }); Object.assign(buehne.auge, { strength: .40, brighter: 2.4, darker: 7 })
     try {
       // Bei einem verspäteten Raum bleiben die Daten beim alten Bild.
       // Nach Esc keine Texturen mehr hochladen oder Leute einsetzen.
@@ -1741,18 +1741,18 @@ export async function traum433({ctx,signal,rahmen,status,teil,wort,griff,werte,k
  const saal433=async()=>{
   const [{Buehne},{menschen}]=await Promise.all([import('./bild/buehne.js'),import("../szene/publikumhand.mjs")])
   signal.throwIfAborted()
-  const basis824=[1280,1440,1600,1920].includes(werte.bildbreite)?werte.bildbreite:1600
+  const basis824=[1280,1440,1600,1920].includes(werte.bildbreite)?werte.bildbreite:'auto'
   last824=(function wahl824(basis,hash,w,h,dpr){
  if(hash!=='#traumlast824=0'&&hash!=='#traumlast824=1')return null
  const gueltig=[w,h,dpr].every(x=>Number.isFinite(x)&&x>0)
  const breite=gueltig?Math.ceil(Math.min(w,h*1.6)*dpr):null
  const innen=hash==='#traumlast824=1'&&breite!==null&&breite<=1280?1280:basis
  return {basis,breite,innen,wahl:hash.at(-1),aktiv:innen<basis}
-})(basis824,globalThis.location?.hash,globalThis.innerWidth,globalThis.innerHeight,globalThis.devicePixelRatio)
+})(basis824==='auto'?1600:basis824,globalThis.location?.hash,globalThis.innerWidth,globalThis.innerHeight,globalThis.devicePixelRatio)
   const innen=last824?.innen??basis824
-  status.bildbreite=String(innen)
   b=new Buehne({ladeplan:plan,menschen:h=>menschen(h,{filmEnde:signal}),
    canvas:rahmen.querySelector('#raum'),ordner:'/raeume/',schriften:'/bild/schrift/',takt:30,innen})
+  status.bildbreite=String(b.innen.breite)
   b.signal1304 = signal
   if(traum1459)b.traum1459=traum1459
   Object.assign(b.auge,{strength:.40,brighter:2.4,darker:7})

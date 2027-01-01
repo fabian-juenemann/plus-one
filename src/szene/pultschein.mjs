@@ -765,7 +765,7 @@ function kontaktschatten(haken, personen, uniforms) {
 export function licht(haken, personen=[]) {
   const feld=lichtfeld(haken)
   let id=haken.raum?.id
-  const uniforms={...haken.uniforms,...feld.uniform,elisePixel:u(new T.Vector2(1/haken.breite,1/haken.hoehe)),eliseSonden:u(feld.tex)}
+  const uniforms={...haken.uniforms,...feld.uniform,elisePixel:haken.optik?.uniforms?.pixel??u(new T.Vector2(1/haken.breite,1/haken.hoehe)),eliseSonden:u(feld.tex)}
   if(an1183)uniforms.kontur1183=u(0)
   if(an2094)uniforms.saum2094=u(0)
   if(an2351)uniforms.rand2351=u(new Float32Array(2))

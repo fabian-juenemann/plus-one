@@ -17,11 +17,11 @@ export { ANFANG, spielart } from './spielarten.js'
 const TAG = ['Freitag', 'Samstag', 'Sonntag', 'Montag']
 const zweistellig = n => String(n).padStart(2, '0')
 const uhr = h => { const m = Math.floor(((h % 24 + 24) % 24) * 60 + 1e-7); return zweistellig(Math.floor(m / 60)) + ':' + zweistellig(m % 60) }
-const werte = { laut: .55, raum: 1, koerper: .3, anlage: 'mitte', sanft: false, ohneLichter: false, ohneKombo: false, sprache: 'de', layout: 'de', bildbreite: 1600 }
+const werte = { laut: .55, raum: 1, koerper: .3, anlage: 'mitte', sanft: false, ohneLichter: false, ohneKombo: false, sprache: 'de', layout: 'de', bildbreite: 'auto' }
 const jaNein = [true, false]
 export const erlaubt = {
   laut: { min: .05, max: 1, schritt: .05 }, raum: { min: 0, max: 1 }, koerper: { min: 0, max: 1 },
-  anlage: ['mitte', 'nah', 'weit'], sanft: jaNein, ohneLichter: jaNein, ohneKombo: jaNein, sprache: ['de', 'en'], layout: ['de', 'us'], bildbreite: [1920,1600,1440,1280]
+  anlage: ['mitte', 'nah', 'weit'], sanft: jaNein, ohneLichter: jaNein, ohneKombo: jaNein, sprache: ['de', 'en'], layout: ['de', 'us'], bildbreite: ['auto', 1920, 1600, 1440, 1280]
 }
 const orte = raumliste().map(({ raum, name, adresse }) => ({ raum, name, adresse, ort: '/?ort=' + raum, endlos: '/?endlos=' + raum, takt: '/?takt=' + raum }))
 const abendwahl = abende()

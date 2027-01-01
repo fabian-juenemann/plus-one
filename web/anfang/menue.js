@@ -633,9 +633,7 @@ export class Menue {
       ]
       case 'einstellungen': return [
         z('licht', t('einstellungen.licht'), !s.lichtGewaehlt ? t('einstellungen.lichtWaehlen') : v.sanft ? t('einstellungen.lichtSanft') : t('einstellungen.lichtVoll')),
-        z('bildbreite', this.sprache === 'en' ? '3D graphics' : '3D-Bild',
-          (this.sprache === 'en' ? { 1920: 'Native', 1600: 'Standard', 1440: 'Compact', 1280: 'Low' }
-            : { 1920: 'Nativ', 1600: 'Standard', 1440: 'Kompakt', 1280: 'Sparsam' })[v.bildbreite] + ' · ' + v.bildbreite),
+        z('bildbreite', t('einstellungen.bildbreite'), t('einstellungen.bildbreite.' + v.bildbreite)),
         z('laut', t('einstellungen.laut'), prozentText(this._sprache, v.laut)),
         z('koerper', t('einstellungen.koerper'), prozentText(this._sprache, v.koerper)),
         z('raum', t('einstellungen.raum'), prozentText(this._sprache, v.raum)),

@@ -2,7 +2,7 @@
 
 [English](README.md) · [+One spielen](https://fabian-juenemann.github.io/plus-one/) · [Lokal spielen](#lokal-spielen) · [Eigene Musik](werkzeuge/EIGENE-MUSIK.md) · [GitHub Pages](docs/PAGES.de.md) · [Quellen](#quellen)
 
-![Elise Indoor aus der Perspektive am DJ-Pult](docs/elise-indoor.png)
+![Waterbridge vom DJ-Pult aus mit englischen Tipphinweisen und US-Tastatur](docs/waterbridge.png)
 
 **Lerne mit zehn Fingern zu tippen, während du auflegst.** Du spürst die kleinen Erhebungen auf F und J. Die Zeigefinger finden ihren Platz, ohne dass du nach unten schaust. Vor dir hebt Mina die Hand. Jetzt gehört dir das Pult.
 
@@ -20,6 +20,8 @@ Das Spiel startet beim ersten Besuch auf Englisch. Mit **F2** wechselst du zu De
 |---|---|
 | **Story-Modus** · empfohlen zum Lernen | Drücke Eingabe. Dein erster Anschlag im Traum ist F. Nach dem Aufwachen zeigt dir der Toncheck, wo die Finger liegen. Mit deiner Crew spielst du hinter der Scheune und erarbeitest dir die erste Einladung. |
 | **Freies Spiel** · zum Ausprobieren | Drücke F und dann Eingabe. Alle zwölf Räume sind offen. Dein Story-Stand bleibt erhalten. |
+
+Auf einem neuen Gerät ist **3D-Bild** auf **Auto** gestellt. Die Automatik passt die ganze Szene ins Fenster ein und regelt die Auflösung mit dem Ziel von 30 Bildern pro Sekunde. Eine feste Auflösung bleibt gespeichert. Unter **Einstellungen → 3D-Bild → Auto** kannst du vor dem nächsten Auftritt wechseln.
 
 Jeder richtige Anschlag bewegt das Licht. Das letzte Zeichen gibt den musikalischen Eingriff frei. Bei der Plattenwahl kannst du beide Vorschläge vorhören. Mit Esc pausierst du und gelangst schrittweise zurück. F2 wechselt die Sprache, F4 öffnet die Quellen und F9 schaltet auf sanftes Licht.
 

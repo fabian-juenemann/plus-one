@@ -37,7 +37,7 @@ export async function kopfbild(haken, ordner = 'licht/kopf/') {
 class Kopfbild {
   constructor(haken, D, t) {
     this.D = D; this.lage = Array.from({ length: N }, () => ({ s: 0, n: 0, neu: true })); const g = new InstancedBufferGeometry(); g.setAttribute('position', new BufferAttribute(new Float32Array([-1, -1, 0, 1, -1, 0, -1, 1, 0, 1, 1, 0]), 3)); g.setIndex([0, 1, 2, 2, 1, 3]); g.setAttribute('nr', new InstancedBufferAttribute(new Float32Array(N).map((_, i) => i), 1)); g.instanceCount = 0
-    this.U = { ...haken.uniforms, bogen: u(t), ort: u(Array.from({ length: N }, () => new Vector3())), stand: u(Array.from({ length: N }, () => new Vector2())), linse: u(Array.from({ length: N }, () => new Vector3())), hinten: u(new Vector3()), vorn: u(new Vector3()), frei: u(new Vector4(-1, -1, -1, -1)), schirm: u(new Vector2(haken.breite, haken.hoehe)), mass: u(1) }
+    this.U = { ...haken.uniforms, bogen: u(t), ort: u(Array.from({ length: N }, () => new Vector3())), stand: u(Array.from({ length: N }, () => new Vector2())), linse: u(Array.from({ length: N }, () => new Vector3())), hinten: u(new Vector3()), vorn: u(new Vector3()), frei: u(new Vector4(-1, -1, -1, -1)), schirm: u(haken.optik?.view ?? new Vector2(haken.breite, haken.hoehe)), mass: u(1) }
     this.mesh = new Mesh(g, new ShaderMaterial({ name: 'Bewegte Köpfe', glslVersion: GLSL3, transparent: true, depthWrite: false, depthTest: true, blending: CustomBlending, blendSrc: OneFactor, blendDst: OneMinusSrcAlphaFactor, uniforms: this.U, vertexShader: `
 in float nr;uniform vec3 ort[${N}],linse[${N}];uniform vec2 stand[${N}];uniform float mass;out vec2 at;flat out vec2 st;flat out vec3 glanz;out float meter;
 flat out vec3 glas;

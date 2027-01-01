@@ -109,6 +109,7 @@ export function projektor(b,d) {
         schirm.material=veil?this.zu:offen
         const gl=b.renderer, vorher=gl.getRenderTarget()
         try {
+          if(lichtfeld.width!==p.width||lichtfeld.height!==p.height)lichtfeld.setSize(p.width,p.height)
           gl.setRenderTarget(lichtfeld)
           gl.render(sammler,b.kamera)
         } finally {gl.setRenderTarget(vorher)}

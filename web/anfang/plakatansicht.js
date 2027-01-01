@@ -566,7 +566,7 @@ function standardKontext(m, u, texte, aktivEintrag, sichtbar, aktivRaum) {
 
   if (s === 'einstellungen') return ({
     licht: u.t('einstellungen.kontext.licht'),
-    bildbreite: u.sprache === 'en' ? 'Applies next time you start at the decks. Text on the board stays the same.' : 'Beim nächsten Start am Pult. Die Schrift auf der Tafel bleibt gleich.',
+    bildbreite: u.t(m.v?.bildbreite === 'auto' ? 'einstellungen.kontext.auto' : 'einstellungen.kontext.bildbreite'),
     laut: u.t('einstellungen.kontext.laut'),
     koerper: u.t('einstellungen.kontext.koerper'),
     raum: u.t('einstellungen.kontext.raum'),
