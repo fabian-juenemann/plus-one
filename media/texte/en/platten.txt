@@ -1,0 +1,30 @@
+raum: ueberall
+[ansage]
+Up next, <titel>.
+Here comes <name>.
+This one is called <titel>.
+I kept <titel> for you.
+Anyone up for <titel>?
+On the other deck, <titel>.
+I can hear <titel> coming in.
+Listen for the start of <titel>.
+One from <name>.
+Next up, a record by <name>.
+Make some room for <name>.
+Back to <name>.
+One more from <name>.
+A switch to <titel>.
+I have <titel> cued up.
+This is where <name> comes in.
+Another <takte> bars.
+Count <takte> bars with me.
+In <takte> bars we switch.
+Here we go at <bpm> bpm.
+Keeping it at <bpm> bpm.
+Right on <bpm> bpm.
+I have a long one for you.
+A change of pace on the other side.
+One in the headphones, one in the room.
+Let the next one sneak in.
+Listen for that second snare.
+I have been waiting to play this one.

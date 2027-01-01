@@ -1,0 +1,669 @@
+raum: ueberall
+[ankommen]
+all set
+lean in
+all ears
+let us in
+late set
+take a side
+find the line
+start here
+one at a time
+just in time
+the first beat
+slide in
+here we are
+
+[groove]
+needle lands
+endless
+less and less
+fade and land
+lean in a little
+a lead fades
+lead fades
+knees bend
+feel the {regler:fader}
+let the hiss fade
+add the {hihat:hats} last
+I see a {nicken:nod}
+find a lead
+{rille:needle} down
+left deck
+less {hall:tail}
+last dance
+set the level
+land the snare
+keep the {kick:kick}
+dial it in
+feel the {bass:bass}
+lift the line
+leave it in
+let that ring
+hear the hiss
+ride that {hihat:hat}
+hold the note
+take the lead
+a late snare
+{loop:hold} that hit
+fade to {dunkel:dark}
+turn the {regler:dial}
+send an {echo:echo}
+back in a beat
+let the {hall:tail} hang
+side to side
+heel and toe
+lose the {bass_weg:bass}
+is that a {klick:click}
+heads {nicken:nod}
+in and out
+one more {loop:loop}
+let the tape run
+one {klatschen:clap}
+let it {hall:ring}
+just the {melodie:keys}
+rest a hand
+{hihat:hats} on top
+ease it back
+just the two of us
+under the {kick:kick}
+draw it out
+shake the {boden:floor}
+turn it up a little
+drop the {kick_weg:drums}
+start on the one
+move a little closer
+make it {dumpf:soft}
+drop the {regler:fader}
+lift the {hoehen_da:highs}
+cut the {hoehen_weg:top}
+feel the {boden:floor}
+slow hand on the dial
+the needle finds the line
+hi hats first
+listen in the dark
+let the tail drift in the hall
+treat the last hit like the first
+it starts in the knees
+filter far left
+the rest falls in line
+let the snare rest
+all the air is in the hall
+
+[drop]
+all as one
+land and lean
+let it roll
+all hands up
+keep the line
+let that sing
+take it higher
+feel that {kick:kick}
+{hihat:hats} back in
+one beat at a time
+@weiter let it run
+@weiter land it
+@weiter and again
+@weiter keep that {kick:kick}
+@weiter let the {hihat:hats} in
+@weiter the {bass:bass} stays
+@weiter stay on the one
+@weiter another round
+@weiter follow the {bass:bass}
+@weiter a little {echo:echo}
+@weiter hear that {hall:tail}
+@weiter give me a {nicken:nod}
+@weiter keep it low
+@weiter all the way up
+@weiter into the next bar
+
+[aufbau Ease]
+ease in
+{jetzt:land}
+[aufbau Ready]
+all set
+{jetzt:fall}
+[aufbau Lead]
+take the lead
+{jetzt:hit}
+[aufbau Count]
+three
+two
+{jetzt:one}
+[aufbau Hands]
+{haende:hands} high
+{jetzt:jump}
+[aufbau Hold]
+hold still
+{jetzt:move}
+[aufbau Head]
+heads down
+{jetzt:lift}
+[aufbau Kick]
+save the {kick:kick}
+{jetzt:now}
+[aufbau Pitch]
+up a step
+{jetzt:down}
+[aufbau Stack]
+add the {hihat:hats}
+{jetzt:bass}
+[aufbau Space]
+room to breathe
+{jetzt:run}
+[aufbau Close]
+lean in close
+{jetzt:louder}
+[aufbau Turn]
+turn it round
+{jetzt:spin}
+[aufbau Beat]
+a beat to spare
+{jetzt:drop}
+
+[break Air]
+let it fade
+[break End]
+less bass
+[break Sand]
+a little hiss
+[break Tail]
+let the {hall:tail} die
+[break Room]
+hear the room
+[break Eyes]
+{augen_zu:eyes shut}
+[break Rest]
+one beat of {still:rest}
+[break Dark]
+in the {dunkel:dark}
+[break Hat]
+just the {hihat:hats}
+[break Hush]
+hold that breath
+[break Solo]
+one {stimme:voice}
+[break Bed]
+soft {melodie:keys}
+[break Airspace]
+air between notes
+[break Delay]
+one last {echo:echo}
+
+[uebergang Fade]
+fade
+{tausch:land}
+[uebergang Desk]
+all set
+{tausch:next}
+[uebergang Hand]
+left to {tausch:right}
+[uebergang Side]
+the other {tausch:side}
+[uebergang Down]
+needle {tausch:down}
+[uebergang Rise]
+bring it {tausch:in}
+[uebergang Hit]
+on the next {tausch:hit}
+[uebergang Sideways]
+slide it {tausch:over}
+[uebergang Change]
+time to {tausch:switch}
+[uebergang New]
+a new {tausch:kick}
+[uebergang In]
+let it {tausch:through}
+[uebergang Again]
+round we {tausch:go}
+[uebergang Link]
+join the {tausch:beats}
+[uebergang Step]
+one step {tausch:on}
+
+# Short cues on the first shared keys of both layouts.
+[uebergang Lead]
+a fresh {tausch:lead}
+[uebergang Lane]
+{tausch:fade}
+[uebergang Land]
+ease and {tausch:land}
+[uebergang Knees]
+{tausch:lean}
+[uebergang End]
+a fade {tausch:ends}
+[uebergang Drop]
+{rille:needle}
+and {tausch:land}
+[uebergang Link]
+send a {tausch:signal}
+[uebergang Left]
+fade {tausch:left}
+[uebergang Last]
+last {tausch:side}
+[uebergang Lift]
+hand it {tausch:in}
+[uebergang Catch]
+let it {tausch:slide}
+[uebergang Listen]
+listen
+hear the {tausch:shift}
+
+[aufbau Fall]
+let it
+{jetzt:fall}
+[aufbau Landing]
+{rille:needle}
+{jetzt:land}
+[aufbau Knees]
+feet still
+{jetzt:lean}
+[aufbau Fade]
+less and less
+{jetzt:fade}
+[aufbau Key]
+all ears
+{jetzt:lead}
+[aufbau Step]
+last hit
+{jetzt:lift}
+[aufbau Hush]
+hear that
+{jetzt:hiss}
+[aufbau Dance]
+stand still
+{jetzt:slide}
+
+[break Low]
+less {hall:space}
+[break Lead]
+one last lead
+[break Brake]
+ease in
+ease off
+[break Knees]
+knees and hands
+[break Falls]
+a little {rille:dust}
+[break Empty]
+an endless fade
+[break Dark]
+dim the desk
+[break Feet]
+rest the feet
+
+[drop]
+@weiter a fresh {rille:side}
+@weiter {loop:hold} the lead
+@weiter {regler:fade} it in
+@weiter {hihat:hats} and a lead
+@weiter {bass:bass} lands
+@weiter add a {klatschen:clap}
+@weiter raise those {haende:hands}
+@weiter let it {hall:fade}
+@weiter lift the {hoehen_da:hats}
+
+# Each pair stays together when the opening changes from one night to the next.
+[geschichte Pult 1]
+Jen sees a fan
+Jen {regler:leans}
+a {hoehen_da:lead} fades
+a {rille:needle} falls
+{blick:Jess} sees Jen
+Jen sees Jess
+Jen {nicken:kneels}
+a lead fell
+Jess lends a {hall:lead}
+Jen {loop:leads}
+
+[geschichte Pult 2]
+a desk fan
+a {regler:fan} fades
+a {hoehen_da:lead} lands
+a {rille:needle} lands
+{blick:Jess} leans
+Jess feels safe
+Jess {nicken:kneels}
+Jen lends a lead
+a {hall:fade} ends
+Jess {loop:leads}
+
+[geschichte Pult 3]
+the first set
+lift the {regler:fader}
+let the {hoehen_da:hats} in
+the {rille:needle} hits
+{blick:there} she is
+she heard it
+the first {nicken:tilt}
+then a little turn
+hear the {hall:tail}
+{loop:run} the hit
+
+[geschichte Pult 4]
+here it is
+hand at the {regler:desk}
+lift the {hoehen_da:hats}
+the {rille:needle} lands here
+Jess {blick:sees} it
+she is here
+she {nicken:lifts} her head
+then all hands
+let it hit the {hall:hall}
+let it {loop:ride}
+[ankommen]
+Jess leads.
+Jen lends a hand.
+I hear the first hit.
+The desk is lit.
+I take the left deck.
+The tape starts here.
+I like the air in here.
+I can hear us now.
+Send the first tune in.
+Leave the door ajar.
+
+[groove]
+Jess leans left.
+Jen feels safe.
+Jess kneels.
+Jen checks a loose jack.
+Jess lends Jen a lead.
+Jen sees a flash.
+A {rille:needle} lands.
+A {regler:fader} falls.
+A fan rattles.
+A lead fails.
+A desk fan dies.
+A fan spins.
+The desk shakes.
+The tape ends.
+The {rille:needle} lifts.
+The snare fades.
+The {hall:tail} ends.
+I lift a {regler:fader}.
+I feel a draft.
+I hide a lead.
+I shift a deck.
+I hit a snare.
+I hear the {hihat:hats}.
+It feels real.
+I like this side.
+I still hear it.
+I hear feet slide.
+I let the {hall:tail} fade.
+Let it sit here.
+Start the tape.
+Turn the {regler:dial} left.
+Let the air in.
+Take a short rest.
+raum: barn
+The tent shakes.
+raum: ueberall
+That heat fades.
+The feet fall in line.
+I take a little risk.
+I lift the {hoehen_da:highs}.
+I let the last hit land.
+I send a little {echo:echo}.
+The first hit is soft.
+I like a late snare.
+I test the left lead.
+We take turns.
+I start at the end.
+I listen for the handclap.
+The air rattles the lid.
+The left hand takes it.
+It starts in the feet.
+I hear the same hiss.
+A {klick:click} starts it all.
+Leave a little slack.
+The {rille:needle} hits dust.
+The tape runs fast.
+I slide the case shut.
+I hear the {kick:kick} in here.
+The first note is clear.
+The last hit rings.
+I hear a tune.
+I reach for a lead.
+I feel a heel lift.
+I hear a soft tune.
+The {melodie:flute} cuts in.
+I let the {kick:kick} run.
+I trust the drummer.
+I hold the {loop:note}.
+I trace the line.
+The hiss turns to rain.
+It sounds like a train.
+I catch a loose lead.
+The {regler:dial} is loose.
+Set it to three.
+The air feels cooler.
+I hide the rough cut.
+One ear is enough.
+I can hear the room.
+The clap comes late.
+I hear a late {klatschen:clap}.
+The tapping stops.
+I take off one shoe.
+The tape runs out.
+I cut the note short.
+The {hihat:hats} stay shut.
+The light is fading.
+Hold the chord there.
+That slide feels good.
+I hear a low hum.
+I take the long route.
+A light goes on.
+The {bass:bass} slips in.
+Take a step back.
+The tune rings a bell.
+A little air helps.
+I set the level low.
+The room warms up.
+I let the {bass:bass} breathe.
+I follow the rim shot.
+I catch a quiet breath.
+Let the mic cool down.
+I pull the plug on that buzz.
+The sound is clear now.
+I take the record out.
+I play the other side.
+One voice sings alone.
+The {hihat:hats} skip a beat.
+I hear the room sing.
+I let the tape roll.
+The old deck warms up.
+
+[danach zeile]
+It fits.
+I felt that.
+It sits right.
+That hit landed.
+It feels easy now.
+The hand knows the way.
+That one can stay.
+I can look up again.
+I almost missed that little smile.
+I think I can let go of the fader now.
+
+[danach gut]
+That felt right.
+It still fits.
+I like it here.
+I hear it too.
+We can stay here.
+I can feel the beat again.
+My hands did that on their own.
+That was the tricky bit.
+I forgot to check the time.
+
+[danach uebergang]
+It slid in.
+I felt the shift.
+It fits right in.
+That is the next one.
+They share a note.
+The new one is already in.
+Which one had the piano?
+They go in the same sleeve.
+I should keep those two together.
+I could hardly tell them apart.
+
+[danach drop]
+It hits.
+That is it.
+It landed.
+I felt it here.
+That one was for you.
+Both my feet left the floor.
+We landed on the same beat.
+Look at the front row now.
+The room just got bigger.
+I felt that one in my ribs.
+I heard you cheer before the kick.
+I thought the table might take off.
+
+[danach aufbau]
+I held it.
+That hit felt late.
+It held till the end.
+I let it rise.
+That took some nerve.
+The wait was worth it.
+One more beat would have been too much.
+I nearly let go too soon.
+I like that long climb.
+Even the drummer held back.
+I could hear you counting.
+The whole room took a breath.
+[aufbau Drop]
+Let the {kick:kick}
+{jetzt:fall}
+[aufbau Turntable]
+The {rille:needle} is set.
+Let it {jetzt:land}
+[aufbau Air]
+I need some air.
+Breathe {jetzt:in}
+[aufbau Silence]
+Can you hear it?
+That {jetzt:hiss}
+[aufbau Pulse]
+I feel it here.
+Feel it {jetzt:too}
+[aufbau Hand]
+Take my hand.
+Hold {jetzt:tight}
+[aufbau Cold]
+My hands are cold.
+Bring the {jetzt:heat}
+[aufbau Level]
+I turn the dial.
+Let it {jetzt:rise}
+[aufbau Wait]
+Wait for the {stimme:voice}.
+Let her {jetzt:sing}
+[aufbau Strap]
+Hold the case.
+I will {jetzt:lift}
+[aufbau Room]
+The floor is clear.
+Step {jetzt:in}
+[aufbau Flash]
+Close your eyes.
+Count to {jetzt:four}
+[aufbau Rail]
+Feet on the floor.
+Heads {jetzt:up}
+[aufbau CountIn]
+Listen for the bell.
+That is our {jetzt:cue}
+[aufbau First]
+I know this part.
+Here we {jetzt:go}
+[aufbau Rope]
+Pull it tight.
+Let it {jetzt:snap}
+
+[break Signal]
+I hear a signal.
+[break Tune]
+That tune is still here.
+[break Needle]
+I lift the needle.
+[break Hands]
+Let the hands rest.
+[break Deck]
+The deck is still.
+[break First]
+Take a little air.
+[break Silence]
+I listen for the hiss.
+[break EmptyRoom]
+Let the {hall:tail} ring.
+[break Snare]
+The snare falls silent.
+[break Seat]
+I sit for a beat.
+[break SignalLight]
+The red light is off.
+[break Last]
+Count the last few taps.
+[break Mute]
+I take the drums out.
+[break Notice]
+I hear the crowd now.
+[break Breath]
+I take a deep breath.
+[break Hush]
+All I hear is rain.
+
+[uebergang Cut]
+I cut to the {tausch:left}
+[uebergang Date]
+I know that {tausch:side}
+[uebergang First]
+I slide it {tausch:in}
+[uebergang Drum]
+Follow the {tausch:snare}
+[uebergang Note]
+Keep the high {tausch:note}
+[uebergang Hands]
+I change {tausch:hands}
+[uebergang Foot]
+Step to the {tausch:right}
+[uebergang Guest]
+It is your {tausch:turn}
+[uebergang Side]
+I take the other {tausch:deck}
+[uebergang Friend]
+Let me take it from {tausch:here}
+[uebergang Last]
+Slide into the next {tausch:bar}
+[uebergang Flick]
+I flick the {tausch:switch}
+[uebergang Keys]
+Let the keys take {tausch:over}
+[uebergang Needle]
+I lift the old {tausch:needle}
+
+[drop]
+I feel it land.
+The room leans in.
+I hear the {kick:kick} again.
+I hit the first beat.
+The {bass:bass} rolls back in.
+My feet are light.
+We made it.
+I hear you cheer.
+The last beat lands.
+I can see the front row.
+The whole floor shakes.
+My hands fly up.
+The lights come back.
+The snare hits twice.
+We all feel that one.
+The {melodie:horns} are back.
+The beat is ours.
+I can let go now.

@@ -1,0 +1,353 @@
+raum: kstreet
+
+[ankommen]
+Room for one more in the tunnel.
+The bass found its way in first.
+Meet me under the lanterns.
+The floorboards know these shoes.
+Give the {tuer:door} a good push.
+Leave your coat on the hook.
+Somebody found the light switch.
+The lamp on the left is mine.
+I can see the {mond:moon} from the decks.
+Duck under that wire.
+
+[groove]
+Settle in.
+This {rille:record} has one job.
+Knees bent.
+The bass leans into the turn.
+Hands off the EQ.
+The wood gives a little on every {kick:kick}.
+Let the hats lead.
+I can feel it in the rail.
+Just let it roll.
+The walls are sweating too.
+Drop the {bass_weg:bass}.
+Somebody at the back knows this one.
+
+Left ear free.
+The next tune is cued up.
+A gentle nudge.
+Let the {regler:fader} glide up.
+More {hihat:hats}, please.
+One ear on the mix and one on the door.
+Feel that shuffle?
+The piano comes in late.
+Just a hair slow.
+I like the dust on this one.
+Mind the {rille:needle}.
+My best records have the worst sleeves.
+
+Hear that {klick:click}?
+The latch keeps good time.
+Leave it ajar.
+That cold breeze has a name.
+Join me up here.
+I can tell who just opened the door.
+Let the {holz:wood} creak.
+One loose board in the mix.
+Follow the grain.
+Let the snare fall in.
+Down by the rail.
+The {boden:floor} is doing half the work.
+
+Light the {laternen_an:lanterns}.
+We meet under the {fisch:fish}.
+Look up a second.
+The rafters hum in tune.
+A low buzz in G.
+One lamp swings faster than the rest.
+See that {schluessel:key}?
+Two bars till the train.
+The sign says open.
+That cable hums in harmony.
+Fresh air at last.
+The end of the tunnel keeps moving.
+
+Send it back.
+That chord needs some {hall:room}.
+One soft tap.
+Set the snare a little late.
+Dance in the gaps.
+Keep the kick steady and let me drift.
+A {loop:loop} for luck.
+That note bends sideways.
+Let it breathe.
+Two steps to each chord.
+No rush at all.
+Send an {echo:answer} down the tunnel.
+
+Found the sleeve.
+I drew an X on the label.
+Tiny print again.
+A jazz cut on the flip.
+The paper is torn.
+I missed that tiny {stimme:voice} the first time.
+Feel the edge.
+That mark is my cue point.
+A {rille:crackle} first.
+This mix is older than me.
+Hold the {regler:dial}.
+That scratch comes round every two beats.
+
+Down to the floor.
+The kick is in my shoes.
+Easy on the turns.
+The bass knows a shortcut.
+One more {nicken:nod}.
+I can see your stamp in the dim light.
+The aisle is yours.
+Make way for the late shift.
+Save me a dance.
+A woolly hat in this heat?
+More {nebel:fog}, please.
+Give me a {klatschen:clap} from under the lamps.
+
+That lazy swing.
+Give the {melodie:keys} a little air.
+Ready for a lift?
+Ease the {hoehen_da:filter} open.
+Settle on the one.
+Hear that tiny skip in the house beat?
+Barely a whisper.
+The shaker sounds like sand.
+A soft snare roll.
+The low notes take turns.
+Cut the {kick_weg:drums}.
+Now you can hear the room next door.
+
+@0-45 Sun on the sill.
+@0-45 The {himmel:sky} is still wide awake.
+@55-80 Blue hour already.
+@55-80 The last light slips away.
+@60-100 Neon after dark.
+@60-100 I can mix by the light of that {mond:moon}.
+Hear that rattle?
+The roof is in on the joke.
+Lean on the {wand:wall}.
+The bass gets there first.
+A tune for two.
+This part sounds best in a doorway.
+
+Just past the beat.
+The {bass:bass} shakes the rafters.
+Give it a twist.
+Organ on the offbeat.
+Less on the left.
+Listen for the hush just before the one.
+A touch more swing.
+The {kugel:mirror ball} likes jazz.
+Let the hiss fade.
+The back row wants the dub.
+Stay for the {echo:echo}.
+I saved the warmest cut for this room.
+
+[drop]
+The whole tunnel leans in.
+There goes the light.
+That shook the {boden:boards}.
+We nearly lost a lantern.
+Now I can see the back row.
+Let it roll all the way to the back.
+I felt that through the booth.
+The bass made it round the bend.
+The floor just found another gear.
+The alley feels twice as wide.
+@weiter Send the next {kick:kick} under the arch.
+@weiter Keep the {hihat:hats} ticking.
+@weiter Take the {bass:bass} all the way to the door.
+@weiter Catch that little {loop:turn}.
+@weiter Let the {echo:echo} out first.
+@weiter More room for that {stimme:voice}.
+@weiter Nudge that {regler:fader} up.
+@weiter Get the {melodie:keys} back in.
+@weiter Let the last chord ring over the drums.
+@weiter Give the next bar to the dancers.
+
+[aufbau Hands on the fader]
+Hands on the {regler:fader}.
+Not yet.
+Still not yet.
+Fine. {jetzt:Drop}
+[kurz]
+{regler:Fader}.
+{jetzt:Drop}
+
+[aufbau Lamps]
+One lamp still moving.
+One more {jetzt:push}
+[kurz]
+One {jetzt:push}
+
+[aufbau Wood]
+Feel the boards.
+Test the spring.
+Now {jetzt:stamp}
+[kurz]
+{jetzt:Stamp}
+
+[aufbau Passage]
+Stand at the far end.
+I am sending you the {jetzt:bass}
+
+[aufbau Latch]
+Hear that little {klick:click} in the lock?
+{jetzt:All in}
+[kurz]
+{klick:Click}.
+{jetzt:All in}
+
+[aufbau Train]
+Listen to the wheels.
+Here comes the {jetzt:train}
+
+[aufbau Draft]
+A little fresh air.
+More.
+Door wide {jetzt:open}
+
+[aufbau Half]
+Just half a step.
+Lean in.
+And now {jetzt:land}
+[kurz]
+And {jetzt:land}
+
+[aufbau Borrow]
+Can I borrow your {bass_weg:bass}?
+Just for a moment.
+Take it {jetzt:back}
+[kurz]
+{bass_weg:Out}.
+{jetzt:Back}
+
+[aufbau End]
+At the bend.
+Past the shops.
+All the way {jetzt:home}
+
+[aufbau Headphones]
+One ear on you.
+One on the next beat.
+Now {jetzt:together}
+
+[aufbau Count]
+No need to count.
+Watch the hand on the mixer.
+One clean {jetzt:cut}
+
+[aufbau Spare]
+I saved this record.
+Just in case you stayed.
+{jetzt:Side one}
+
+[aufbau Outside]
+Close the {dumpf:filter}.
+Who is playing next door?
+Oh, {jetzt:just us}
+[kurz]
+{dumpf:Low}.
+{jetzt:Just us}
+
+[aufbau Gipfel Door]
+I can hear a key turning behind the last red lamp.
+The door opens just far enough for one hand.
+There is a record in it, still in the paper bag.
+I recognise the writing on it.
+{jetzt:Put it on}
+
+[aufbau Gipfel Wire]
+I thought that little lamp was wired to the mixer.
+All night it has kept perfect time with the kick.
+Then I felt the old boards shifting under my feet.
+You lot are making it {jetzt:swing}
+
+[break Door]
+Leave the latch alone.
+Let the door swing shut.
+
+[break Glow]
+Just one little lamp.
+
+[break Passage]
+The last {echo:echo} is still on its way.
+
+[break Wood]
+I can hear the {holz:boards} creaking.
+
+[break Thread]
+One low {melodie:note} under the whole room.
+
+[break Air]
+Someone opened a window.
+I can smell the rain.
+
+[break Rafter]
+There is a little light in the rafters.
+
+[break Sway]
+The lanterns are still moving.
+
+[break Just the chords]
+Just the {melodie:chords}.
+Nobody moves.
+
+[uebergang Door]
+Keep your foot against the door.
+Let the next one {tausch:in}
+
+[uebergang Shift]
+Two lamps, two decks.
+Time to switch {tausch:sides}
+
+[uebergang Turn]
+We hit the bend.
+Lean into the next {tausch:turn}
+
+[uebergang Latch]
+Wait for the {klick:click}.
+That is where we change {tausch:tracks}
+[kurz]
+{klick:Click}.
+{tausch:Tracks}
+
+[uebergang Lights]
+The new tune starts in the shadows.
+Take us past the last {tausch:lamp}
+
+[uebergang Arch]
+The old kick has a message for the new one.
+Pass it under the {tausch:arch}
+
+[uebergang Hiss]
+Hear the quiet bit between the two?
+Follow the hiss to the other {tausch:deck}
+
+[uebergang Echo]
+Listen to the end of this record.
+The last beat comes back as the {tausch:first}
+
+[uebergang Thread]
+Both records have the same piano.
+Pull the thin red {tausch:thread}
+
+[uebergang Lanterns]
+One light at the end of the tunnel.
+Take us {tausch:through}
+
+[ausklang]
+The last note is still in the wood.
+I can hear the latch from here.
+Save that step for the walk back.
+Leave a lamp on for the next DJ.
+
+[outfit]
+&muetze I could spot that mustard hat in any crowd.
+&faecher A black fan on the offbeat. Perfect.
+&brille Those narrow frames are a good look.
+&zopf The blue shirt goes beautifully with the braid.
+&grosser You dance best with your eyes shut.
+&finger Round glasses and a silver chain. Lovely.
+&muetze A woolly hat that can keep time.
+&faecher I like the way you hold that fan.

@@ -1,0 +1,6 @@
+{"raum":"waterbridge","name":"waterbridge","wirkungen":{"wasser":[0],"boot":[1],"hochbahn":[2],"scheiben":[3,4]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":40.3,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"wasser":{"rolle":"wirkung","klaenge":[0]},"boot":{"rolle":"wirkung","klaenge":[1]},"hochbahn":{"rolle":"wirkung","klaenge":[2]},"scheiben":{"rolle":"wirkung","klaenge":[3,4]}},"klaenge":[
+{"instrument":"wasser","rolle":"wirkung","wirkung":"wasser","name":"k_wasser_kai_1","start":0.101,"dauer":13.999646,"pegel":-1.04},
+{"instrument":"boot","rolle":"wirkung","wirkung":"boot","name":"k_boot_1","start":14.161,"dauer":12.999646,"pegel":-5.29},
+{"instrument":"hochbahn","rolle":"wirkung","wirkung":"hochbahn","name":"k_hochbahn_1","start":27.221,"dauer":11.999646,"pegel":-4.07},
+{"instrument":"scheiben","rolle":"wirkung","wirkung":"scheiben","name":"glass-rattle-01_1","start":39.281,"dauer":0.41,"pegel":-6.57},
+{"instrument":"scheiben","rolle":"wirkung","wirkung":"scheiben","name":"glass-rattle-02_1","start":39.741,"dauer":0.419312,"pegel":-6.71}]}

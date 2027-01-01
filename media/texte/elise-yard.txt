@@ -1,0 +1,435 @@
+raum: elise-yard
+
+[ankommen]
+Der Fluss ist gleich hinter mir, ihr müsst mir glauben.
+@tag Es ist noch hell, und ihr seid schon da.
+Türen weit auf.
+Die {bahn:Bahn} ist nah.
+Unter {laub:Laub}
+Die Luft hier.
+Es {wind:zieht} durch.
+Ich kenn das Rattern der {bahn:Bahn}
+Hier sieht man den Wind im {laub:Baum}
+Hier kann ich beim Auflegen das Wetter sehen.
+Das Rad hab ich gleich vorne angeschlossen.
+Ich würde mich unter die {laub:Kastanie} stellen.
+
+[groove]
+Die {laub:Kastanie} blüht rot und steht mitten im Weg.
+Mintgrün, Gelb, Rot, alles {wand:Blech}.
+Das {decke:Dach} ist durchsichtig, man sieht das Wetter kommen.
+Wenn es {regen:regnet}, klingt das Dach wie eine Hi-Hat.
+Wer oben am Geländer {nicken:nickt}, zählt auch als Tänzer.
+Um den {laub:Baum} herum ist immer Gegenverkehr.
+Da oben gießt jemand in aller Ruhe die {tropfen:Pflanzen}.
+{dumpf:Filter} zu, als stünde man hinterm Container.
++ Jetzt um die {hoehen_da:Ecke}.
+Kurz {still:nichts}, nur der Wind.
+Bei dieser {rille:Platte} steht jedes Mal die ganze Bank auf.
+Diese {rille:B-Seite} spiele ich nur draußen.
+Alles gut da {rufe:oben}?
++ Winken hätte gereicht.
+Neben dem Baum tanzen ein {kleid:Anzug} und eine Badehose.
+Da vorn {stampfen:tanzt} eine mit ihrer Mutter, und die führt.
+Vorn ist Schatten, falls das jemanden {laub:überzeugt}.
+Auf der Bank {nicken:nicken} vier im Gleichtakt.
+Da hinten {lachen:lacht} eine ganze Bank.
+Der mit dem {muetze:Hut} bewegt nur den Hut.
+Die {kick:Kick} läuft, und dahinten würfeln zwei.
+Einer trägt noch sein {kleid:Hemd} von der Arbeit.
+Dahinten erklärt einer den {laub:Baum}. Alle hören zu.
+@tag Drei Uhr nachmittags, und die Erste hat die {augen_zu:Augen} zu.
+@tag Die {sonne:Sonne} steht auf dem Mixer, ich drehe nach Gefühl.
+@tag Auf der {rille:Platte} liegt ein Fleck Sonne und dreht nicht mit.
+@tag Nachmittags klingt eine {kick:Kick} freundlicher.
+@tag Die Ersten haben noch nasse {haare:Haare} vom Baden.
+@tag Sonnencreme auf den {regler:Reglern}, das kriege ich nie wieder ab.
+@daemmerung Die Sonnenbrillen wandern hoch in die {haare:Haare}.
+@daemmerung Der {laub:Baum} wird schwarz, die Container leuchten noch.
+@morgengrauen Die ersten {voegel:Vögel} sind schneller als die Platte.
+Ich lehn mich an.
+Die {bahn:Bahn} zieht durch.
+Mein {glas:Glas} klirrt.
+So {nicken:nicken} wir.
+Wir {reden:reden} gleich.
+Der {wind:Wind} dreht.
+@tag {sonne:Sonne} am Pult.
+@daemmerung Ein Rest {gold:Gold}
+@morgengrauen Schon wieder Tag?
+Noch ein {echo:Echo} raus
+Ein {bass:Bass} im Freien
+Ganz sacht am {regler:Fader}
+Hier, der {loop:Schlag}
+Bis zum {laub:Baum} hin
+@tag Die {rille:Platte} im Licht.
+Hoch mit den {hihat:Becken}
+Den Filter {dumpf:zu}
++ Hör mal die {bahn:Bahn}
++ Wieder {hoehen_da:auf}
+Das {holz:Brett} spielt mit.
+Die {kick:Kick} am Stamm.
+Erst die {melodie:Orgel}
+Kühler {wind:Wind}
+Ist noch frei?
+Setz dich her.
+Die {bahn:Bahn} fährt.
+Die {holz:Diele} da.
+@tag Im Schatten.
+@daemmerung Noch warm.
+@morgengrauen Erste {voegel:Vögel}
+{bass:Bass} ins Holz
+Ich hör {wind:Wind}
+Helles {hihat:Blech}
+Weiter raus.
+Hier eine {kick:Kick}
+Ein {holz:Knacken}
+Heller {hall:Hall}
+Die {bahn:Bahn} einmal quer durchs Set.
+Ich spür, wie das {holz:Holz} nachgibt.
+Ein {faecher:Fächer} für zwei Reihen.
+Hinter dir ist noch Platz.
+Setz dich auf meine Jacke.
+@tag Ich geh dir aus der {sonne:Sonne}
+@tag Der Mixer wird warm.
+@nacht Das Licht im {laub:Laub} bleibt an.
+@nacht Das {blau:Blau} mal über den Hof.
+@morgengrauen Ich hör die {voegel:Vögel} wieder.
+Die {bahn:Bahn} in meinen Mix.
+Schatten für den {regler:Mixer}
+Ein Takt Luft unterm {bass:Bass}
+Die {kick:Kick} lass ich im Hof.
+Mal kurz an den {regler:Equalizer}
+Es {klick:klickt} am Mischpult.
+Im Freien hör ich das {rille:Knistern}
+Die {rille:Seite} kann ich blind.
+Ein Stück {hall:Hall} unter das Dach.
+Das {echo:Echo} geht über den Zaun.
+Der {bass:Bass} passt durch die Lücke.
+Vor der {kick:Kick} knackt das {holz:Holz}
+Die Höhen {hoehen_weg:weg} für die {bahn:Bahn}
+@tag Das {rille:Vinyl} braucht Schatten.
+@nacht Dem {bass:Bass} noch etwas {gold:Gold} geben.
+@morgengrauen Die {voegel:Vögel} mische ich mit.
+Im Kopfhörer fehlt der {wind:Wind}
+Das {rille:Knistern} hier ist von mir.
+Die {hihat:Becken} bleiben draußen.
+Wir treffen uns nachher einfach am {laub:Baum}
+Das {winken:Winken} von dir kam gerade noch bei mir an.
+Wo die {bahn:Bahn} vorbeifährt, wohnt ein Freund.
+Die da drüben {nicken:nicken} noch im Sitzen.
+@tag Ich stell mich so, dass die {rille:Platte} im Schatten ist.
+@nacht Noch warm, das {holz:Brett} unter der Hand.
+@daemmerung Eben war noch Nachmittag, da bin ich sicher.
+@morgengrauen Ich hab mein Licht am Rad angelassen.
+@morgengrauen Der {wind:Wind} geht jetzt durch das dünne Hemd.
+Ich würd gern hören, wie die {kick:Kick} klingt,
++ wenn man das Dach ein Stück beiseite schiebt.
+Ein bisschen {hall:Hall} zwischen die Container.
+Die {bahn:Bahn} läuft direkt durch die nächste {rille:Rille}
+@tag So warm war das Vinyl noch nie beim Auflegen.
+@daemmerung Den {bass:Bass} zieh ich mit dem Licht etwas tiefer.
+Das {holz:Holz} hier braucht die {kick:Kick} gar nicht.
+An der Stelle steht der {regler:Fader} sonst auf 5.
+Die {hihat:Becken} von der Platte und das {laub:Laub} da oben
++ krieg ich jetzt nur noch auseinander,
++ wenn ich für einen Moment die Höhen {hoehen_weg:rausnehme}
+Für dich leg ich die hier mal in voller Länge auf.
+Ich dreh die {rille:Platte} mit dem Etikett zu dir.
+Auf meinem ersten {regler:Mixer} war der Knopf rechts.
+Das {echo:Echo} von hier oben kriegst du drüben noch mit.
+
+# hands: finding
+[outfit]
+&faecher Der {faecher:Fächer} hilft.
+&bogen15b Schönes Rosa.
+&brille Darf ich die Brille leihen?
+&zopf Bei dem langen {haare:Zopf} denk ich an die K-Street.
+
+# hands: flying
+[aufbau Abend]
+@daemmerung Vom ersten Stück heute bis zu der da
+bin ich gerade mal zwei Schritte gegangen.
+Und schon ist es draußen wieder so viel
+{jetzt+dunkel:dunkler}
+
+# hands: first
+[aufbau Bahn]
+Auf die Schiene
+{jetzt+bahn:Bahn}
+
+# hands: finding
+[aufbau Bank]
+Für alle, die eben noch gesessen haben.
+{jetzt:Weiter}
+
+[aufbau Blech]
+Einer {klappern:klopft} ans Blech.
+Zwei klopfen mit.
+{jetzt:Der ganze Hof}
+[kurz]
+{klappern:Klopf}.
+{jetzt:Alle}
+
+# hands: first
+[aufbau Blech]
+Die Kante
+aus {jetzt:Blech}
+
+# hands: finding
+[aufbau Blätter]
+Nur das Laub hat nicht mitgemacht.
+Ein bisschen
+{jetzt+wind:Wind}
+
+# hands: finding
+[aufbau Dielen]
+Die Bretter hier haben noch Platz.
+Zum
+{jetzt:Tanzen}
+
+[aufbau Ein Blatt]
+Ein Blatt {laub:zittert}.
+Noch eins.
+Der ganze {jetzt:Baum}
+[kurz]
+{laub:Blatt}.
+{jetzt:Baum}
+
+[aufbau Gipfel Ganzer Hof]
+Die auf den Bänken stellen ihre Gläser {glas:ab}.
+Die auf der Treppe kommen runter.
+Die von der Bar kommen zurück.
+Die da oben halten sich am Geländer fest.
+Unterm Baum ist kein Platz mehr.
+{jetzt:Alle}
+[kurz]
+Glas {glas:ab}.
+{jetzt:Alle}
+
+# hands: flying
+[aufbau Gipfel Regen]
+Ich hab mich damals unter dieses Dach gestellt,
+weil ich auf dem Weg nach Hause in den Regen gekommen bin.
+Jetzt leg ich hier die Platte auf,
+die ich damals gesucht hab.
+{jetzt+regen:Regen}
+
+# hands: flying
+[aufbau Gipfel Wind]
+Das war ein weiter Weg von deiner Bank bis ans Pult.
+Den Titel von der Platte hast du mir ins Ohr gesagt
+und ich hab kein Wort verstanden.
+Jetzt spiel ich auf gut Glück
+{jetzt:diese}
+
+# hands: first
+[aufbau Hof]
+Unter den Baum
+{jetzt:Alle}
+
+# hands: flowing
+[aufbau Laub]
+Ich nehm den Bass {bass_weg:raus}
+Ich will wissen, was da oben raschelt.
+Das Becken?
+Doch das {jetzt+laub:Laub}
+[kurz]
+{bass_weg:Weg}
+{jetzt+laub:Laub}
+
+# hands: first
+[aufbau Luft]
+Am liebsten
+{jetzt:draußen}
+
+# hands: flowing
+[aufbau Mittenrein]
+Wo steckt der Bass, wenn man ihn {bass_weg:wegnimmt}
+Bei euch da oben?
+Bei dir?
+Wieder mitten
+{jetzt:rein}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Rein}
+
+# hands: flying
+[aufbau Schatten]
+@tag Ich hab die Platte eben noch in den Schatten gelegt,
+jetzt kann ich die Schrift auf dem Etikett
+kaum noch erkennen.
+Ein Fleck
+{jetzt+sonne:Sonne}
+
+# hands: finding
+[aufbau Stamm]
+Auf der anderen Seite vom Baum.
+Da auch
+{jetzt:Bass}
+
+[aufbau Tropfen]
+Ein {tropfen:Tropfen} aufs Dach.
+Zwei.
+Zehn.
+{jetzt:Wolkenbruch}
+[kurz]
+{tropfen:Tropft}.
+{jetzt:Guss}
+
+# hands: flowing
+[aufbau Umweg]
+Ich schick den Schlag einmal als {echo:Echo}
+an den Containern vorbei
+und um die Kastanie
+{jetzt:herum}
+[kurz]
+{echo:Echo}
+{jetzt:Herum}
+
+# hands: flowing
+[aufbau Weg]
+Von der Bahn hierher
+hab ich die Platte immer im Kopf gehabt.
+Aber nur bis zu dieser Stelle.
+{jetzt:Weiter}
+
+# hands: flowing
+[aufbau Wetter]
+Wenn das Dach hier so gut klingt,
+warum steht es eigentlich nicht mit auf der Platte?
+Jetzt mal
+{jetzt+regen:Regen}
+
+# hands: finding
+[aufbau Zugabe]
+Eine für den ganzen Nachmittag.
+Eine
+{jetzt:lange}
+
+# hands: first
+[break Bahn]
+Eine {bahn:Bahn} noch.
+
+# hands: flowing
+[break Bank]
+Ich hör euch bis zur Bank.
+
+[break Blüte]
+Eine {laub:Blüte} fällt.
+Sehr langsam.
+[kurz]
+{laub:Blüte}.
+Fällt.
+
+# hands: first
+[break Hof]
+Es {laub:raschelt} noch.
+
+# hands: flying
+[break Holz]
+Vom Baum bis hier ein leises {holz:Knacken}
+
+# hands: flying
+[break Kälte]
+@morgengrauen Den {wind:Wind} merk ich jetzt auch hinterm Pult.
+
+# hands: finding
+[break Platz]
+Am Rand vom Hof.
+
+# hands: flowing
+[break Schatten]
+@tag Der {regler:Fader} steht im Schatten.
+
+# hands: flying
+[break Schlag]
+Heute hört man zwischen zwei Schlägen die {bahn:Bahn}
+
+# hands: finding
+[break Schritt]
+Ein {holz:Knacks} vom Brett.
+
+# hands: flowing
+[break Takt]
+Ein Takt für den {wind:Wind}
+
+[drop]
+Zwei Stockwerke springen gleichzeitig.
+@urteil Das Blech scheppert, genau so muss das.
+Die da oben springen so, dass es unten staubt.
+Laufen lassen, da braucht es mich gerade nicht.
+Da hinten stellt einer sein Glas weg und rennt los.
+@tag Ich sehe nur Zähne und Sonnenbrillen.
+Auch auf Holz.
+Einmal im Freien.
+Gute Seite.
+Reicht bis oben.
+Bleibt im Hof.
+Da hinten.
+Geht weit.
+Immer noch.
+Hier draußen.
+Ich würde mich dazusetzen.
+Die hier klingt nach Sommer.
+Zum Sitzen ist noch Zeit.
+@tag An der Stelle war ich eben noch im Schatten.
+Die hab ich letztes Jahr schon hier gespielt.
+Vom Baum aus würd ich die jetzt gern hören.
+Die nehme ich nachher mit nach drinnen.
+@nacht Unter der Kastanie hätten wir sie auch gehört.
+
+# hands: flying
+[uebergang Baum]
+Zwischen den beiden ist so viel Platz,
+da passt noch der halbe Hof rein.
+Komm mit {tausch:rüber}
+
+# hands: finding
+[uebergang Dazusetzen]
+Die Bank ist lang.
+Eine passt noch {tausch:dazu}
+
+[uebergang Der Reihe nach]
+Ganz langsam kommt die nächste unter die erste.
+Erst die Höhen, dann die Mitten, und zum Schluss der {tausch:Bass}
+
+# hands: flying
+[uebergang Draußen]
+Die hier spiel ich nur draußen.
+Die nächste wollte ich mir eigentlich für drinnen {tausch:aufheben}
+
+# hands: flowing
+[uebergang Laut]
+Den Bass von der alten leiser.
+Den von der neuen langsam {tausch:rein}
+
+# hands: flying
+[uebergang Nacht]
+@daemmerung Den ganzen Nachmittag hab ich mir die hier aufgehoben.
+Die erste für heute Abend.
+Komm {tausch:dazu}
+
+# hands: flowing
+[uebergang Oben]
+Über den Bass von der hier
+leg ich die andere schon {tausch:drüber}
+
+# hands: flying
+[uebergang Setzen]
+Auf die erste Seite hatte ich die zweite gelegt.
+Jetzt dreh ich den ganzen Stapel {tausch:um}
+
+# hands: flowing
+[uebergang Sonnig]
+@tag Eine Seite war in der Sonne.
+Die aus dem Schatten ist {tausch:dran}
+
+# hands: flowing
+[uebergang Uhr]
+Die erste ist noch nicht fertig.
+Die andere kann schon {tausch:rein}
+
+# hands: finding
+[uebergang Wiese]
+Die erste darf noch spielen.
+Die nächste kommt {tausch:dazu}

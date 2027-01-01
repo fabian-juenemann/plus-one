@@ -1,0 +1,34 @@
+[übergabe]
+< You taking over? Good.
+~ 2
+< Pale letters play themselves.
+~ 2
+< Type the letter above the bright line.
+~ 3
+= Feel the bass
+< There you go.
+~ 2
+< As you get the hang of it, you type more.
+~ 3
+< Watch the deck. Your next finger lights up.
+~ 3
+
+[übergabe kurz]
+< You taking over? Good.
+~ 2
+< Pale letters play themselves.
+~ 2
+< Type the letter above the bright line.
+~ 3
+= Feel the bass
+< You got it. Open the gate.
+~ 2
+
+[zum ersten mal]
+taste neu: New key. See which finger lights up.
+finger kommt wieder: This finger here.
+finger geht weg: You know this one.
+takt: One key per beat.
+wort wirkt: Type it to make it happen.
+aufbau: The last word drops the bass.
+übergang: The last word brings in the next record.

@@ -1,0 +1,9 @@
+{"raum":"rombus","name":"rombus","wirkungen":{"stahl":[0,1,2,3],"blech":[4,5,6,7]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":13.308,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"stahl":{"rolle":"wirkung","klaenge":[0,1,2,3]},"blech":{"rolle":"wirkung","klaenge":[4,5,6,7]}},"klaenge":[
+{"instrument":"stahl","rolle":"wirkung","wirkung":"stahl","name":"a_metall_a_1","start":0.101,"dauer":2.7,"pegel":-5.96},
+{"instrument":"stahl","rolle":"wirkung","wirkung":"stahl","name":"a_metall_b_2","start":2.861,"dauer":2.75,"pegel":-7.98},
+{"instrument":"stahl","rolle":"wirkung","wirkung":"stahl","name":"a_metall_c_3","start":5.661,"dauer":2.75,"pegel":-7.42},
+{"instrument":"stahl","rolle":"wirkung","wirkung":"stahl","name":"a_metall_d_4","start":8.461,"dauer":2.75,"pegel":-7.01},
+{"instrument":"blech","rolle":"wirkung","wirkung":"blech","name":"metal-sheet-01_1","start":11.261,"dauer":0.512167,"pegel":-6.88},
+{"instrument":"blech","rolle":"wirkung","wirkung":"blech","name":"metal-sheet-02_1","start":11.821,"dauer":0.52,"pegel":-5.68},
+{"instrument":"blech","rolle":"wirkung","wirkung":"blech","name":"tool-rattle-02_1","start":12.401,"dauer":0.5465,"pegel":-2.2},
+{"instrument":"blech","rolle":"wirkung","wirkung":"blech","name":"metal-light_1","start":13.001,"dauer":0.167083,"pegel":2.79}]}

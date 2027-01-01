@@ -1,0 +1,10 @@
+{"raum":"trezor","name":"trezor","wirkungen":{"tropfen":[0,1,2,3,4],"gitter":[5,6],"schluessel":[7,8]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":13.059,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"tropfen":{"rolle":"wirkung","klaenge":[0,1,2,3,4]},"gitter":{"rolle":"wirkung","klaenge":[5,6]},"schluessel":{"rolle":"wirkung","klaenge":[7,8]}},"klaenge":[
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_a_1","start":0.101,"dauer":1.75,"pegel":-8.54},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_b_2","start":1.901,"dauer":0.85,"pegel":-5.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_c_3","start":2.801,"dauer":0.95,"pegel":-4.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_d_4","start":3.801,"dauer":1.35,"pegel":-5.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_e_5","start":5.201,"dauer":0.849979,"pegel":-4.7},
+{"instrument":"gitter","rolle":"wirkung","wirkung":"gitter","name":"k_gitter_1","start":6.101,"dauer":2.562,"pegel":-4.81},
+{"instrument":"gitter","rolle":"wirkung","wirkung":"gitter","name":"k_gitter_2","start":8.721,"dauer":3.352,"pegel":-3.77},
+{"instrument":"schluessel","rolle":"wirkung","wirkung":"schluessel","name":"keys-rattle_1","start":12.121,"dauer":0.447562,"pegel":-3.95},
+{"instrument":"schluessel","rolle":"wirkung","wirkung":"schluessel","name":"keys-jingle_1","start":12.621,"dauer":0.297896,"pegel":-1.71}]}

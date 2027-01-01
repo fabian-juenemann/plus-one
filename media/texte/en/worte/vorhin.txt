@@ -1,0 +1,9 @@
+frage: That record marked <wort>. What was it called?
+frage: Remember the one marked <wort>? What was the title?
+frage-ohne: What was the name of that track you picked?
+frage-ohne: That record from earlier. What was it called?
+richtig: That is the one. Thanks!
+richtig: Yes! I have been looking for that one.
+richtig: I knew you would remember.
+zeigen: <titel>. I can barely hear myself in here.
+zeigen: <titel>. It is on the list at the end.

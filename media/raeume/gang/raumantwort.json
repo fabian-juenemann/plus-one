@@ -1,0 +1,167 @@
+{
+ "raum": "gang",
+ "name": "Gang zwischen den Floors, Tuer zu",
+ "datei": "raumantwort.wav",
+ "abtastrate": 48000,
+ "kanaele": [
+  "L zu links",
+  "L zu rechts",
+  "R zu links",
+  "R zu rechts"
+ ],
+ "laenge_s": 0.621,
+ "trennung_hz": 110.0,
+ "bass_verzoegerung_ms": 2.5,
+ "bass_db": -4,
+ "pegel_db": -5.6,
+ "lautheit_ziel_lu": -10,
+ "raum_ab_ms": 6.5,
+ "crowd": {
+  "datei": "crowd.wav",
+  "laenge_s": 0.395,
+  "links_rechts_grad": [
+   -15,
+   15
+  ]
+ },
+ "engine": {
+  "name": "Gang zwischen den Floors, Tuer zu",
+  "impulse": "raumantwort.wav",
+  "level": -5.6,
+  "bass": -4,
+  "split": 0.0065,
+  "crowd": {
+   "impulse": "crowd.wav",
+   "level": 0
+  }
+ },
+ "kennwerte": {
+  "nachhall_geschaetzt_s": {
+   "125": 1.81,
+   "250": 1.67,
+   "500": 1.44,
+   "1000": 1.21,
+   "2000": 1.01,
+   "4000": 0.79,
+   "8000": 0.57
+  },
+  "nachhall_s": {
+   "250": 0.86,
+   "500": 0.82,
+   "1000": 0.74,
+   "2000": 0.6,
+   "4000": 0.5
+  },
+  "direkt_zu_raum_db": -6.5,
+  "c50_db": 2.6,
+  "c80_db": 5.6,
+  "frueh_5_80ms_zu_direkt_db": 5.3,
+  "iacc_mitte_frueh": 0.32,
+  "iacc_seite_frueh": 0.27,
+  "iacc_spaet": 0.14,
+  "bass": {
+   "tiefster_einbruch_db": -4.9,
+   "hoechste_spitze_db": 2.5,
+   "nachklang_ab_60ms_db": -15.3
+  },
+  "musik": {
+   "lautheit_aenderung_lu": -4.4,
+   "lautheit_streuung_lu": 1.05,
+   "verfaerbung_groesste_db": 1.8,
+   "verfaerbung_bei_hz": 125,
+   "verfaerbung_mittel_db": 0.6,
+   "verfaerbung_je_terz": {
+    "31": 0.2,
+    "39": 0.1,
+    "50": 0.3,
+    "62": 0.5,
+    "79": 0.9,
+    "99": 1.7,
+    "125": -1.8,
+    "157": -0.5,
+    "198": -0.4,
+    "250": -0.3,
+    "315": 0.6,
+    "397": 0.4,
+    "500": -0.7,
+    "630": 0.4,
+    "794": 0.9
+   },
+   "seite_vorher": {
+    "bass": 0.1,
+    "tiefmitten": 8.1,
+    "mitten": 25.1,
+    "hoehen": 29.6
+   },
+   "seite_nachher": {
+    "bass": 0.0,
+    "tiefmitten": 8.3,
+    "mitten": 41.2,
+    "hoehen": 18.7
+   },
+   "iacc_vorher": 0.49,
+   "iacc_nachher": 0.32,
+   "spitze_aenderung_db": -3.5,
+   "spitze_groesste_db": -1.2,
+   "crest_musik_aenderung_db": 0.7,
+   "kick_crest_vorher_db": 13.8,
+   "kick_crest_nachher_db": 15.4,
+   "kick_bass_crest_aenderung_db": 0.3
+  }
+ },
+ "annahmen": {
+  "masse": [
+   2.4,
+   16,
+   2.8
+  ],
+  "ohr": [
+   1.3499999999999999,
+   8.5,
+   1.7
+  ],
+  "flaechen": {
+   "links": "ziegel",
+   "rechts": "ziegel",
+   "vorn": "tueren",
+   "hinten": "tueren",
+   "boden": {
+    "beton": 0.85,
+    "crowd": 0.15
+   },
+   "decke": "putz"
+  },
+  "boxen": [
+   {
+    "ort": [
+     0.85,
+     15.9,
+     1.4
+    ],
+    "kanal": "L",
+    "rund": true
+   },
+   {
+    "ort": [
+     1.8499999999999999,
+     15.9,
+     1.4
+    ],
+    "kanal": "R",
+    "rund": true
+   }
+  ],
+  "raum_db": 0,
+  "nachhall": 0.6,
+  "versatz": 0.15,
+  "ziel_db": {
+   "110": 0,
+   "250": -8,
+   "500": -17,
+   "1000": -27,
+   "2000": -36,
+   "4000": -46,
+   "16000": -60
+  }
+ }
+}

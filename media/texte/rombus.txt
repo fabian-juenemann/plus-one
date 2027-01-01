@@ -1,0 +1,580 @@
+raum: rombus
+
+[ankommen]
+{wand:Beton}. Endlich.
+Hochschauen. Da hört es nicht auf.
+Leg die Hand auf den {wand:Beton}, der brummt schon.
+Das Pult steht da wie eine Werkbank.
+Vorne links ist voll. Vorne rechts {blick:auch}.
+Die Tür fällt zu.
+Erst hör ich euch.
+Die Lüftung {summen:summt}
+Ganz hoch.
+Viel Hall hier.
+{wand:Beton} bis oben.
+Die Augen brauchen länger.
+Unter den hohen Fenstern.
+Jetzt hör ich die Tür von der anderen Seite.
+Ich seh zuerst das Grün vom Notausgang.
+Ich hör die {kick:Kick} hier schon auf dem Gang.
+
+[groove]
+Kick {kick_weg:weg}.
++ Aushalten.
++ Kick {kick_da:drauf}.
+Ohne {bass_weg:Bass} ist die Halle riesig.
+Kick {kick_weg:aus}. Hört ihr die Halle?
+Der {laser:Laser} liegt flach über der Halle.
++ Und hinten {pfiffe:pfeift} es.
+Einmal {blinder:Blinder}. Ah, da ist die {wand:Wand}.
+Licht {dunkel:aus}. Ich höre die {stampfen:Sohlen} auf Beton.
+Diese {rille:Platte} gibt es dreihundert Mal. Eine liegt hier.
+Die {rille:B-Seite} war die härtere. Also die B-Seite.
+Monoton ist ein Kompliment.
+@urteil Der {nicken:Rhythmus} stolpert, genau so ist er gemeint.
+Ein Ton, sieben Minuten, keine Klagen.
+Einer hat gelächelt. Ich hab es {blick:gesehen}.
+Da vorn {nicken:nickt} einer, als würde er Nägel einschlagen.
+Hier {stampfen:tanzt} man geradeaus.
+Vierhundert Leute, ein {nicken:Nicken}.
+Schwarzes {kleid:Hemd}, schwarzes Hemd, schwarzes Hemd.
+Da hinten wird gelacht. Unterbinden.
+{saeule:Säule}, Säule, Säule, Mensch.
+Es {tropfen:tropft} von der Decke. Das seid ihr.
+Der {boden:Boden} ist kalt, die Luft nicht.
+Zu {rufe:hart}?
++ Klingt nicht so.
+Beruf? Vorne {blick:links}.
+Wir treffen uns in fünf Minuten. Das war gestern.
+Dreizehntausend {schritte:Schritte}, alle auf demselben Quadratmeter.
+Vorgeschlafen. Der meint es ernst.
+Keiner lächelt. Alle glücklich.
+Pause? Zwei {nicken:Takte}.
+Er wollte nur kurz gucken. Er guckt seit vier Stunden.
+Früher rief man eine Nummer an und fuhr dem {bass:Bass} nach.
+Hinten kommt die {kick:Kick} etwas später an. Aber sie kommt.
+Am Rand geht es.
+Hier kannst du vor.
+Kurz hier ans {ohr:Ohr}
+Du {blick:guckst} rüber.
+Ja, ich {nicken:nick} auch.
+Bleib ruhig da.
+Ich hör den {pfiffe:Pfiff}
+Licht auf {wand:Beton}
+Licht am {saeule:Pfeiler}
+Nur der {strahl:Strahl} da.
+Strahlen {strahlen_weg:weg}
+Füße auf {boden:Beton}
+Mir ist schon warm.
+Bass mal {bass_weg:streichen}
+Die scharfen Höhen {hoehen_weg:weg}
+Ein Schlag im {loop:Kreis}
+Noch mal {echo:zurück}
+Mehr {hall:Hall} da drauf
+Den Bass {bass_da:dazu}
+Am {regler:Regler} bleiben
+Bis zur {rille:Auslaufrille}
+Schlag für Schlag.
+Jetzt die {hihat:Becken}
+Ganze Halle {dunkel:dunkel}
+Die {saeule:Säulen} da
+Hört ihr das {rufe:hinten}
++ Ich hör euch auch.
+Nur {weiss:Weiß}
+{blau:Blau} lassen.
+Unterm {boden:Schuh}
+An die {wand:Wand}
+Jetzt {rot:Rot}
+Tiefer {nebel:Nebel}
+Einmal {hell:hell}
+{halo:Ringe} dazu.
+Licht {dunkel:runter}
+Hab dich gehört.
+Passt du durch?
+Ein {stampfen:Stampfen}
+{kick:Kick} vor
+Bis zur {wand:Wand}
+Stück für Stück.
+Diesen {loop:Schlag}
+Einmal {echo:retour}
+Schlagzeug {kick_weg:aus}
+Kanal frei.
+{still:Stopp}
++ Weiter.
+Mehr {bass:Bass} hier
+Den Rest {dumpf:zu}
+{regler:Fader} hoch
+Der {boden:Boden} da.
+Gib mir {hihat:Blech}
+Bass {bass_weg:weg}
+Am {regler:Anschlag}
+Der {wand:Beton} durch den Ärmel.
+Ich lehn mich an die {saeule:Säule}
+Der {boden:Boden} gibt kein Stück nach.
+Den {laser:Laser} durch den Dunst.
+Nur eine Bahn {weiss:Weiß}
+Ich mach die Halle kurz {hell:hell}
++ Da hinten seid ihr also.
+Das {rot:Rot} kann so bleiben.
+Ein {strahl:Strahl} bis an den Rand.
+Den Rest ins {dunkel:Dunkel}
+{haende:Hände} hinter der Säule.
+Ich seh es an den Schultern.
++ Hinten {nicken:nicken} sie jetzt mit.
+Euch hör ich dazwischen {reden:reden}
+Was war das letzte Wort?
+@85-100 Ich brauch gleich Luft.
+Der {bass:Bass} bis unters Pult
+Die {kick:Kick} hart nach vorn
+Tiefes {blau:Blau} zum {bass:Bass}
+Nach dem {echo:Echo} wieder {dunkel:dunkel}
+{weiss:Weiß} auf den Schlag da.
+{strahl:Licht} über den {saeule:Säulen}
+Das kratzt. Das soll so.
+Laut genug für ein {echo:Echo}
+Kein Stück weiter drehen.
+Schluss mit den {hoehen_weg:Höhen}
+Einmal den Filter {dumpf:schließen}
+Ich will nur den {bass:Bass} da
+Die {kick:Kick} durch den Beton
+Die {wand:Rückwand} spielt mit.
+An den {regler:Fader} muss ich ran.
+Den hier spiel ich ohne {kick_weg:Kick}
+Am Pfeiler steht man gut, da ist es kühl.
+Die {saeule:Säulen} hol ich einmal aus dem Dunkel.
+Den {laser:Laser} lass ich über den Köpfen stehen.
+Für den nächsten Schlag will ich {weiss:Weiß}
+Ich mag die Stelle mit weniger {dunkel:Licht}
+Den {nebel:Nebel} bis an den Rand vom Pult.
+Wer von euch {pfiffe:pfeift} da so durch die Halle?
+So weit hinten hör ich euch noch {klatschen:klatschen}
+Wenn ich bis hinten zur {wand:Wand} sehen will,
++ muss ich mich auf die Zehen stellen.
+Einmal mit der Sohle auf den {boden:Beton}
+@85-100 Draußen erzählst du mir den Rest, ja?
+Die {kick:Kick} setz ich direkt vor die erste Reihe.
+Die ganze {rille:Platte} durch, auch das Ende.
+Sogar hier vorn hör ich die {wand:Rückwand}
+Die {hihat:Becken} dürfen ruhig ein bisschen sägen.
+Der Schlag kommt von der Wand {echo:zurück}
+Ich nehm den Bass {bass_weg:weg} und hör mir unten
++ für einen Takt die {kick:Kick} im Beton an.
+Wo die {saeule:Säulen} aufhören, hör ich noch Bass.
+Dem letzten Schlag geb ich die ganze {hall:Halle}
+Dreh ich den Filter {dumpf:zu} und mach das Licht {dunkel:aus}
++ bin ich noch mal kurz draußen vorm Tor.
+Ich brauch von der {rille:Platte} beide Seiten.
+Selbst mit den Höhen {hoehen_weg:raus} ist die noch scharf.
+Vier Schläge lang nur die {kick:Kick} im Vordergrund
+
+# hands: finding
+[outfit]
+&kette Schön, die Kette.
+&grosser So ruhig im Takt.
+&brille Steht dir gut.
+&zopf Schönes {kleid:Blau}
+&muetze Ich kenn die {muetze:Mütze} doch.
+&bogen0a Wie du im Stehen mitgehst.
+&bogen3a Deine Locken seh ich schon im Gegenlicht.
+&brille Genau so eine schmale Brille such ich.
+
+# hands: first
+[aufbau Davor]
+Die Kick {kick_weg:weg}
+{jetzt:Krach}
+[kurz]
+{kick_weg:Raus}
+{jetzt:Krach}
+
+# hands: finding
+[aufbau Einfach]
+Vom Schlagzeug nehm ich alles {kick_weg:weg}
+Bis hier.
+{jetzt:Rein}
+[kurz]
+{kick_weg:Raus}
+{jetzt:Rein}
+
+# hands: finding
+[aufbau Einmal]
+Ein Schlag in den {loop:Loop}
+Der da.
+Bleib.
+{jetzt:Los}
+[kurz]
+{loop:Fest}
+{jetzt:Los}
+
+# hands: first
+[aufbau Eins]
+Die Eins.
+Die fehlt.
+{jetzt:Eins}
+
+# hands: finding
+[aufbau Einsatz]
+Die Eins kannst du haben.
+Nimm sie.
+{jetzt:Jetzt}
+
+# hands: finding
+[aufbau Frei]
+Die Kick {kick_weg:weg}
+Der Platz bleibt frei.
+Für die
+{jetzt:Kick}
+[kurz]
+{kick_weg:Lücke}
+{jetzt:Kick}
+
+# hands: flying
+[aufbau Gipfel Rückwand]
+Die da hinten kriegen den Schlag immer einen Tick später.
+Ich will mal hören, wie spät.
+Einmal bis an die Wand und {echo:zurück}
+Ich warte hier am Pult.
+Direkt an der Box.
+Auf den ersten
+{jetzt:Schlag}
+[kurz]
+{echo:Echo}
+{jetzt:Schlag}
+
+# hands: flying
+[aufbau Gipfel Schalter]
+Den kleinen Schalter neben dem Fader find ich blind.
+Da ist die weiße Schrift schon lange ab.
+Wenn ich das ganze Schlagzeug {kick_weg:rausnehme}
+ist hier kurz Platz.
+Für genau einen
+{jetzt:Schlag}
+[kurz]
+{kick_weg:Aus}
+{jetzt:Schlag}
+
+# hands: flowing
+[aufbau Hall]
+Bis zur Wand krieg ich den Schlag allein.
+Für den Weg zurück nehm ich das {echo:Echo}
+Du auch?
+{jetzt:Fang}
+[kurz]
+{echo:Echo}
+{jetzt:Fang}
+
+# hands: first
+[aufbau Hand]
+Den Bass {bass_weg:weg}
+{jetzt:Bass}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Bass}
+
+# hands: finding
+[aufbau Handballen]
+Die Hand schon am Schalter.
+Noch ist es {dunkel:dunkel}
+{jetzt+weiss:Weiß}
+[kurz]
+{dunkel:Dunkel}
+{jetzt+weiss:Weiß}
+
+# hands: finding
+[aufbau Handbreit]
+Das Licht {dunkel:aus}
+Dann den Bass {bass_weg:weg}
+Reicht.
+{jetzt:Strom}
+[kurz]
+{dunkel:Aus}
+{bass_weg:Weg}
+{jetzt:Strom}
+
+# hands: finding
+[aufbau Kleiner]
+Ist mir noch zu groß.
+Filter {dumpf:zu}
+So.
+{jetzt:Aufschlag}
+[kurz]
+{dumpf:Dumpf}
+{jetzt:Schlag}
+
+# hands: flowing
+[aufbau Landung]
+Die Pause ist auf meiner Seite zu kurz.
+Ich schieb sie ein Stück zu dir.
+Den Bass {bass_weg:raus}
+Ich zähl bei dir
+{jetzt:weiter}
+[kurz]
+{bass_weg:Raus}
+{jetzt:Rein}
+
+# hands: finding
+[aufbau Pfiff]
+Ein {pfiffe:Pfiff} durch die Halle.
+Noch einer?
+{jetzt:Antwort}
+[kurz]
+{pfiffe:Pfiff}
+{jetzt:Antwort}
+
+# hands: finding
+[aufbau Raster]
+Quer durch die Halle ein {strahl:Strahl}
+Ein Strich.
+{jetzt:Schnitt}
+[kurz]
+{strahl:Licht}
+{jetzt:Schnitt}
+
+# hands: first
+[aufbau Rest]
+Fast leise.
+{jetzt:Krach}
+
+# hands: finding
+[aufbau Schluss]
+Kein Auslauf.
+Ich mach vor der Eins
+einen {jetzt:Schnitt}
+
+# hands: first
+[aufbau Schnitt]
+{kick_weg:Kick} weg
+Fehlt.
+{jetzt:Rein}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Rein}
+
+# hands: finding
+[aufbau Schub]
+Ich nehm dir die Tiefe {bass_weg:weg}
+Und geb sie dir
+{jetzt:zurück}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+# hands: first
+[aufbau Säge]
+Noch {hihat:Blech}
+Mehr.
+{jetzt:Blech}
+[kurz]
+{hihat:Blech}
+{jetzt:Blech}
+
+# hands: finding
+[aufbau Wand]
+Vor euch eine Wand.
+Hinter euch auch.
+{jetzt:Durch}
+
+# hands: finding
+[aufbau Was fehlt]
+Was ist denn mit der {kick_weg:Kick}
+Hab sie.
+{jetzt:Drauf}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Drauf}
+
+# hands: flowing
+[aufbau Wegnehmen]
+Ich will den Schlag haben, der da fehlt.
+Nehm die ganze Kick {kick_weg:raus}
+Jetzt fehlen mir alle.
+{jetzt:Her}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Her}
+
+# hands: flying
+[aufbau Zwei Finger]
+Mehr als zwei Finger brauch ich dafür nicht.
+Den einen hier auf den Bass.
+Den anderen auf die Kick.
+Eine Bewegung reicht.
+Bass {bass_weg:weg}
+Kick {kick_weg:weg}
+{jetzt:Beides}
+[kurz]
+{bass_weg:Weg}
+{kick_weg:Weg}
+{jetzt:Beides}
+
+# hands: finding
+[aufbau Zweiter]
+Ich zähl die Eins erst beim zweiten Mal.
+Eins.
+{jetzt:Eins}
+
+# hands: flowing
+[aufbau Zählen]
+Ich hab bis an die Rückwand gezählt.
+Und noch mal bis zum Pult.
+Da fehlt was.
+Genau ein
+{jetzt:Schlag}
+
+# hands: flowing
+[break Auflösung]
+So viel Platz ohne Kick.
+
+# hands: first
+[break Hall]
+Nur {hall:Hall}
+
+# hands: flying
+[break Kein Einsatz]
+Mein Einsatz wär hier.
+Ich lass ihn aus.
+
+[break Kurz]
+Kurz lehnen.
+Kurz.
+
+# hands: finding
+[break Licht]
+Ein Stück {blau:Blau}
+Lass es.
+[kurz]
+{blau:Blau}
+Lass es.
+
+# hands: flying
+[break Nebenan]
+Ich hab die {wand:Wand} schon lauter erlebt.
+Die hier auch.
+[kurz]
+Die {wand:Wand}
+Hier
+
+# hands: first
+[break Plötzlich]
+Ah, so.
+
+# hands: first
+[break Rest]
+Der Rest.
+
+[break Staub]
+Ein {strahl:Strahl}.
+Staub fällt durch.
+[kurz]
+{strahl:Licht}.
+Staub.
+
+# hands: finding
+[break Staub]
+Ein {strahl:Strahl}
+Da drin der Staub.
+[kurz]
+{strahl:Licht}
+Staub
+
+# hands: first
+[break Still]
+Kurz {still:leise}
+
+[break Stirn]
+Die {wand:Wand} ist kalt.
+Stirn dran.
+Besser.
+[kurz]
+{wand:Kalt}.
+Besser.
+
+# hands: first
+[break Takt]
+Eins fehlt.
+
+# hands: flowing
+[break Weite]
+Ich hör bis an die Wand.
+Und noch was.
+
+[drop]
+Und die ganze Halle kippt nach vorn und bleibt da hängen.
+Alles vibriert, der Beton, die Säulen, die Zähne.
+So weit runter.
+Ganz ohne Anlauf.
+Kein Stück mehr.
+Lass die mal.
+So steht sie.
+Sitzt tief.
+Geradeaus.
+Der hält.
+Schön hart.
+Schwer genug.
+Auf der Eins.
+Gut da.
+Passt rein.
+Daran dreh ich nicht.
+Hier vorne auch.
+Den nehm ich noch mal.
+Die bleibt da unten.
+Die Rückwand kriegt den vollen Takt.
+Jetzt kann ich die Hand vom Fader nehmen.
+Bis eben wollte ich noch was am Bass ändern.
+Mehr hätt ich gar nicht auflegen müssen.
+Die nächste hat noch eine Weile Zeit.
+
+# hands: flying
+[uebergang An die Wand]
+Die alte schick ich noch bis an die Wand.
+Die neue fängt direkt vor der ersten Reihe {tausch:an}
+
+# hands: flying
+[uebergang Aus]
+Ich dachte, die beiden treten sich auf die Füße.
+Jetzt laufen sie schon zusammen.
+Eine {tausch:raus}
+
+# hands: flying
+[uebergang Bleiben]
+Wenn ich die hier rausnehme, fehlt genau das,
+was die andere mitbringt.
+Wir {tausch:tauschen}
+
+# hands: finding
+[uebergang Dicht]
+Eine kommt ans Pult.
+Die andere {tausch:raus}
+
+# hands: flowing
+[uebergang Eng]
+Noch ein Stück enger ran.
+Und an der engsten Stelle {tausch:wechseln}
+
+# hands: finding
+[uebergang Gerade]
+Kante auf Kante.
+Und den Bass {tausch:rüber}
+
+# hands: finding
+[uebergang Hinten]
+Die da vorn bleibt.
+Die dahinter ist {tausch:dran}
+
+# hands: flowing
+[uebergang Kein Schnitt]
+Das Ende von der hier.
+Der Anfang von der {tausch:anderen}
+
+# hands: flowing
+[uebergang Schicht]
+Der eine hat den Takt noch.
+Der andere übernimmt den {tausch:Bass}
+
+[uebergang Selbe Halle]
+Alte Kick, neuer Bass, selbe Halle.
+Und {tausch:weiter}
+
+# hands: finding
+[uebergang Zwei]
+Die zwei stehen.
+Jetzt Bass {tausch:tauschen}

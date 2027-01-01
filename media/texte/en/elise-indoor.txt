@@ -1,0 +1,324 @@
+raum: elise-indoor
+
+[ankommen]
+That door shuts out the yard.
+A little closer in here.
+Let me see the front row.
+Five steps up to the best spot.
+From the wood to the steel.
+Hear the {kick:kick} change at the door?
+More of you in the fog?
+Let your eyes adjust.
+You brought the whole yard in with you.
+The {bass:bass} got in before us.
+
+[groove]
+Hold it there.
+Five steps up, all heads.
+Hear that {klick:click}?
+I count in with the latch.
+Get in close.
+The air is thick enough to hold a {melodie:note}.
+Just the {kick:kick}.
+That hits harder in here.
+Let the tape hiss.
+Even the bolts keep time.
+Hold the rail.
+So much for the quiet side of the record.
+Trim the top end.
+One finger on the {regler:fader}.
+Lean in on three.
+Violet where the beams cross.
+Is it hot or what?
+Can someone turn the fan towards the decks?
+Just off centre.
+Barely room for that {bass:bass}.
+I need an inch.
+One elbow can ruin a mix.
+Mind those leads.
+My headphones are sticking to me again.
+Steel on the left.
+Hear that panel {klappern:rattle}?
+Hit the rim hard.
+A kick behind the knees.
+The hats spit.
+I like the way the snare hangs in here.
+I see {haende:hands}.
+How far back do you go?
+Hit it dead on.
+Two kicks a hair apart.
+Make it last.
+Time runs a little slower inside.
+Five triangles.
+Tighten up the bottom end.
+Find that {rille:groove}.
+Cut straight to the drums.
+Blue on the foil.
+A red light on the mixer is staring at me.
+Dry kick for me.
+Give the rimshot some {hall:space}.
+Five notes will do.
+It smells like a cellar.
+Fade in the lead.
+Half a bar in and my glasses fog up.
+Feel that heat?
+The {hihat:hats} sound like steam.
+On the top step?
+Try the mix by the bar.
+Ease off the mids.
+I can taste the fog on my lip.
+The panels {summen:hum}.
+Hold the third note down.
+Late on the snare.
+Let the {echo:echo} hit the steel.
+Twist it slowly.
+The ceiling feels lower with every kick.
+Eyes {augen_zu:shut}.
+I know this one by touch.
+Count it in six.
+Can you still see the bar?
+{loop:Loop} that hit.
+I can just make out your glasses.
+Ease the dial back.
+The clap sits off the grid.
+Ride the pitch.
+My jacket zip is buzzing.
+Let the drums {kick_weg:rest}.
+The sub sounds best halfway up the steps.
+Fade it in slow.
+Feel it through the {boden:floor}.
+A hint of acid.
+One square wave will do.
+Lock those hats.
+Give this little room a long {hall:tail}.
+{nicken:Nod} on the one.
+A {stimme:voice} right in my ear.
+I hear {schritte:steps}.
+That landing is a drum.
+Hands off the gain.
+The {kick:kick} comes back from behind us.
+Thin out the mix.
+The foil throws it all back.
+Hear steel sing.
+Just a glint of orange.
+Cut the {hoehen_weg:highs}.
+Let the {bass:bass} find the far corner.
+
+[drop]
+@weiter Let that {hall:tail} follow the snare.
+@weiter Catch that {loop:beat} before it goes.
+@weiter Sink an octave lower.
+@weiter Keep the next hit dry.
+@weiter Put the rimshot right by my ear.
+@weiter Send the {bass:bass} under the landing.
+@weiter Start a roll on the metal stairs.
+@weiter Flatten out the swing.
+@weiter Bring the acid line up slowly.
+@weiter Give the {kick:kick} a bar to itself.
+@weiter Leave the low end in charge.
+@weiter Hold this pitch for another bar.
+@weiter Set the clap a fraction late.
+@weiter Feed the {echo:echo} back into the room.
+@weiter Hold the snare roll back.
+@weiter Squeeze another drum in there.
+@weiter Cut the keys on the next one.
+@weiter Scatter the {hihat:hats} through the fog.
+@weiter Let the panel rattle a bit.
+@weiter Keep that rough edge on the synth.
+
+[aufbau Cabin]
+Let the last chord fill the room.
+Seal the hatch.
+{jetzt:Launch}
+[kurz]
+Ready
+{jetzt:Launch}
+
+[aufbau Fog]
+First I lose the bar.
+Then the stairs.
+Now {jetzt:you}
+
+[aufbau Washer]
+One loose bolt.
+One low note.
+Make it {jetzt:shake}
+[kurz]
+Let it {jetzt:shake}
+
+[aufbau Landing]
+Five steps up.
+How far down?
+{jetzt:Drop}
+[kurz]
+Big {jetzt:Drop}
+
+[aufbau Cross]
+Blue on the left.
+Blue on the right.
+Meet in the {jetzt:middle}
+
+[aufbau Weight]
+Feet off the floor.
+Hang there.
+And {jetzt:land}
+[kurz]
+We {jetzt:land}
+
+[aufbau Steam]
+Hear the hiss?
+Feel the pressure?
+Let it {jetzt:out}
+
+[aufbau Bolts]
+Each plate has a pitch.
+Each row has a note.
+One big {jetzt:chord}
+
+[aufbau Blind]
+Eyes {augen_zu:shut}.
+Feel for the switch.
+{jetzt:Hit}
+[kurz]
+Eyes {augen_zu:shut}
+{jetzt:Hit}
+
+[aufbau Clutch]
+Start the motor.
+Find the bite.
+{jetzt:Drive}
+[kurz]
+Now
+{jetzt:Drive}
+
+[aufbau Foil]
+Crease by crease.
+Wall to wall.
+Make it {jetzt:shine}
+
+[aufbau Knuckles]
+A knock at the door.
+It knows the code.
+Let it {jetzt:in}
+[kurz]
+Let it {jetzt:in}
+
+[aufbau Elbow]
+Make a little room.
+Just enough for one elbow.
+{jetzt:Twist}
+
+[aufbau Signal]
+Can you hear me at the back?
+Give me a signal.
+{jetzt:Wave}
+[kurz]
+One
+{jetzt:Wave}
+
+[aufbau Vault]
+Up to the black ceiling.
+Hold that note there.
+Let it {jetzt:fall}
+
+[aufbau Gipfel Contact]
+I can still see the first step.
+Somewhere above it I can hear feet on steel.
+Send me a beat from up there.
+I will catch it with one hand on the mixer.
+Put the whole room on the {jetzt:one}
+
+[break Ceiling]
+Watch that note float.
+[kurz]
+Let it float
+
+[break Steps]
+A heel on the grate.
+
+[break Air]
+I need a breath.
+So do the decks.
+
+[break Panel]
+Even the {summen:hum} has a key.
+[kurz]
+Low {summen:hum}
+
+[break Steam]
+Fog on my glasses.
+[kurz]
+All fog
+
+[break Distance]
+Stay close.
+I can hear you now.
+
+[break Ring]
+Steel rings for a while.
+
+[break Needle]
+One {rille:needle}.
+All this space.
+
+[break Signal]
+A little red light.
+Still there?
+[kurz]
+Red light
+
+[uebergang Airlock]
+Two records in this little booth.
+One comes {tausch:out}
+[kurz]
+One {tausch:out}
+
+[uebergang Latch]
+The next tune is at the door.
+Slide the bolt {tausch:back}
+
+[uebergang Rust]
+I wore a groove in that steel.
+Time for fresh {tausch:metal}
+[kurz]
+Fresh {tausch:metal}
+
+[uebergang Landing]
+This one got us up the stairs.
+Take it from {tausch:here}
+
+[uebergang Haze]
+Try and spot the join in this fog.
+Too {tausch:late}
+[kurz]
+Too {tausch:late}
+
+[uebergang Sight]
+I can mix these two with my eyes shut.
+Listen for the {tausch:bass}
+
+[uebergang Thumb]
+Thumb on the edge of the new record.
+Let it {tausch:spin}
+[kurz]
+Let it {tausch:spin}
+
+[uebergang Clearance]
+Two big kicks in a very small room.
+One has to {tausch:go}
+
+[uebergang Coil]
+The old motor is running hot.
+Switch to the {tausch:spare}
+[kurz]
+The {tausch:spare}
+
+[uebergang Leak]
+A little of the new tune has leaked in.
+Here comes the {tausch:rest}
+
+[ausklang]
+Last record in the cabin.
+We can give the bolts a rest.
+I found my jacket by feel.
+Take your time going down those steps.

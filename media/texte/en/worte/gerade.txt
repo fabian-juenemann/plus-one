@@ -1,0 +1,142 @@
+# Hints for the last thing you saw or heard. Quoted controls are literal commands.
+strich: Type the character above the line.
+luecke: When the line is under a gap, press Space.
+fehler: Continue at the thick line. No need to delete anything.
+nachholen: The next two keys catch up after a missed letter.
+blass: The faint letters fill themselves in.
+grau: The grey line shows what comes next.
+umbruch: The second bright line continues the same sentence.
+zurueckgezogen: The preview has gone. Keep typing on the top line.
+hinweis: The small text under the line is just a hint.
+letzte: Type "last record" to finish your set.
+akzent: Type the letter without the accent.
+hand: Use the finger that lights up.
+pfeil: Follow the arrow to the key.
+doppel: Two arrows mean you need the number row.
+shift: Hold Shift with the little finger of the other hand.
+heben: Release Shift when the lit finger lifts.
+balken: The longest line shows which finger to use.
+daumen: Use either thumb for Space.
+heim: Rest your index fingers on the two small ridges.
+sicher: The finger guide fades as you learn the key.
+wieder: The finger guide shows you the key again.
+neu: This time you type the new letter yourself.
+fader: The bright fader shows which finger comes next.
+kontur: Return your finger to the empty spot after the key.
+anschlag: The letter lights up as you hit it.
+klang: Your key made that short sound.
+rand: The light at the edge responds to your key.
+wort: Light runs across each word as you finish it.
+sauber: The light follows a line typed without mistakes.
+schild: Look for your word lighting up in the room.
+spur: Each finger has its own colour.
+funken: From level three, sparks rise at the end of a word.
+band: At level four, light travels through your letters.
+loesen: At level four, a flawless line lifts off the board.
+rohr: Each correct key extends the line at the edge.
+kombo: A run of correct keys takes you up a level.
+rettung: A few correct keys will win the level back.
+gerettet: You won the level back. The number lights up again.
+serie: This is how many keys you got right in a row.
+bestwert: This is your longest streak today.
+serieende: The streak fades out. Continue at the line.
+pads: The pads on the deck show your streak growing.
+hut: A quiet hi-hat joins in as your streak grows.
+klatsch: At level two, listen for a clap and a woodblock.
+akkord: At level three, another sound joins the beat.
+becken: At level four, you hear a higher voice.
+nachklang: The music held your level for a moment.
+lichter: You collected these lights on the last record.
+platte: The bright title on the deck is playing now.
+naechste: The dimmer side shows the next record.
+wahl: Type the outlined letter to choose a record.
+gewaehlt: Your title moves to the centre. Type at the line.
+raten: Fill the dots with the title you picked.
+aufloesung: Now type the title like any other line.
+einlass: Your keys open the gate.
+klopfen: Tap a key on each bass beat.
+kanal: Each new finger opens a channel on the mixer.
+bassfrage: Type "ok" to keep the current bass level.
+platz: Space moves to another spot. Enter selects it.
+torwahl: Type "night" to write or "rhythm" to tap the beat.
+motto: Type "ok" to accept the theme for this room.
+stimmen: This line writes itself. Just follow along.
+aufbau: Each keystroke builds the music up.
+halt: The silence belongs here. Rest your hands briefly.
+drop: You already typed the big word.
+motiv: Listen for a short phrase made from your last keys.
+antwort: Just read the small line under the big word.
+break: The music steps back. Keep typing at your own pace.
+klein: The bass cuts out for a moment. Keep typing.
+wechsel: The last key brings in the next record.
+mischen: Both records are playing. Type at the mark.
+taktmix: The record is changing. Watch for the next circles.
+zugabe: This record stays with you for another round.
+ruhe: Rest your hands until the next line appears.
+weiter: Keep listening or type "resume" to join in sooner.
+leiser: If you stop, the line waits for you.
+gehen: Your last line fades with the light.
+ende: Press a key to close the credits.
+lernen: Type "learn" to start from the home row.
+alles: You can now use every key.
+bass_weg: Your word takes the bass out of the mix.
+bass_da: Your word brings the bass back.
+kick_weg: Your word takes the drums out of the mix.
+kick_da: Your word brings the drums back.
+dumpf: Your word closes the filter for a softer sound.
+hoehen_weg: Your word rolls off the high frequencies.
+hoehen_da: Your word brightens the sound again.
+hihat: Your word brings the hi-hat forward.
+hall: Your word adds reverb to the record.
+hall_clap: Your word adds reverb to the clap alone.
+echo: Your word sends one beat into an echo.
+loop: One beat is looping. Keep typing.
+enger: You cut the loop down to half a beat.
+loop_los: Your word releases the loop on the next downbeat.
+paar: The second word releases the control.
+offen: The control has already released. Keep typing.
+still: Your word turns the record down for one beat.
+bass: Your word brings the bass forward.
+kick: Your word brings the drums forward.
+ding: The light points to the thing you just typed.
+geraeusch: That sound belongs to the word you typed.
+licht: Your word changes the light in the room.
+nebel: Your word brings fog into the room.
+bewegung: The crowd reacts to your word.
+ruf: That call came from the floor. Keep typing.
+applaus: The crowd claps when you hit the right keys.
+taktvor: The blue circles play the rhythm for you.
+taktmit: The white dot marks where you tapped.
+zahlen: Start tapping after the last number.
+anlauf: The small dots show where to come in.
+einsatz: The gold bracket marks your first beat.
+ring: Tap when the coloured circle reaches the white ring.
+kappe: The large key on the left shows your next note.
+wechselgriff: Type the letter in the next circle.
+genau: The large bright ring marks a precise hit.
+weich: A small ring of light also counts as a hit.
+griff: An empty circle briefly shows the right key.
+verpasst: Let the empty circle pass. Take the next one.
+taktzahl: The number below the ring counts hits in a row.
+taktspur: Left means you tapped early. Right means late.
+taktwort: Type the word in time with the circles.
+taktstimme: Your hits turn the click into an instrument.
+schicht: Your notes play on while you tap the next pattern.
+wirbel: Start the roll with F, then tap J.
+zusammen: Now the others are tapping along with you.
+taktantwort: Your rhythm plays back. Give your hands a moment.
+frueh: You were ahead of the bass. Tap a little later.
+spaet: You were behind the bass. Tap a little earlier.
+taktvoll: The light trail shows a run without gaps.
+taktluft: While there are no circles, just listen.
+eins: The bass is back. Wait for the line.
+rein: Type "back inside" to return from the fire.
+freigabe: Your last word releases the loop.
+ersetzt: The lower line changes. Keep typing on top.
+fluester: Just read the small text. Keep typing at the line.
+wortlicht: The light responds when you finish a word.
+strahl: The beam stays in place after your line.
+welle: The number shows the tempo of the record.
+bilanz: Your keystrokes appear first, then the titles.
+blitz: F9 switches to soft light immediately.
+taktstrich: Long lines mark the first beat of each bar.

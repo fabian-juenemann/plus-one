@@ -1,0 +1,213 @@
+# These are spoken scenes. The board advances by itself. Hands are at rest.
+
+# hands: first
+[Die Jacke]
+- {tuer} Hinter dir fällt die Tür zu.
+~ 9
+< Ist hier noch frei?
+~ 3
+> Ja, warte.
+~ 5
+- Du nimmst die Jacke vom Brett.
+~ 14
+< Deine?
+> Nein.
+~ 12
+> Eine hat mich gefragt, ob ich die kurz halten kann.
+~ 6
+> Bis das Stück zu Ende ist.
+~ 16
+- {holz} Ein Scheit rutscht nach.
+~ 14
+< Wie lang ist das jetzt her?
+~ 5
+> Sie hatte noch die Haare nass vom Regen.
+~ 9
+> Die Jacke ist längst trocken.
+~ 17
+< Musst du wieder rein?
+> Gleich.
+~ 10
+< Dann gib mal her.
+~ 5
+> Du weißt doch gar nicht, wem die gehört.
+~ 12
+< Weiß sie denn, wo du sitzt?
+~ 5
+> Ja.
+~ 14
+< Dann bleib ich hier sitzen.
+
+# hands: finding
+[Der Stift]
+- {wind} Der Rauch zieht zu dir rüber.
+~ 10
+< Wie hieß die Platte vorhin?
+~ 5
+> Wann vorhin?
+~ 11
+< Ich war mit dem Glas auf dem Weg nach hinten.
+~ 7
+< Und dann bin ich auf halber Strecke stehen geblieben.
+~ 14
+> Ach, die.
+~ 9
+- {glas} Ein Glas setzt auf dem Holz auf.
+~ 13
+> Die hab ich noch oben in der Kiste.
+~ 8
+< Kannst du mir das aufschreiben?
+~ 5
+> Hast du was?
+~ 17
+< Hier. Auf die Rückseite.
+~ 6
+> Die Nummer musst du doch wieder abgeben.
+~ 11
+< Stimmt.
+~ 15
+- {klick} Du drückst den Stift ein paarmal rein.
+~ 8
+< Geht er noch?
+> Ja.
+~ 13
+< Dann hier, auf die Hand.
+~ 12
+> Die Seite schreib ich dir dazu.
+
+# hands: flowing
+[Die Haltestelle]
+- {bahn} Hinter der Mauer fährt eine Bahn vorbei.
+~ 10
+< Ich weiß jetzt, woher ich dich kenne.
+~ 8
+> Von drinnen?
+~ 7
+< Vom Bus.
+~ 14
+< Du steigst immer eine vor mir ein.
+~ 9
+> Morgens?
+< Ja.
+~ 16
+- Die Wärme geht langsam durch den Stoff.
+~ 10
+> Neulich hattest du ein Rad dabei.
+~ 5
+< Ein rotes.
+~ 12
+> Du hast es die ganze Fahrt festgehalten.
+~ 8
+< Da war die Kette ab.
+~ 16
+> Jetzt weiß ich.
+~ 14
+< Ich wollte dich schon mal grüßen.
+~ 7
+< Ich wusste bloß nicht, ob dir das recht ist.
+~ 16
+> Doch.
+~ 11
+> Wär mir recht.
+
+# hands: flying
+[Eine Seite]
+- {schritte} Schritte hinter dir.
+~ 11
+< Du hattest vorhin die Augen zu.
+~ 7
+> Wann?
+~ 8
+< Ich hab da vorne gestanden.
+~ 6
+< Ganz am Rand von deinem Pult.
+~ 13
+> Ich weiß, wo du standest.
+~ 13
+- {holz} Im Feuer knackt es.
+~ 12
+< Wie lange kannst du das?
+~ 6
+> Kommt auf die Platte an.
+~ 10
+> Bei der von vorhin weiß ich genau, wie sie aufhört.
+~ 15
+< Die kenn ich auch.
+~ 11
+< Ich hab früher immer dieselbe Seite gespielt.
+~ 9
+> Ich auch.
+~ 14
+< Und wie ist die andere?
+~ 14
+> Ich hab die ewig nicht mehr gehört.
+~ 9
+> Können wir nachher machen.
+
+# hands: first
+[Ein Wunsch]
+- Du setzt dich ans Feuer. Es ist warm bis zu den Knien.
+~ 11
+< Darf ich mir was wünschen?
+~ 6
+> Was denn?
+~ 10
+< Ich wollte nur, dass du kurz sitzen bleibst.
+~ 14
+- Du bleibst sitzen.
+~ 17
+- {wind} Der Rauch wechselt die Seite.
+~ 13
+< Siehst du von da oben, wer alles da ist?
+~ 8
+> Manchmal.
+~ 11
+> Ich sehe, wer die Augen zu hat.
+~ 7
+< Und dann?
+~ 10
+> Für die mache ich die Übergänge.
+~ 17
+- {holz} Ein Stück Rinde löst sich.
+~ 15
+< Ich hatte sie vorhin lange zu.
+~ 9
+> Ich weiß.
+~ 13
+< Die nächste will ich von Anfang an hören.
+
+# hands: finding
+[Der andere Griff]
+- {tuer} Durch die Tür kommt ein Stück Musik mit raus.
+~ 10
+< Die Kiste kannst du ruhig abstellen.
+~ 6
+> Ich such noch was.
+~ 13
+- Die Pappe an den Ecken ist ganz weich.
+~ 12
+< Wie viele passen da rein?
+~ 8
+> Mit den dicken Hüllen?
+~ 5
+< Ja.
+~ 10
+> Knapp siebzig.
+~ 17
+- {holz} Ein kurzes Knacken. Dann noch eins.
+~ 13
+< Hast du sie?
+~ 7
+> Ich hatte sie schon in der Hand.
+~ 10
+> Hier.
+~ 13
+< Du hast da was hingeschrieben.
+~ 5
+> Ja, die Seite. Die verwechsel ich immer.
+~ 15
+< Soll ich dir tragen helfen?
+~ 12
+> Warte, ich dreh sie.
+~ 8
+> So. Jetzt hast du den anderen Griff.

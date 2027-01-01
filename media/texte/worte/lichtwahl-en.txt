@@ -1,0 +1,13 @@
+# English version of lichtwahl.txt, same names before the colon.
+schild: Warning: strobe lights. If you have epilepsy or are sensitive to flashing lights, do not play this game.
+mehr: Intense flashes and rapid color changes can trigger seizures, even in people who have never had one.
+notfall: If you feel dizzy, your vision changes or anything twitches, look away, stop playing right away and see a doctor.
+hinweis: Soft light is only calmer. It does not protect against seizures.
+frage: Which light? Type the word.
+voll: full
+sanft: soft
+kurz: Warning, strobe lights: do not play if you have epilepsy or are sensitive to flashing lights.
+jetzt voll: Full light. Flashes are about to start.
+jetzt sanft: Soft light. Calmer, but no protection against seizures.
+taste: The right arrow switches between full and soft light.
+taste sanft: F9 makes the light soft at once.

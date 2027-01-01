@@ -1,0 +1,376 @@
+raum: rombus
+
+[ankommen]
+Straight down the middle.
+I want a dry {kick:kick}.
+Hear the size of this place.
+Mind the leads on the way in.
+The yard is still in my ears.
+How far back can you feel the {bass:bass}?
+I packed my hardest records.
+That back row goes on for miles.
+You can smell the hot cables.
+Shut the {tuer:door} behind you.
+
+[groove]
+Dry as chalk.
+Lock the {loop:loop} to the grid.
+One bar of {rot:red}.
+Hard left on that {regler:dial}.
+Straight eighths.
+One short hit. A very long {hall:tail}.
+Feel that {kick:kick}.
+Four beats to the far end.
+Steel on steel.
+I want that snare bone dry.
+Straight through.
+The concrete gives it back twice.
+Hold that pace.
+Turn up the right monitor.
+No swing yet.
+Static on channel three.
+Who needs a tune?
+Cut the {bass_weg:low end}. Leave the steel.
+Let it scrape.
+A rimshot like a nail gun.
+
+Pass me the dub.
+That tom is a steel pipe.
+That {bass:bass} travels.
+I can hear the chain on the case rattling.
+Spin it back.
+Those keys cut through.
+Two quick taps.
+Try counting the rivets.
+Just the rim.
+Try standing where the two stacks meet.
+Ride that cymbal.
+I left the hiss on purpose.
+Just the rumble.
+Three claps and a blank.
+Mind that cable.
+I keep reaching for a third deck.
+Open the {hihat:hats}.
+Turn the {dumpf:filter} down a touch.
+Barely a chord.
+Put the accent on four.
+
+Stay on the one.
+The {kick:kick} is right on the line.
+Watch the {regler:fader}.
+Hear that {echo:echo} off the roof?
+Loose bolt again.
+Lean into the next hit.
+Break already?
+My cuff keeps catching on that {regler:knob}.
+One more notch.
+Whose dubplate is this?
+Time for side B.
+Room for one more in black.
+Cut the {bass_weg:lows}.
+The cables cross right under my feet.
+The mix is hot.
+Just a number on the sleeve.
+Spare me the fill.
+All that noise from a wire.
+Give it some air.
+The back row gets a different mix.
+
+Back row, ready?
+The subs are on overtime.
+Hear that {klappern:rattle}?
+Feel the grit in the {rille:groove}.
+Heavy on the two.
+I sampled a hammer on a radiator.
+A kick in the ribs.
+I can taste the dust in here.
+Flat on the beat.
+Let the bass do the lifting.
+Catch that {loop:loop}.
+A white {rille:label} with one word in pencil.
+Off the lathe.
+Meet me by the {saeule:column}.
+Cue the metal hit.
+I want a gap after the clap.
+Buzz in the jack.
+I learnt this mix on a borrowed deck.
+Just one note.
+Take out the {hoehen_weg:top end}.
+
+Who booked jazz?
+The motor hums in tune.
+Give me a {nicken:nod}.
+Leave a lane between the {saeule:pillars}.
+Clip the snare.
+That little skip is on tape.
+Mute the synth.
+Thread it through the middle.
+Cue in one ear.
+Keep a little dirt on the drum machine.
+A square wave.
+Hear the edge of that sample?
+Let it {hall:ring}.
+The booth is my workbench.
+One cheap synth.
+I can hear you {stampfen:stamping} through my cans.
+All grit, no gloss.
+A thumb on the spindle.
+Six bars? Recount.
+Can you feel it by the door?
+
+My teeth buzz.
+Let the {nebel:fog} take the back wall.
+The {boden:floor} kicks.
+Line up the two bass drums.
+Cut on the clap.
+Put some teeth in the synth.
+A nick in the wax.
+I could run a whole shift on that rhythm.
+Turn it up a hair.
+Light the steel in {blau:blue}.
+A low {summen:hum}.
+The {wand:wall} gives me a downbeat.
+Hold the centre.
+We brought the yard in on our boots.
+No soft edges.
+That clap is almost late.
+No time to chat.
+Where did that chord go?
+More overdrive.
+Do the {klatschen:claps} reach the smoking area?
+
+[aufbau Press]
+Hold the line.
+One more turn of the screw.
+{jetzt:Strike}
+[kurz]
+Aim
+{jetzt:Strike}
+
+[aufbau Shift]
+Time to clock in.
+Boots on.
+To {jetzt:work}
+[kurz]
+Get to {jetzt:work}
+
+[aufbau Vice]
+Clamp it down.
+Tighter.
+Make it {jetzt:snap}
+[kurz]
+Pull
+{jetzt:Snap}
+
+[aufbau Conveyor]
+Send it down the line.
+Off the far wall.
+{jetzt:Back}
+[kurz]
+Out
+{jetzt:Back}
+
+[aufbau Buzz]
+Hear that {summen:buzz}?
+It gets under your skin.
+{jetzt:Shake}
+[kurz]
+{summen:Buzz}
+{jetzt:Shake}
+
+[aufbau Brake]
+Pull the drums {kick_weg:out}.
+Let it run downhill.
+{jetzt:Drive}
+[kurz]
+{kick_weg:No beat}
+{jetzt:Drive}
+
+[aufbau Kiln]
+A little {rot:red}.
+Let it get hot.
+Melt the {jetzt:steel}
+[kurz]
+{rot:Red}
+Hot {jetzt:steel}
+
+[aufbau Hammer]
+One hit on the steel.
+Watch that meter.
+{jetzt:Bang}
+
+[aufbau Measure]
+A quarter turn.
+Another quarter.
+Now spin it {jetzt:round}
+
+[aufbau Voltage]
+Throw the switch.
+One {klick:click}.
+Full {jetzt:power}
+[kurz]
+{klick:Click}
+{jetzt:Power}
+
+[aufbau Bare]
+Cut the {hoehen_weg:highs}.
+Leave the rough bits in.
+{jetzt:Grind}
+[kurz]
+{hoehen_weg:No fizz}
+{jetzt:Grind}
+
+[aufbau Teeth]
+You can hear it.
+Can you feel it?
+In your {jetzt:teeth}
+
+[aufbau Yard]
+All the way to the yard.
+Let them hear us.
+{jetzt:Louder}
+
+[aufbau Ratchet]
+One tooth at a time.
+The wheel locks.
+{jetzt:Release}
+
+[aufbau Shutter]
+Wait for the {nebel:fog}.
+Where did the door go?
+{jetzt:There}
+[kurz]
+{nebel:Fog}
+{jetzt:There}
+
+[aufbau Chain]
+Pull on the chain.
+Get the slack out.
+Now {jetzt:heave}
+
+[break Steel]
+Steel ringing in the {dunkel:dark}.
+[kurz]
+In the {dunkel:dark}
+
+[break Jacket]
+How hot is it in here?
+
+[break Cable]
+A {klick:click} in my left ear.
+Still there?
+[kurz]
+{klick:Click}
+Again?
+
+[break Dust]
+Give the dust a minute.
+[kurz]
+Dust
+
+[break Mill]
+The motor is off.
+Hear the belt spin?
+
+[break Boots]
+Just your {schritte:footsteps} for a bit.
+[kurz]
+{schritte:Boots}
+
+[break Lock]
+Keep your place.
+I need both hands.
+
+[break Concrete]
+One drop of sweat.
+Cold concrete.
+
+[break Pressure]
+Let the pressure out.
+Nice and slow.
+
+[drop]
+@weiter Bring the {hihat:hats} in tight.
+@weiter Leave the {kick:kick} right there.
+@weiter Ride the low note.
+@weiter Cut straight to the rimshot.
+@weiter Keep the snare on the grid.
+@weiter Open the next channel.
+@weiter Let the floor take the weight.
+@weiter Push the {bass:bass} past the pillars.
+@weiter Give that metal hit some room.
+@weiter Run the drums straight through.
+@weiter Hold this speed.
+@weiter Put the clap on the other side.
+@weiter Send an {echo:echo} to the back row.
+@weiter Leave the rough edge on it.
+@weiter Pull the synth in by the tail.
+@weiter Keep both decks running.
+@weiter Make the next cut short.
+@weiter Catch the snare in a {loop:loop}.
+@weiter Get right behind the kick.
+@weiter Bring the toms up front.
+
+[uebergang Steel]
+Second deck on the same line.
+Hard {tausch:cut}
+[kurz]
+Sharp {tausch:cut}
+
+[uebergang Worn]
+This one is down to bare metal.
+Fresh {tausch:wax}
+[kurz]
+New {tausch:wax}
+
+[uebergang Relief]
+Clock out on the left.
+Right deck takes {tausch:over}
+
+[uebergang Belt]
+I can hear the next motor.
+Let it take the {tausch:load}
+[kurz]
+New {tausch:load}
+
+[uebergang Drum]
+Two kicks in my headphones.
+Keep the {tausch:second}
+
+[uebergang Seam]
+No gap between the plates.
+Weld them {tausch:together}
+
+[uebergang Crate]
+Bottom of the crate.
+I saved the heaviest for {tausch:last}
+
+[uebergang Yard]
+The next one is at the gate.
+Wave it {tausch:through}
+[kurz]
+Go {tausch:through}
+
+[uebergang Sleeve]
+Hand me the plain sleeve.
+This one goes {tausch:back}
+
+[uebergang Feed]
+Bring the new line up.
+Leave the old one {tausch:cold}
+
+[ausklang]
+Last shift over.
+Roll those leads up tight.
+My boots are still keeping time.
+One last {blick:look} down the hall.
+
+[outfit]
+&blaumann Those overalls mean business.
+&blaumann Glasses up high. I like your style.
+&brille Those narrow frames suit you.
+&brille All in black and still easy to {blick:spot}.
+&grosser You dance like the floor is yours.
+&grosser Eyes {augen_zu:closed} and right in the pocket.
+&muetze The yellow hat gets my vote.
+&muetze That {muetze:beanie} belongs on a record sleeve.

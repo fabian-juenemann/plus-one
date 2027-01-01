@@ -1,0 +1,14 @@
+# Deine eigenen Zeilen. Einfach unter eine Überschrift schreiben und speichern, beim nächsten Start sind sie dabei.
+#
+# raum:      kstreet, rombus, kisskat, housegarden, barn, weg oder ueberall. Gilt ab da, bis ein neuer kommt.
+# [groove]   Jede Zeile steht für sich. Ebenso [ankommen], [drop] und [ausklang].
+# [aufbau Name], [break Name], [geschichte Name 1]   Die Zeilen darunter kommen zusammen und in dieser Reihenfolge.
+# {nebel:Nebel}   Wenn das Wort fertig getippt ist, geschieht es. Alle Wirkungen stehen in LIESMICH.txt.
+#
+# Beispiel, ohne das # davor:
+# Heute legt hier der Chef auf.
+
+raum: ueberall
+
+[groove]
+

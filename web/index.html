@@ -1,0 +1,146 @@
+<!doctype html>
+<!-- data-start="alt": wie bis v0904, Doppelklick führt gleich ins Spiel und die Raumwahl ist die alte Seite. "neu": der Startbildschirm -->
+<html lang="en" data-speicher="browser" data-start="neu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' blob:; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
+<base href="./">
+<link rel="stylesheet" href="./anfang/kurs.css">
+<link rel="stylesheet" href="./anfang/plakat.css">
+<link rel="stylesheet" href="./anfang/geschichte.css">
+<link rel="stylesheet" href="./anfang/sammlung.css">
+<link rel="stylesheet" href="./anfang/setende.css">
+<link rel="stylesheet" href="./anfang/einladung.css">
+<link rel="stylesheet" href="./anfang/bilanz.css">
+<title>+One</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; user-select: none }
+  #buehne { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1200px; transform-origin: 0 0 }
+  #raum { position: absolute; inset: 0; width: 1920px; height: 1200px; display: block }
+  #tafel { position: absolute; left: 320px; top: 290px; pointer-events: none }
+  /* Bis der Raum geladen ist: ein Spalt warmes Licht zwischen zwei Torflügeln. Er wird mit dem Laden breiter */
+  #warten { position: fixed; inset: 0; background: #000; color: #b9a78c; font: 400 19px 'Segoe UI', sans-serif; transition: opacity .9s; z-index: 2 }
+  #warten i { position: absolute; left: 50%; top: 24vh; width: 14px; height: 52vh; margin-left: -7px; border-radius: 1px; background: linear-gradient(#e9a35a, #ffd9a0 60%, #d98a45); box-shadow: 0 0 60px 12px #c9762f55, 0 30vh 90px 30px #c9762f22; transform: scaleX(var(--spalt, .12)); transition: transform 1.6s ease-out }
+  #warten p { position: absolute; left: 0; right: 0; bottom: 11vh; margin: 0; text-align: center }
+  #menuefehler { position: fixed; inset: 0; padding: 18vh 5vw 0; overflow: auto; text-align: center; cursor: auto; color: #faf7ed; font: 500 clamp(18px, 2.2vw, 32px)/1.4 'Segoe UI', sans-serif }
+  #menuefehler button { cursor: pointer; font: inherit; color: #10100f; background: #ffe568; border: 0; padding: .5em 1em }
+  #zeichen { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); font: 500 22px Tafel, sans-serif; color: #cfc3b2; opacity: 0; transition: opacity .3s; background: #0a0807cc; padding: 8px 18px; border-radius: 4px }
+
+  #menue-laden, #menuefehler {
+    position: fixed; inset: 0; z-index: 20; overflow: auto; box-sizing: border-box;
+    cursor: auto; padding: 5vh 6vw; color: #fffaf0;
+    background: radial-gradient(ellipse at 50% 110%, #4a2d23, #191419 39%, #08090b 76%);
+    font: 500 clamp(17px, min(2vw, 3vh), 32px)/1.4 "Helvetica Neue", Arial, sans-serif;
+    text-align: center;
+  }
+  #menue-laden:not([hidden]), #menuefehler:not([hidden]) {
+    display: grid; justify-items: center; align-content: safe center; gap: .85em;
+  }
+  .einlass-titel {
+    font-size: clamp(44px, min(13vw, 15vh), 205px); line-height: 1;
+    letter-spacing: -.075em; font-weight: 800; padding-right: .07em;
+  }
+  #einlass .plakat-aufbau h2::before {
+    content: ""; display: inline-block; width: .075em; height: .7em;
+    margin-right: .37em; background: currentColor; box-shadow: .14em 0 currentColor;
+    transform: skewX(-13deg); color: var(--akzent, #ffb57e);
+  }
+  html:lang(en) :is(#menue-laden, #menuefehler, #warten) [lang="de"],
+  html:lang(de) :is(#menue-laden, #menuefehler, #warten) :is(span, p)[lang="en"] { display: none }
+  #menue-laden div, #ladehinweis { color: #e6e2dc; max-width: 46ch }
+  #menue-laden div { display: flex; flex-wrap: wrap; gap: .2em 1.4em; justify-content: center }
+  #ladehinweis p { margin: .35em 0 }
+  #menue-laden button, #menuefehler button {
+    cursor: pointer; font: inherit; color: #10100f; background: #ffcf99; border: 0;
+    padding: .55em 1em; min-height: 44px; margin-top: .5em;
+  }
+  #menue-laden button:is(:hover, :focus-visible), #menuefehler button:is(:hover, :focus-visible) {
+    background: #fffaf0; outline: 2px solid #ffb57e; outline-offset: 4px;
+  }
+</style>
+<body>
+<section id="menue-laden" role="status" hidden>
+  <strong class="einlass-titel" lang="en">+One</strong>
+  <div><span lang="en">Loading menu…</span><span lang="de">Menü wird geladen …</span></div>
+  <button type="button" hidden><span lang="en">Reload</span><span lang="de">Neu laden</span></button>
+</section>
+<main id="menuefehler" hidden>
+  <strong class="einlass-titel" lang="en">+One</strong>
+  <div role="alert" id="ladehinweis">
+    <p lang="de">Das Menü konnte nicht geladen werden. Drück F5, um es erneut zu versuchen.</p>
+    <p lang="en">The menu could not load. Press F5 to try again.</p>
+  </div>
+  <button type="button" aria-describedby="ladehinweis"><span lang="en">Reload</span><span lang="de">Neu laden</span></button>
+</main>
+<template id="spielfeld">
+<div id="buehne"><canvas id="raum" width="1920" height="1200"></canvas><canvas id="tafel"></canvas><div id="zeichen"></div></div>
+<div id="warten"><i></i><p><span lang="en">Opening the doors…</span><span lang="de">Gleich geht das Tor auf.</span></p></div>
+</template>
+<script src="./projektpfad.js"></script>
+<script>
+  if (!window.__plus2590) throw Error("Missing project configuration")
+  try {
+    const saved = window.__plus2590.lokal.getItem('taktil.sprache')
+    if (/^de([-_]|$)/i.test(saved?.trim() || '')) document.documentElement.lang = 'de'
+  } catch {}
+
+
+  const vorlage = document.getElementById('spielfeld')
+  function raum() { document.body.append(vorlage.content.cloneNode(true)) }
+  const alt = document.documentElement.dataset.start === 'alt'
+  let laedt = false, erstesPlakat323=true
+  if (!alt) window.zumPlakat = (spieler = false, einladung = '', stumm = false) => {
+    if (laedt || document.getElementById('einlass')) return
+    laedt = true
+    const fortgang = document.getElementById('menue-laden')
+    const erneut = fortgang.querySelector('button')
+    erneut.onclick = () => location.reload()
+    erneut.hidden = true
+    fortgang.hidden = false
+    const geduld = setTimeout(() => { erneut.hidden = false }, 12000)
+    function ende() {
+      clearTimeout(geduld)
+      fortgang.hidden = true
+    }
+    if (document.getElementById('buehne')) {
+      for (const id of ['buehne', 'warten', 'warnschild', 'maus']) document.getElementById(id)?.remove()
+      history.replaceState(null, '', globalThis.__plus2590.basis)
+
+    }
+    const erste = []
+    const notiere = e => {
+      if (!erneut.hidden && (e.key === 'Tab' || e.target === erneut && (e.key === 'Enter' || e.key === ' '))) return
+      if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing || e.repeat || e.key === 'F5') return
+      e.preventDefault()
+      if (erste.length < 48) erste.push({ key: e.key, code: e.code, shiftKey: e.shiftKey })
+    }
+    addEventListener('keydown', notiere, true)
+    const foto=erstesPlakat323?new Image():undefined
+    erstesPlakat323=false
+    if(foto){
+      foto.fetchPriority='high'
+      foto.src='./anfang/orte/barn.webp'
+    }
+    import('./anfang/vorraum.js').then(m => {
+      laedt = false
+      removeEventListener('keydown', notiere, true)
+      ende()
+      return m.oeffne({ erste, foto, raum, spieler, einladung, stumm })
+    }).catch(fehler => {
+      console.error(fehler)
+      laedt = false
+      removeEventListener('keydown', notiere, true)
+      ende()
+      const hinweis = document.getElementById('menuefehler')
+      hinweis.hidden = false
+      const neu = hinweis.querySelector('button')
+      neu.onclick = () => location.reload()
+      neu.focus()
+    })
+  }
+  window.zumPlakat(location.hash === '#profilwechsel')
+</script>
+</html>

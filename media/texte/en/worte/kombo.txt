@@ -1,0 +1,39 @@
+ruhig: Plenty of time.
+fliessend: Still rolling.
+schnell: One more already.
+vorschnell: Back in time.
+vier: A whole side.
+ersteVier: So that's how it goes.
+mehr: Room for another.
+sicherer: I know that one.
+bestwert: This one's a keeper.
+
+ruhig: I'll let it play out.
+fliessend: The sleeve's still on the table.
+schnell: I can hear the next one already.
+vorschnell: I'll take the long mix.
+vier: Time to turn the record over.
+ersteVier: I'll remember that one.
+sicherer: This one comes with me.
+an: Counter on.
+aus: Counter off.
+bestwert: Don't flip it yet.
+
+ruhig: My headphones are lying beside me.
+fliessend: My head was still in the first groove.
+schnell: The beat followed me home.
+vorschnell: One record ahead in my head.
+vier: My hand stayed on the fader all that time.
+ersteVier: I want to hear that part again.
+mehr: Still room in the case.
+sicherer: I can find that spot again.
+bestwert: I'll stay for one more side.
+
+ruhig: There was always room for one more bar.
+fliessend: The record ended and I was still dancing.
+schnell: I played the hi-hats on my keys all the way home.
+vorschnell: The next record is already in my hand.
+vier: Both sides in one sitting.
+ersteVier: I could have spent the whole night on that one.
+sicherer: I remember exactly where I lifted my hand.
+bestwert: Let's hear what's on the other side.

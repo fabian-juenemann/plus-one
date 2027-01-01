@@ -1,0 +1,28 @@
+# Zeilen mit Lücken. Das Spiel setzt Wörter aus klangwoerter.txt ein, am liebsten solche mit Tasten, die gerade wackeln.
+# <1> ein Wort, <2> ein zweites mit demselben Anfangsbuchstaben.
+# Keine Zeile darf einen Griff versprechen („Bass raus“), denn hier hängt kein Wirkwort daran.
+raum: ueberall
+
+[vorlage]
+Heute nur <1>.
+<1>, und sonst nichts.
+Ich sage nur <1>.
+Mehr <1> geht nicht.
+Ohne <1> läuft hier gar nichts.
+Zu viel <1> gibt es nicht.
+Erst <1>, dann <2>.
+<1> und <2>, mehr braucht es nicht.
+<1>, <2>, und alle wissen Bescheid.
+Handschriftlich auf der Hülle: <1>.
+<1>. Habt ihr nicht kommen sehen.
+Auf dem Etikett steht nur <1>.
+Einsortiert unter <1>, direkt vor <2>.
+Auf dem Flyer stand <1>. Stimmt.
+Fragt mich nach <1>, nicht nach der Uhrzeit.
+Edding auf Klebeband: <1> links, <2> rechts.
+Mit Kreide auf der Box: <1>.
+Von <1> versteht ihr was, das sieht man.
+Das Fach mit <1> ist fast leer. Warum wohl.
+<1>. Mehr muss auf keinem Plakat stehen.
+Weniger reden, mehr <1>.
+Im Zweifel <1>.

@@ -1,0 +1,217 @@
+raum: kstreet
+
+[ankommen]
+Schön, dass ihr heute hier seid. Gerade heute.
+Alle da, das reicht.
+Auch heute hier.
+Spät geworden.
+Du bist da.
+Noch den Schal.
+Schön, dass du heute kommst.
+Den guten Pullover noch an.
+So leer war die {bahn:Bahn} hierher noch nie.
+Ich hab vorhin noch den Tisch abgeräumt.
+
+[groove]
+Glöckchen? Das war die {hihat:Hi-Hat}.
+Keiner muss ein Gedicht aufsagen. Tanzen reicht.
+Nein, keine Weihnachtslieder. Auch nicht als Remix.
+Ich packe jetzt den Bass {bass_weg:ein}.
++ Schleife {bass_weg:drum}.
++ Und wieder {bass_da:aus}.
+Vier Kerzen, vier Viertel.
+Etwas {echo:Echo}. So klingt die leere Stadt.
+Mehr {hihat:Hi-Hat}. Das ist das ganze Lametta.
+Zu Hause fragen sie, wo ihr bleibt. Hier.
+Kein Kerzenlicht, aber die Pegel leuchten schön.
+Nächstes Jahr wieder? Erst mal heute.
+Grüß sie von mir.
+Noch kalte Hände.
+Alle {laternen_an:Laternen} an.
+Eben noch am Tisch.
+Ich fahr erst spät.
+Noch ein {echo:Klingeln}
+Dieses Jahr mit {kick:Kick}
+Nur die {rille:Seite} B
+Wie die {hihat:Becken} klingen.
+Ein altes {rille:Knistern}
+Der {hall:Hall} von früher
+Die erste für dich
+Das {rille:Knistern} kenn ich.
+Die vom letzten Jahr
+Leise die Höhen {hoehen_weg:weg}
+Noch eine {rille:Platte} Zeit.
+Das gute Hemd.
+Kalt am Tor.
+Teil mit mir.
+Etwas {wind:Zugluft}
+Das {klick:Knacken} da
+Die {rille:Seite} A
+Leiser {hall:Hall} nur
+Der alte {bass:Bass}
+Dein erstes {rille:Vinyl}
+Leise am {regler:Knopf}
+Lass alles an
+Leise {klick:klackt} es
+Die {rille:Nadel} kennt das
+Alles {dunkel:dunkel} hier
+Die {kick:Kick} fürs Fest
+Heute lass ich das Licht an.
+Ich riech noch nach Essen.
+So viel Lametta hatten wir nie.
+Im Kragen kratzt die Wolle.
+Ich hab was für dich dabei.
+Das hier war mal dein Geschenk.
+Die {kick:Kick} bleibt heute länger.
+Die {kugel:Kugel} lass ich hängen.
+Der {bass:Bass} ist auch noch eingepackt.
+Am {regler:Fader} ist es wärmer.
+Das {holz:Holz} hier riecht nach draußen.
+Für heute hab ich diese {rille:Seite}
+Ein langer {hall:Hall} unter der Kugel.
+Das Licht von den {laternen_an:Laternen} reicht.
+Keiner fragt, warum du heute hier bist.
+Die {kugel:Kugel} ist der ganze Schmuck am Pult.
+Im Bus hatte ich die Platte auf den Knien.
+Für die, die heute bis um 8 arbeiten,
++ heb ich noch eine ganze Seite auf.
+Ich geh nachher mit dir bis zur {bahn:Bahn}
+Die {rille:Platte} hab ich vorhin noch verschenkt
++ und mir für heute Abend ausgeliehen.
+Vom Geschenkpapier ist noch ein Stück
++ zwischen Hülle und {rille:Platte} geblieben.
+Der {bass:Bass} hier kommt mir heute gerade recht.
+Auf dem Hinweg waren die Straßen so leer,
++ ich hab das erste {echo:Echo} schon vor mir gehört.
+Die kleinen Lichter auf dem {regler:Mixer} lass ich an.
+Ich hab die {rille:Platte} mit beiden Händen getragen,
++ damit die Ecken an der Hülle ganz bleiben.
+Für die, die heute erst nach Hause kommen,
++ wenn hier schon die letzte {rille:Platte} läuft.
+Einmal die Laternen {laternen_aus:aus} und die {kugel:Kugel} an
++ damit ich sehen kann, wer noch da ist.
+
+[drop]
+Draußen friert die Stadt, und hier drin tropft das Dach.
+Genau die von dir.
+Die bleibt bei mir.
+Die war für heute.
+Ja, das Fest.
+Die für uns.
+Gute Wahl.
+Die Hülle heb ich dir auf.
+Ich hatte die noch gar nicht.
+Es ist noch lang nicht morgen.
+Die hier hab ich heute erst ausgepackt.
+Das Papier lass ich dir unter dem Pult liegen.
+
+# hands: first
+[aufbau Alle]
+Für heute
+{jetzt:Aufheben}
+
+# hands: flowing
+[aufbau Gipfel Nicht nachsehen]
+Ich hab die Hülle noch nicht aufgemacht.
+Ich weiß ja, von wem sie ist.
+Auf die erste Seite.
+{jetzt:Nadel}
+
+# hands: flying
+[aufbau Gipfel Rückgabe]
+Du hast mir damals noch beim Einpacken geholfen.
+Jetzt falte ich das Papier wieder auseinander
+und lese, was du innen auf die Hülle geschrieben hast.
+Spiel sie bitte noch
+{jetzt:heute}
+
+[aufbau Lichterkette]
+Alle {laternen_aus:Laternen} aus, und keiner war es.
+Ich suche den Stecker.
+Der hier ist es nicht.
+Der auch nicht.
+Aber der hier.
+{jetzt+laternen_an:Es leuchtet}
+[kurz]
+{laternen_aus:Aus}.
+{jetzt+laternen_an:Leuchtet}
+
+# hands: first
+[aufbau Nadel]
+Den Anfang
+für die {jetzt:Letzten}
+
+# hands: flowing
+[aufbau Paket auf]
+Ich hab das Papier aufgehoben.
+Das reicht noch mal um die Hülle.
+Diesmal bin ich dran mit
+{jetzt:Einpacken}
+
+# hands: finding
+[aufbau Paket]
+Ich hab dir eine Seite aufgehoben.
+Die
+{jetzt:lange}
+
+[aufbau Schleife]
+Schleife ab.
+Papier ab.
+Noch mehr Papier.
+{jetzt:Bescherung}
+
+# hands: finding
+[aufbau Warm]
+Kalte Finger sind hier schnell wieder
+{jetzt:warm}
+
+# hands: first
+[break Draht]
+Ein {klick:Klack} am Stecker.
+
+# hands: flying
+[break Einpacken]
+Ich leg die Hände um das {glas:Glas} von vorhin.
+
+# hands: finding
+[break Hören]
+Den Saal ganz leise.
+
+[break Kerze]
+Eine {laternen_an:Laterne} brennt.
+Kurz reicht das.
+[kurz]
+{laternen_an:Eine}.
+Genug.
+
+# hands: flowing
+[break Licht]
+Ein Licht an den {laternen_an:Laternen}
+
+[break Schnee]
+Alles weg.
+So klingt Schnee.
+
+[break Stille Nacht]
+Na gut.
+Kurz stille Nacht.
+
+# hands: finding
+[uebergang Auspacken]
+Die eine ist von dir.
+Die andere von {tausch:mir}
+
+# hands: flying
+[uebergang Eine dazu]
+Eine fehlt noch in dem Stapel.
+Die hab ich bei mir in die Kiste gesteckt.
+Du kriegst sie {tausch:jetzt}
+
+# hands: flowing
+[uebergang Geschenk]
+Das Papier von der ersten hab ich noch.
+Die zweite pack ich {tausch:aus}
+
+[uebergang Umtausch]
+Alte Platte, kein Kassenbon.
+Trotzdem {tausch:Umtausch}

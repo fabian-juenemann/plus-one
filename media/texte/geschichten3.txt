@@ -1,0 +1,152 @@
+# Die Geschichten vom dritten Abend. Danach fängt es wieder beim ersten an.
+abend: 3
+
+raum: kstreet
+[geschichte Sonnenbrille 1]
+Vorhin kam sie ohne Sonnenbrille. Kurz Unruhe.
+Dann zog sie sie aus der Jacke.
+Alle atmen auf.
+
+[geschichte Der Große 1]
+Der Große hat jemanden mitgebracht.
+Seine Mutter. Sie geht ihm bis zum Ellbogen.
+Sie steht hinter ihm und macht die Augen {augen_zu:zu}.
+Jetzt weiß man, woher er das hat.
+
+[geschichte Zwei 1]
+Der Zopf ist heute allein da.
+Alle zwei Minuten ein Blick zur Treppe.
+Auf der Treppe: keine Mütze.
+
+[geschichte Zwei 2]
+Da kommt eine gelbe Mütze die Treppe runter!
+Falscher Kopf drunter.
+Schöne Mütze, sagt der Zopf trotzdem.
+
+[geschichte Fächer 1]
+Ihr Fächer liegt zu Hause auf dem Kühlschrank.
+Sie nimmt einen Bierdeckel.
+Für eine Ameise würde es reichen.
+
+[geschichte Zettel 1]
+Am Pult liegt ein Zettel: Bitte mal was mit Geige.
+Unterschrieben hat das Kabel.
+Das Kabel sagt dazu nichts.
+
+raum: rombus
+[geschichte Sonnenbrille 2]
+Sie liest. In der ersten Reihe. Ein Buch.
+Auf der Eins blättert sie um.
+An der großen Stelle macht sie ein Eselsohr.
+
+[geschichte Der Große 2]
+Die Mutter vom Großen tanzt seit zwei Stunden.
+Der Große bringt ihr Wasser.
+Trink du mal, sagt sie, du bist ja ganz blass.
+
+[geschichte Zwei 3]
+Die Mütze ist da! Nass bis auf die Socken.
+Rad kaputt, Bus weg, gelaufen.
+Der Zopf sagt gar nichts und rubbelt.
+
+[geschichte Zwei 4]
+Zwei Socken hängen über der Nebelmaschine.
+Nach zwei Platten sind sie trocken.
+Sie riechen jetzt nach Club. Für immer.
+
+[geschichte Fächer 2]
+Die ganze Reihe faltet ihr Fächer aus Flyern.
+Sie prüft jeden einzeln.
+Der vom Steuerberater hält am besten.
+
+[geschichte Schiebetor 1]
+Das Schiebetor klemmt, offen ist nur ein Spalt.
+Alle kommen seitlich rein, auch die Schmalen.
+Drinnen laufen ein paar noch wie auf einer Pyramidenwand.
+
+raum: kisskat
+[geschichte Sonnenbrille 3]
+Einer im Harness liest ihr aus dem Buch vor.
+Er macht alle Stimmen.
+Bei der Hexe klatscht sie. Einmal.
+
+[geschichte Der Große 3]
+Die Mutter vom Großen trägt jetzt Harness.
+Der Große wollte keins.
+Familienfoto! Vierzig Leute drängeln sich mit rein.
+
+[geschichte Zwei 5]
+Mütze und Zopf sollen sich ein Pferdekostüm teilen.
+Keiner will hinten sein.
+Jetzt hängt das Pferd an der Garderobe.
+
+[geschichte Zwei 6]
+Zwei Fremde haben das Pferd genommen.
+Vorn will nach links. Hinten will sich hinsetzen.
+Es ist trotzdem das schnellste Pferd im Raum.
+
+[geschichte Fächer 3]
+Eine Fremde nimmt sich vier Flyer und fächelt mit.
+Im ganzen Raum wird es kühl.
+Sie nickt der Fremden zu. Unter Kolleginnen.
+
+[geschichte Schneider 1]
+An der Garderobe näht einer lose Riemen an.
+Kostet nichts, sagt er, aber halt still.
+Heute hält hier alles.
+
+raum: housegarden
+[geschichte Sonnenbrille 4]
+Sie ist auf der letzten Seite.
+Sie macht das Buch zu und atmet aus.
+Dann fängt sie wieder vorn an.
+
+[geschichte Der Große 4]
+Die Mutter vom Großen schläft im besten Sessel.
+Der Große stellt sich vor die Lampe.
+Er kann das gut, im Weg stehen.
+
+[geschichte Zwei 7]
+Die Mütze gesteht: Das Rad war gar nicht kaputt.
+Falsch abgebogen. Dreimal.
+Der Zopf malt ihr einen Plan auf die Serviette.
+
+[geschichte Zwei 8]
+Auf der Serviette steht auch eine Adresse.
+Die Mütze faltet sie sehr klein und sehr ordentlich.
+Sie wohnt jetzt unter der Mütze.
+
+[geschichte Fächer 4]
+Der Fächer ist da! Er kam mit dem Nachtbus.
+Ihr Mitbewohner hat ihn gebracht, im Schlafanzug.
+Der Mitbewohner bleibt. Der Schlafanzug auch.
+
+[geschichte Teppich 1]
+Unter dem Teppich ist noch ein Teppich.
+Darunter ist wieder einer.
+Beim sechsten hat die Forschung aufgehört.
+
+raum: barn
+[geschichte Sonnenbrille 5]
+Sie legt dir ihr Buch aufs Pult.
+Ein Eselsohr ist drin, genau bei deiner Stelle.
+Da hört sie immer auf, sagt sie. Damit es noch kommt.
+
+[geschichte Sonnenbrille 6]
+Du gibst ihr das Buch zurück.
+Du hast auch ein Eselsohr gemacht.
+Sie sucht es, sie findet es, sie {laecheln:lächelt}.
+
+[geschichte Der Große 5]
+Der Große trägt seine Mutter zum Tor. Sie wollte das so.
+Sie winkt von da oben wie eine Königin.
+Nächste Woche wieder, ruft sie.
+
+[geschichte Zwei 9]
+Die Mütze biegt am Tor falsch ab.
+Der Zopf pfeift.
+Die Mütze kommt zurück und nimmt die Hand.
+
+[geschichte Fächer 5]
+Die Sonne ist da, und jetzt fächelt sie der Sonne zu.
+Die hat es auch mal verdient.

@@ -1,0 +1,518 @@
+raum: berghall
+
+[ankommen]
+Der {boden:Boden} zittert schon im Flur.
+Erst mal stehen bleiben und hochsehen.
+Es heißt, hier kommt keiner rein. Ganz schön voll dafür.
+Vier {bass:Boxen}, und alle schauen dich an.
+So viele Stufen.
+Die Stufen im Fuß.
+Gleich ins {dunkel:Dunkel}
+Hand ans Eisen.
+Die Höhe.
+Die {decke:Decke} so weit weg.
+Hinter der Treppe Licht.
+Ich dachte, das Geländer wär kalt.
+Unten auf der Treppe ging mein Fuß schon mit.
+Na, doch noch reingekommen.
+
+[groove]
+Zieh den {dumpf:Filter} zu, bis nur der Boden übrig ist.
++ Jetzt langsam {hoehen_da:auf}.
+Höhen {hoehen_weg:raus}. Jetzt hört ihr den Beton.
+Eine Sekunde {still:Ruhe}. Das war sie.
+{dumpf:Dumpf}, als wärst du noch in der Schlange.
++ Und {hoehen_da:drin}.
+@urteil Licht {dunkel:aus}. Es war eh zu viel.
+Das {blau:Blau} kriecht am Gitter hoch.
+{hell:Licht} gibt es vielleicht später.
+Der {strahl:Strahl} steht. Der Staub darin nicht.
+Vier Schläge {strobo:Strobo}, danach ist es {dunkel:dunkler} als vorher.
+Bis der {nebel:Nebel} oben ankommt, ist die Platte vorbei.
+Noch ein {strahl:Strahl}, und ganz hinten {pfiffe:pfeift} einer.
+Alle {strahlen_weg:Strahlen} aus. Nur an der Bar bleibt es {blau:blau}.
+Acht Minuten, und erst jetzt kommt die {hihat:Hi-Hat}.
+Die {kick:Kick} ist trocken, der Raum macht den Rest.
+Ganz hinten in der {rille:Platte} redet jemand.
+Die {stimme:Stimme} sagt ein einziges Wort, alle vier Minuten.
+Vier Schläge, dann wieder vier. Das ist der ganze Plan.
+Den {rille:Titel} suche ich selbst seit zehn Jahren.
+Weit und breit kein Refrain.
+@urteil Erst nach vier Minuten passiert etwas. Genau richtig.
+Ich drehe seit zehn Minuten an einem {regler:Knopf}.
+Die nächste {rille:Platte} ist älter als die Hausordnung.
+Der {regler:Kanal} bleibt offen, bis einer geht.
++ Es geht keiner.
+Nicht schneller werden. {bass:Schwerer} werden.
+Noch ein {regler:Millimeter}, mehr braucht der Raum nicht.
+Exakt so. Nichts {regler:anfassen}.
+Ein {melodie:Synthesizer}, kaum lauter als die Lüftung.
+Kurz {still:nichts}. Sogar das war laut.
+Nächster {regler:Handgriff} in vier Minuten.
+Der {hall:Hall} hier kommt nicht aus dem Gerät.
+Früher kam hier Strom raus. Heute {strahl:auch}.
+Rechts die {schritte:Treppe}. Oben tanzt man anders.
+Das Gitter links klirrt im {klappern:Takt}.
+Der {wand:Beton} ist warm geworden. Das wart ihr.
+Vom Geländer aus sieht das aus wie Wetter.
+Der {boden:Boden} klebt, das gehört sich so.
+Den {wand:Beton} beeindruckt hier nichts mehr.
+Da vorn hat einer die Augen {augen_zu:zu}. Seit Samstag.
+Komplett schwarz angezogen. Diesmal hat es {blick:geklappt}.
+Der da hinten {klatschen:klatscht} nie. Heute schon.
+Ausgeschlafen, Espresso, frisches {kleid:Hemd}. Ihr macht mir Angst.
+Wo warst du? {bar:Eis} essen. Im Club? Im Club.
+Da hinten {nicken:nickt} einer seit drei Platten. Den brauche ich.
+Zwei Stunden an derselben Stelle. Guter {boden:Platz}.
+Drei Stunden. Gefühlt zwei {rille:Platten}.
+Gestern hat auch schon jemand gesagt: noch eine.
+3 Uhr, 5 Uhr, 9 Uhr. Dieselben Leute.
+Um 7 wird es hier {schritte:voller}, nicht leerer.
+9 Stunden {rille:Platten}, und 2 Kisten sind noch {holz:zu}.
+Zug im Treppenhaus.
+Für die ganz oben.
+Ein Stoß im {boden:Boden}
+Der {strahl:Strahl} reicht.
+Den {laser:Laser} höher.
+Die {halo:Ringe} an.
+Licht an die {wand:Wand}
+Licht von der {bar:Bar}
+Den {nebel:Nebel} höher.
+Augen {augen_zu:zu} bei der.
+Jedes zweite {nicken:Nicken}
+Ich will mal hören.
+Der {pfiffe:Pfiff} war nah.
+Stempel fast weg.
+Die {kick:Kick} von unten.
+Die Trommeln {kick_weg:aus}
+Hall bis ganz oben.
+Hell an der {wand:Wand}
+Stell die Höhen {hoehen_weg:ab}
+Tief in den {bass:Bass}
+Die {kick:Kick} hält das.
+Nur ein {laser:Laser}
+Einmal quer {echo:zurück}
+Nur {nebel:Dunst}
+Licht {strahl:quer}
+Ganz {dunkel:schwarz}
+Unten an der {bar:Bar}
+Hoch zur {decke:Decke}
+Einer {nicken:nickt} mit.
+Nach oben?
+Ich wart unten.
+Ich bleib.
+Ein {summen:Summen}
+Ein {boden:Tritt}
+{kick:Kick} bleibt.
+Den {bass:Bass} vor
+Licht am Pult {dunkel:aus}
+Kein {kick_weg:Schlagzeug} mehr
+Tiefes {blau:Blau}
+Eine {rille:Seite} lang
+{hihat:Blech} dazu
+Ein ganzer Takt {hall:Hall}
+Ein {strahl:Strich} Licht
+Das {klick:Relais}
+Ich mag die Stelle {dunkel:dunkel}
+Hinter der Treppe {blau:Blau}
+Einmal {weiss:Weiß} bis zur Wand.
+Und die Strahlen {strahlen_weg:weg}
+Ein {strahl:Strahl} durch den Staub.
+Die {stampfen:Sohlen} hör ich einzeln.
+Ich seh erst eure {haende:Hände}
+Der {bass:Bass} geht bis an die Tür.
+Im Gang klang die viel tiefer.
+Ich hör euch nur beim {lachen:Lachen}
+Es riecht nach warmem Staub.
+Ich teil mein {glas:Glas} mit dir.
+Seit 11 Uhr hier?
++ Gestern um 11, sagst du.
+@80-100 Ich brauch kurz die Treppe.
+Den Schlag am {boden:Boden} lassen.
+Der {bass:Bass} bis unters Dach.
+Die {kick:Kick} kommt ganz allein.
+Das ist ein langer {hall:Weg}
+Ein {echo:Echo} an die Rückwand.
+Die {hihat:Becken} bleiben unten.
+Aus dem {nebel:Nebel} ein {strahl:Strahl}
+Bis fast an die {decke:Decke} drehen.
+Ich hör das Vinyl {rille:knistern}
+Die Höhen nur ein Stück {hoehen_weg:weg}
+Alle Strahlen {strahlen_weg:aus} für die {kick:Kick}
+Ein Blick auf die {rille:Rille}
+Das {blau:Blau} lass ich ausklingen.
+Der Rest vom Schlag als {echo:Echo}
+Da fehlt noch etwas {bass:Bass}
+Mal ganz ohne {kick_weg:Kick}
+Ein {klick:Klick} aus der Anlage.
+Ganz ohne Hall die {kick:Kick}
+Der {regler:Regler} steht auf 6.
+Bei 33 noch ein bisschen Luft.
+Ein {rille:Knacks} am Anfang der Platte
++ den hab ich seit 20 Jahren mit auf der Kassette.
+Erst mal die lange Fassung.
+Bis oben in die {halo:Ringe}
+Die {rille:Seite} ist noch nicht durch.
+Die einen seit Samstag, die anderen seit dem Frühstück.
+Der Aufkleber hält noch vom letzten Mal.
+Auf meinem Ärmel ist ein Rest von der {wand:Wand}
+Ich lass die {decke:Decke} einmal hell werden
++ und mach es unten wieder {dunkel:dunkel}
+Von hier sieht man durchs Gitter der Treppe.
+Ich hör den {pfiffe:Pfiff} durch den Kopfhörer.
+Den ganzen Weg zur {bar:Bar} im selben Schritt.
+Am Pfeiler da stand ich letzten Sonntag
++ bei der gleichen {rille:Platte} wie jetzt.
+Einen dünnen {laser:Laser} quer über den Raum.
+Ich krieg ein {nicken:Nicken} aus der letzten Reihe.
+@abend2 Ich hab dich hier im Hellen nie gesehen.
+@85-100 Ich geh ein Stück mit bis zur Treppe.
+Du erkennst das Vinyl an der hellen Stelle.
+Am {regler:Regler} geht es noch ein kleines Stück.
+Den letzten {strahl:Strahl} lass ich auf die Wand fallen.
+Ich lass den {hall:Hall} noch bis zur Treppe kommen.
+Ich kann die {rille:Seite} nach dem Aufkleber finden.
+Die {decke:Decke} hör ich eine ganze Weile später.
+Den {bass:Bass} einmal durch die ganze Halle schicken.
+Ein Takt aus dem Synthie reicht mir dafür.
+Ich probier hier manchmal aus, wie lange
++ ich die Hand auf dem {regler:Fader} lassen kann,
++ ohne dass ich mich doch noch einmische.
+Den Filter {dumpf:zu} und schon steh ich wieder
++ auf der Treppe, noch einen Absatz tiefer
++ und jetzt mach ich die Höhen ganz {hoehen_da:auf}
+Vom alten Etikett ist nur der Preis noch da.
+Ein Ohr an der {rille:Platte} und eins hier unten.
+Zweimal stand ich schon mit der Hülle hier
++ und zweimal hab ich die {rille:Platte} wieder eingepackt.
+Die {wand:Wand} am anderen Ende kenn ich vom Hören.
+Den {bass:Bass} von hier oben hör ich ganz anders
++ als damals unten an der Wand.
+Das bisschen {nebel:Nebel} geht mir da oben verloren.
+Von hier ist es ein langer Weg bis zu den {halo:Ringen}
+Ich kann von hier aus die {rille:Rille} gerade noch sehen.
+Den {hall:Hall} auf dem Schlag hatte ich so lang in Erinnerung.
+Den {regler:Fader} einmal bis an den kleinen Kratzer hier.
+
+[outfit]
+&grosser Trägerhemd, Augen {augen_zu:zu}, eigene Zeitzone.
+&brille So dunkel, und die {kleid:Brille} bleibt auf.
+&zopf Der {haare:Zopf} schwingt auf die Zwei und die Vier.
+&blaumann Der {blick:Schnurrbart} kennt hier jeden.
+&brille Die schmale Brille.
+&tuerkis Schönes Türkis.
+&zopf Wie der {haare:Zopf} hält.
+&grosser Wie du {nicken:nickst}
+&muetze Die {muetze:Mütze} kenn ich blind.
+&grosser Ich mag deinen halben Takt.
+&zopf Den langen {haare:Zopf} kenn ich vom Tanzen.
+&brille Die Brille steht dir auch im Halbdunkel.
+
+# hands: first
+[aufbau Auszeit]
+Den Takt
+mit {jetzt:Gewicht}
+
+# hands: finding
+[aufbau Dahinter]
+Hinter der Wand noch ein Ton.
+Und noch
+{jetzt:einer}
+
+# hands: flowing
+[aufbau Der Weg]
+Die Stufen runter hört man das Stück
+Schritt für Schritt ein bisschen besser.
+Am Fuß der Treppe
+{jetzt:alles}
+
+# hands: finding
+[aufbau Gewicht]
+Ein Stück noch auf den {regler:Fader}
+Jetzt hat er
+{jetzt:Gewicht}
+[kurz]
+{regler:Dreh}
+{jetzt:Schwer}
+
+# hands: flying
+[aufbau Gipfel Aufheben]
+Ich wollte sie erst oben spielen.
+Dann hab ich mir die erste Minute im Kopfhörer angehört
+und bin mit der Platte in der Hand
+die ganze Treppe wieder runter.
+Für den allerersten
+{jetzt:Schlag}
+
+# hands: flying
+[aufbau Gipfel Hintere Reihe]
+Von hier aus kann ich euch da hinten kaum sehen.
+Wenn ich die Kick {kick_weg:rausnehme}
+und der letzte Schlag hinten an der Wand ankommt,
+hör ich aber bis zu euch.
+Ihr mich auch?
+{jetzt:Antwort}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Antwort}
+
+[aufbau Letzte Lampe]
+Eine Lampe nach der anderen {dunkel:aus}.
+Die letzte bleibt.
+{jetzt:Stromausfall}
+[kurz]
+Nur {dunkel:eine}.
+{jetzt:Aus}
+
+# hands: flowing
+[aufbau Nachhall]
+Der erste Schlag ist schon lange weg.
+Ich schick ihm einen zweiten {echo:hinterher}
+Bis zur Wand.
+{jetzt:Zurück}
+[kurz]
+{echo:Echo}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Nacht]
+Egal was die Uhren sagen.
+Hier drin ist
+{jetzt:Nacht}
+
+[aufbau Noch eine]
+Nur noch eine.
+Das sagt ihr seit {dunkel:Samstag}.
+Also {jetzt:noch eine}
+[kurz]
+{dunkel:Eine}?
+Na {jetzt:gut}
+
+# hands: flowing
+[aufbau Näher]
+Ich hätte die Anlage fast lauter gemacht.
+Dabei wollte ich nur die Kick
+ein kleines Stück
+{jetzt:näher}
+
+# hands: finding
+[aufbau Platz]
+Auch für den letzten Platz hinten an der Wand.
+{jetzt:Bass}
+
+# hands: finding
+[aufbau Samstag]
+Was war gestern?
+Keine Ahnung.
+{jetzt:Sonntag}
+
+# hands: first
+[aufbau Schalter]
+Ein {klick:Klick}
+Ein {jetzt:Schlag}
+[kurz]
+{klick:Klick}
+{jetzt:Schlag}
+
+[aufbau Schlange]
+Drei Stunden anstehen.
+Noch zwei vor dir.
+Er schaut kurz.
+{jetzt:Und rein}
+
+# hands: finding
+[aufbau Stufe]
+Von der Treppe noch ein Absatz.
+Dann
+{jetzt:unten}
+
+# hands: flowing
+[aufbau Takt]
+Ich zieh die Kick {kick_weg:raus}
+Wie lang ich sie noch unten im Boden höre.
+Da ist sie noch.
+Und
+{jetzt:drauf}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Drauf}
+
+# hands: flowing
+[aufbau Tür]
+Wenn ich die Tür jetzt aufmachen könnte,
+würde ich den Bass {bass_weg:rausschicken}
+Bis an die Schlange.
+{jetzt:Rein}
+[kurz]
+{bass_weg:Raus}
+{jetzt:Rein}
+
+# hands: first
+[aufbau Unten]
+Hier unten
+{jetzt:Strom}
+
+# hands: finding
+[aufbau Weiter]
+Wer sagt eigentlich, dass ein Takt hier
+{jetzt:endet}
+
+# hands: flying
+[aufbau Zwei Uhren]
+Ich wollte schon immer wissen,
+wie es klingt, wenn die beiden Uhren da oben
+zur selben Zeit einen Schlag auslassen.
+Ich nehm ihn {kick_weg:weg}
+{jetzt:Weiter}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Weiter}
+
+[break Atem]
+Man hört alle atmen.
+Und die {summen:Lüftung}.
+
+# hands: first
+[break Bis]
+Bis oben.
+
+# hands: flying
+[break Fenster]
+Das große Fenster lass ich im {dunkel:Dunkeln}
+
+# hands: flowing
+[break Halle]
+Ich hör hinten die {schritte:Schritte}
+
+[break Höhe]
+Kopf in den Nacken.
+Da oben ist noch mehr Raum.
+
+# hands: flying
+[break Pause]
+Den kurzen Schlag hier kann ich euch ersparen.
+
+# hands: flowing
+[break Rille]
+Der kleine Rest von der {rille:Rille}
+
+# hands: first
+[break So]
+Das {summen:Summen}
+
+# hands: flowing
+[break Stahl]
+Der Stahl klingt nach.
+
+[break Stütze]
+Rücken an die {saeule:Stütze}.
+Sie hält.
+[kurz]
+{saeule:Stütze}.
+Hält.
+
+# hands: finding
+[break Treppe]
+Die {schritte:Schritte} oben.
+
+# hands: finding
+[break Uhr]
+Die Uhren da oben.
+
+# hands: flying
+[break Weite]
+Neben der {wand:Wand} ist der Ton noch da.
+
+[drop]
+Und wenn morgen einer fragt, wir waren einfach tanzen.
+Es gibt kein Video davon. Zum Glück.
+Jetzt redet auch keiner mehr über die Schlange.
+@urteil Alle Hände unten, alle Augen zu, alles richtig.
+Die ganze Höhe.
+So kenn ich sie.
+Das reicht weit.
+Erst mal so.
+Keine Eile mehr.
+Tief unten.
+Da unten.
+Bleibt drin.
+Weit genug.
+@weiter Der {bass:Bass} bleibt hier vorn.
+Von hier oben auch.
+Ich geh nicht weit.
+Dafür bin ich geblieben.
+Darunter ist noch Platz.
+Ich hab die Hand schon weg.
+Ich schau nur, wo der nächste {regler:Fader} steht.
+Der {bass:Bass} reicht bis oben an die Uhren.
+Das war der Teil, der draußen gefehlt hat.
+Ich wär jetzt gern der da an der Box.
+Vom Ende der Treppe klingt er wieder anders.
+So lange hat die Seite früher nicht gedauert.
+
+# hands: flowing
+[uebergang Ablösung]
+Die alte läuft noch.
+Ich stell die neue {tausch:daneben}
+
+# hands: flowing
+[uebergang Auflegen]
+Den letzten Schlag von der nehme ich mit.
+Der Rest ist {tausch:neu}
+
+# hands: finding
+[uebergang Etage]
+Die hier bleibt unten.
+Die darf {tausch:rauf}
+
+# hands: flying
+[uebergang Flur]
+Die hier raus und die andere leise dazu.
+So klingt es, wenn ich im Treppenhaus die Etage {tausch:wechsle}
+
+# hands: flowing
+[uebergang Höhe]
+Die eine klingt bis unter die Decke.
+Jetzt die andere {tausch:darunter}
+
+# hands: flowing
+[uebergang Nacht]
+Eine ist vom Samstag.
+Die vom Sonntag ist jetzt {tausch:dran}
+
+[uebergang Naht]
+Sucht die Naht.
+Da war {tausch:sie}
+
+# hands: flying
+[uebergang Platz]
+Bis an die Kante lass ich die nächste ran.
+Da, wo der tiefe Ton von der ersten aufhört, setzt sie {tausch:ein}
+
+# hands: finding
+[uebergang Rüber]
+Die hier war lang.
+Der Bass geht {tausch:rüber}
+
+[uebergang Samstag und Montag]
+Vorhin war Samstag, gleich ist Montag.
+Dazwischen liegt nur diese {tausch:Platte}
+
+# hands: flying
+[uebergang Uhr]
+Beim letzten Wechsel hab ich noch auf die Uhr geguckt.
+Den hier mach ich nach {tausch:Gehör}
+
+[uebergang Wachwechsel]
+Wachwechsel am Pult.
+Keiner dreht sich {tausch:um}
+
+# hands: flying
+[uebergang Wand]
+Die erste ist noch nicht an der Rückwand angekommen.
+Vorne ist schon die andere {tausch:dran}
+
+[uebergang Zwei Minuten]
+Die beiden laufen schon seit zwei Minuten zusammen.
+Keiner hat es gemerkt.
+Jetzt den {tausch:Bass}

@@ -1,0 +1,605 @@
+raum: trezor
+
+[ankommen]
+Guten Abend. Oder was da {schritte:oben} gerade ist.
+Riecht nach {nebel:Nebel} und altem Eisen.
+Ein Meter bis zur ersten Reihe. Und ein paar {klappern:Stäbe}.
+Zwei Plattenspieler, eine {rot:rote} Lampe. Reicht.
+Kopf einziehen.
+Hier ist Schluss.
+Noch am Gitter.
+Kaltes Eisen.
+Das {klappern:Gitter}
+Sehr nah.
+Noch den Gang im Ohr.
+Ich finde die {regler:Regler} auch ohne Licht.
+So klingt das also hinter der Stahltür.
+Ich kann die Hand vom Gitter nehmen.
+Hinter den Stäben gleich das erste Gesicht.
+
+[groove]
+{hall_clap:Hall auf die} Clap, und der Keller hat plötzlich Platz.
+{bass_weg:Bass} weg. Jetzt hört ihr die Rohre.
++ Und {bass_da:zurück} damit.
+{dumpf:Filter} zu, bis es nur noch durch die Wand kommt.
++ Wand {hoehen_da:weg}.
+Die {hihat:Hi-Hat} ganz nach vorn. Die soll kratzen.
+Einen Schlag {still:nichts}. Länger halte ich das nicht aus.
+Am {regler:Filter} drehen, bis die erste Reihe hochschaut.
+Trockener {bass:Bass}, nasse Wände.
+Die {rille:Platte} hat einen Kratzer. Genau da wird sie gut.
+Seit Ewigkeiten keine Melodie. {nicken:Herrlich}.
+Da ist ja doch eine {melodie:Melodie}. Nicht weitersagen.
+Auf dem Etikett ist nur ein {rille:Stempel}.
+Da kratzt was. Das ist die {rille:Nadel}. Das bleibt.
+Diese {kick:Kick} klingt nach leerem Ölfass, und das ist schön.
+Am {klappern:Gitter} seht ihr sogar die Nadel.
+Mein Pult hält nur noch durch die {holz:Aufkleber}.
+Das Eisen ist warm. Das kommt von euren {klappern:Händen}.
+Hier schwitzt sogar das {tropfen:Rohr}.
+Dreißig Meter Gang. Auf dem Rückweg sind es {schritte:hundert}.
+Hier unten ist {dunkel:immer} drei Uhr.
+Zwischen Decke und Köpfen ist noch Platz für {nebel:Nebel}.
+Oben läuft House. Hier läuft {kick:das}.
+Um elf war der {boden:Boden} hier noch kalt.
+Frische Luft soll es {schritte:oben} geben.
+Mehr {nebel:Nebel}. Ich sehe noch jemanden.
+Ein paar Sekunden gar kein {dunkel:Licht}. Hört mal.
+Vorn sehe ich Köpfe. Hinten {nebel:vermute} ich welche.
+{augen_zu:Augen} zu macht hier keinen Unterschied.
+{hell:Licht} an. Oh, so viele. Licht {dunkel:aus}.
+{strobo:Blitz}. Gitter. {dunkel:Nichts}.
+Einmal {strobo:Blitz}, und das Gitter liegt als Schatten auf euch.
+{strobo:Weiß}, schwarz, weiß. Wer hat sich bewegt?
+Im {strobo:Strobo} sieht jeder Schritt geplant aus.
+Der da {stampfen:stampft}, als wäre unten noch ein Keller.
+Einen Meter weg, und trotzdem {winken:winkt} sie. Hallo.
+Reden? {schritte:Treppe} hoch. Da haben sie Barhocker.
+Er fragt nach dem {rille:Titel}. Ich sage ihn. Er hört nichts.
+Kein Netz hier unten. Ruf {reden:Montag} zurück.
+Das {kleid:Shirt} war mal trocken.
+Ihr {rufe:ruft} was. Ich verstehe: lauter.
+Ach, die {pfiffe:Trillerpfeife} ist auch wieder da.
+Zwei tauschen die {boden:Plätze}, ohne die Augen aufzumachen.
+Vorn {trinken:teilen} sich vier eine Flasche Wasser.
+Damals hieß das Zukunft. {melodie:Klingt} immer noch so.
+Den ersten Keller roch man noch tagelang im {kleid:Hemd}.
+Alle waren damals dabei. So groß war der erste Keller nie.
+Wie spät? Frag {schritte:oben} jemanden.
+@70-100 Oben wird es {hell:hell}. Behauptet einer.
+Hand ans {klappern:Gitter}
+Das Rohr {summen:brummt} mit.
+Bis oben {nebel:Nebel}
+Das {blau:Blau} rein.
+Licht wieder {dunkel:aus}
+Einmal {strobo:Strobo}
+Es {summen:summt} im Stahl.
+Der {boden:Boden} drückt.
+{haende:Hände} im Licht.
+Da, für einen Takt.
+Da {pfiffe:pfeift} einer.
+Kick kurz {kick_weg:raus}
+Der {bass:Bass} am Rohr
+Auf dem {regler:Fader}
+Jetzt ganz {blau:blau}
+{weiss:Weiß} auf Stahl
+Das Licht {dunkel:runter}
+Diesen Schlag {loop:halten}
++ Genau den.
++ Und {loop_los:weiter}
+Ein {echo:Echo} im Gang
+Rohre {summen:brummen}
+Das letzte {hihat:Blech}
+Fast kein {hall:Hall}
+Die {kick:Kick} am Eisen
+{nebel:Dunst} bis zum Pult
+Dunkleres {rot:Rot}
+Nur kurz {weiss:weiß}
+Ein {strobo:Blitz}
+Wieder {dunkel:schwarz}
+{rot:Rot} im Dunst.
+Mehr {nebel:Nebel}
+Einmal {blau:blau}
+Da bist du ja.
+An den Stäben.
+Hier {tropfen:tropft} es.
+Dein {nicken:Nicken}
+Leise {klappern:klirrt} es.
+Nur ein {klick:Klick}
+Nur die {kick:Kick} hier
+{rot:Rot} dazu
+Ganz {dunkel:aus}
+Ein {klick:Schalter}
+Hier {nebel:Dunst}
+Stahl {klappern:klirrt}
+Noch tiefer der {bass:Bass}
+{strobo:Strobo} an
+Filter {dumpf:zu}
++ Wieder {hoehen_da:auf} bitte
+Tritt auf {boden:Beton}
+Die {kick:Kick} her
+Kurz {still:Ruhe}
+Dicht ans Pult
+Ich lehn die Stirn kurz an.
+Ich nehme das Licht {dunkel:weg}
+Bei jedem {strobo:Blitz} bist du da.
+Die Umrisse im {nebel:Nebel}
+Da, zwischen zwei Stäben.
+Ich kenn dich am {nicken:Nicken}
+Unten hör ich euch {stampfen:stampfen}
+Die {schritte:Schritte} oben im Gang.
+Die {kick:Kick} bis an die Tür.
+Um 6 wollt ich raus.
+Ich setz das {strobo:Strobo} zur {kick:Kick}
+Den {bass:Bass} bis an die Stäbe.
+Das {blau:Blau} mitten in den {nebel:Nebel}
+Die {hihat:Becken} bleiben scharf.
+Quer durchs Gitter ein {pfiffe:Pfiff}
+Auf den zweiten {kick:Schlag} bitte
+Den Filter {dumpf:zu} wie im Gang.
+Die {rille:Nadel} trifft aufs Vinyl.
+Schwarz bis auf das {rot:Rot}
+Für den {regler:Regler} hab ich Licht.
+Die Höhen {hoehen_weg:raus} für den {bass:Bass}
+Auf dem Mixer wieder {rot:rot}
+Ein {klick:Klick} zwischen zwei Stäben.
+Das {rot:Rot} lass ich im {nebel:Dunst} stehen.
+Die {kick:Kick} hämmert auf Blech.
+Wie weit geht der {regler:Fader} noch?
+Vom {hall:Hall} nur das kurze Ende.
+Tiefes {summen:Brummen} aus dem Gang.
+Den {bass:Bass} durch den Spalt da.
+Wegen dem {klappern:Klappern} bleib ich.
+Ein {echo:Echo} mach ich hier selbst.
+Ich geh mit dem Kopf ein Stück zur Seite
++ und da bist du zwischen zwei Stäben.
+Jedes Mal, wenn es kurz {strobo:blitzt} hier unten,
++ seh ich, wie nah du eigentlich bist.
+Ich leg die Hand um den kalten Stahl.
+Einmal mit der Sohle auf den {boden:Boden}
++ und schon hör ich das {klappern:Gitter} wieder.
+Kannst du die {rille:Platte} von da aus erkennen?
+Ich dreh die Hülle um, dann kannst du lesen.
+Den {regler:Regler} find ich an der kleinen Kerbe.
+Die ganze Stelle spiel ich im {dunkel:Dunkeln}
+Ich seh noch einen Streifen {blau:Blau} am Rohr.
+Viel weiter als bis zum {klappern:Gitter} seh ich kaum.
+Mitten in dem Lärm ein kurzes {lachen:Lachen}
+Ich hör die {kick:Kick} in deinem Nicken mit.
+@abend2 Die {klappern:Stäbe} sind immer noch kalt.
+@85-100 Ich schreib dir den Titel oben auf.
+Am Gitter hängt der erste {klappern:Schlag} noch
++ ich schieb den nächsten gleich {echo:hinterher}
+Beim {strobo:Blitz} seh ich die Stäbe so deutlich,
++ dass ich sie auch im {dunkel:Dunkeln} noch seh.
+Dem {nebel:Nebel} geb ich eine ganze Seite {blau:Blau}
+Für den Takt hier geht das {rot:Rot} bis an die Stäbe.
+Die {kick:Kick} will ich einmal ohne alles hören.
+Den Bass {bass_weg:raus} und von oben nur das {tropfen:Tropfen}
++ und jetzt geb ich euch die Tiefe {bass_da:zurück}
+Ich hab den Filter {dumpf:zugedreht} und steh
++ für einen Schlag wieder hinten im Gang.
+Das {echo:Echo} hier würde ich als Clap nehmen.
+Vom Synthie bleibt die scharfe Ecke stehen.
+Auf meiner Seite von den Stäben
++ hört man den {bass:Bass} noch durch das Pult.
+Das {weiss:Weiß} nehm ich zum kurzen {klick:Klick}
+Vom {bass:Bass} bleibt ein Brummen an den Stäben.
+Und diesmal ist das {tropfen:Tropfen} von der Decke
++ einen Tick vor der Kick.
+Die {rille:Platte} lief hier schon vor meinem ersten Mal.
+Das ist mir gerade dunkel genug für {strobo:Strobo}
+Licht {dunkel:aus} bis ich nur noch den {bass:Bass} finde.
+
+# hands: finding
+[outfit]
+&muetze Die {muetze:Mütze} kenn ich.
+&zopf Schön, der {haare:Zopf}
+&brille Die Fassung mag ich.
+&kette Wenn es {hell:hell} wird, seh ich deine Kette.
+
+# hands: flying
+[aufbau Adresse]
+Die Adresse von dem Keller hab ich noch auf Kassette.
+Hinten auf dem Band ist nur der Weg zu hören.
+Die Schritte.
+Die Tür.
+Und dieser
+{jetzt:Bass}
+
+# hands: flowing
+[aufbau Auge]
+Einen Moment den Ton {still:runter}
+Da ist das Eisen wieder.
+Unmittelbar vor mir.
+Alles
+{jetzt+dunkel:schwarz}
+[kurz]
+{still:Psst}
+{jetzt+dunkel:Schwarz}
+
+# hands: flying
+[aufbau Bruch]
+Wenn ich die ganze Platte auf diesen einen Takt
+und diesen einen Takt auf einen Schlag kürze,
+dann hab ich immer noch zu viel.
+Die {jetzt:Kick}
+
+[aufbau Der Gang]
+Noch zehn Meter {schritte:Gang}.
+Noch fünf.
+{jetzt:Kopf runter}
+[kurz]
+{schritte:Gang}.
+{jetzt:Ducken}
+
+[aufbau Der Regler]
+Der {regler:Regler} geht hoch.
+Halb.
+Dreiviertel.
+{jetzt:Anschlag}
+[kurz]
+{regler:Halb}.
+{jetzt:Ganz}
+
+[aufbau Druck im Gang]
+Im Gang hört man den {bass:Bass}.
+Drei Schritte noch.
+{jetzt:Mittendrin}
+[kurz]
+{bass:Bass}.
+{jetzt:Rein}
+
+[aufbau Dunkel]
+{dunkel:Dunkel}.
+Dunkel.
+Dunkel.
+{jetzt:Blitz}
+[kurz]
+{dunkel:Aus}.
+{jetzt:Blitz}
+
+[aufbau Eineinhalb]
+Drei.
+Zwei.
+Eineinhalb.
+{jetzt:Eins}
+
+[aufbau Einen Spalt]
+{dumpf:Filter} zu.
+Ganz zu.
+Einen Spalt auf.
+{jetzt+hoehen_da:Ganz auf}
+[kurz]
+{dumpf:Zu}.
+Ganz {jetzt+hoehen_da:auf}
+
+# hands: first
+[aufbau Eisen]
+Einmal {klick:Klick}
+{jetzt:Stahl}
+[kurz]
+{klick:Klick}
+{jetzt:Stahl}
+
+[aufbau Festhalten]
+Hand ans {klappern:Gitter}.
+Andere Hand.
+{jetzt:Festhalten}
+[kurz]
+{klappern:Gitter}.
+{jetzt:Halt}
+
+# hands: flowing
+[aufbau Frage]
+Ich nehm den Takt noch mal von vorn.
+Die Kick {kick_weg:raus}
+Was war da eben zwischen den Schlägen?
+{jetzt:Eisen}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Eisen}
+
+# hands: first
+[aufbau Gang]
+Den Gang lang
+{jetzt:Rein}
+
+# hands: flying
+[aufbau Gipfel Schatten]
+Wenn ich das Licht {dunkel:ausmache}
+weiß ich noch genau, in welchem Abstand die Stäbe stehen.
+Ich seh sie einen Moment lang ganz hell.
+Dabei ist das Licht längst weg.
+Noch einmal
+{jetzt+weiss:Weiß}
+[kurz]
+{dunkel:Aus}
+{jetzt+weiss:Weiß}
+
+# hands: flying
+[aufbau Gipfel Titel]
+Wenn du mich noch einmal nach dem Titel fragst,
+halt ich dir die Hülle ans Gitter.
+Nicht dass du da viel lesen könntest.
+Da steht auf beiden Seiten
+mit demselben Stift
+{jetzt:Testpressung}
+
+# hands: first
+[aufbau Gitter]
+Zwischen die Stäbe
+{jetzt:Bass}
+
+# hands: finding
+[aufbau Hand]
+Meine Hand am {regler:Fader}
+Weiter geht er nicht.
+{jetzt:Anschlag}
+[kurz]
+{regler:Dreh}
+{jetzt:Anschlag}
+
+# hands: flowing
+[aufbau Keller]
+Was kommt von hier unten bis nach oben?
+Die Becken nehm ich {hoehen_weg:raus}
+Dann bleibt noch der
+{jetzt:Bass}
+[kurz]
+{hoehen_weg:Weg}
+{jetzt:Bass}
+
+# hands: finding
+[aufbau Kurz]
+Ein Meter zwischen uns.
+Noch zu viel.
+{jetzt:Näher}
+
+# hands: finding
+[aufbau Letzter]
+Vom Gang aus klingt das hier so tief.
+{jetzt:Tiefer}
+
+# hands: finding
+[aufbau Licht]
+Mach mir mal das Gitter hell.
+Nur einmal.
+{jetzt+weiss:Weiß}
+
+[aufbau Mehr Nebel]
+{nebel:Nebel} an.
+Mehr.
+Noch mehr.
+{jetzt:Alle weg}
+[kurz]
+{nebel:Nebel}.
+{jetzt:Weg}
+
+# hands: flowing
+[aufbau Millimeter]
+An dem Regler fehlt noch ein Millimeter.
+Die kleine Kerbe hier im Blech.
+Jetzt macht es
+{jetzt+klick:Klick}
+
+# hands: finding
+[aufbau Nebel]
+Den Dunst {nebel:dichter}
+Bis kurz vor die Stäbe.
+{jetzt+blau:Blau}
+[kurz]
+{nebel:Dunst}
+{jetzt+blau:Blau}
+
+[aufbau Nur die Kick]
+Nur die {kick:Kick}.
+Nur die Kick.
+Nur die Kick.
+{jetzt:Und alles}
+[kurz]
+{kick:Kick}.
+{jetzt:Alles}
+
+# hands: first
+[aufbau Schluss]
+Kick einmal {kick_weg:weg}
+{jetzt:Anlauf}
+[kurz]
+{kick_weg:Aus}
+{jetzt:Anlauf}
+
+# hands: finding
+[aufbau Stäbe]
+Es passt ein Schlag durch jeden Spalt.
+{jetzt:Alle}
+
+[break Am Gitter]
+Hände am {klappern:Gitter}.
+Keiner lässt los.
+[kurz]
+{klappern:Halt}.
+Fester.
+
+[break Atmen]
+Man hört euch {hall:atmen}.
+
+[break Der Nebel steht]
+Der {nebel:Nebel} steht.
+Ihr auch.
+[kurz]
+{nebel:Nebel}.
+Steht.
+
+# hands: first
+[break Eisen]
+{klappern:Stahl} noch.
+
+# hands: flowing
+[break Etage]
+Oben wäre ich jetzt lauter.
+
+# hands: flowing
+[break Gang]
+Der Gang hat seinen {hall:Hall}
+
+# hands: flying
+[break Ganz unten]
+Wie leise es auf einmal hinter den Stäben wird.
+
+# hands: flowing
+[break Klacken]
+Das {klick:Klacken} am Mischpult.
+
+[break Lüftung]
+Die Lüftung {summen:brummt}.
+Fast ein Akkord.
+[kurz]
+{summen:Summt}.
+Musik.
+
+# hands: finding
+[break Lüftung]
+Die Lüftung {summen:brummt}
+
+# hands: finding
+[break Nah]
+Kurz ist es nur ein Keller.
+
+# hands: flying
+[break Pult]
+Es ist nur ein Meter bis zu dir.
+Ich hör dich trotzdem kaum.
+
+[break Rohr]
+Irgendwo {tropfen:tropft} es.
+Sonst nichts.
+[kurz]
+{tropfen:Tropft}.
+Ruhe.
+
+# hands: first
+[break Rohr]
+Ein {tropfen:Tropfen}
+
+[break Schritte]
+Im Gang {schritte:geht} einer.
+Er kommt zurück.
+[kurz]
+{schritte:Fort}.
+Zurück.
+
+# hands: flying
+[break Streifen]
+Für das kleine Stück {rot:Rot} brauch ich kein anderes Licht.
+
+[drop]
+Keiner sieht etwas, und alle treffen den Schlag.
+Jetzt scheppert sogar die Tür im Gang.
+Die ganze erste Reihe hängt am Gitter.
+Kick, Bass, Blech, und zwar alles auf einmal.
+Mehr braucht kein Mensch, mehr passt hier auch nicht rein.
+Das Gitter wackelt, und keiner lässt los.
+So einen Keller baut heute keiner mehr.
+Nichts mehr anfassen, das rollt von allein.
+Schön weit unten.
+Der nächste sitzt.
+Drin lassen.
+Die ist noch gut.
+Das war laut.
+Und durch.
+Schon drin.
+Das sitzt tief.
+@weiter Den {bass:Bass} bis in den Gang.
+Das Eisen {klappern:klirrt} noch.
+Ich hör die Tür von hier.
+Die geht durchs Gitter.
+Kein Grund zum Drehen.
+Was wollte ich gerade noch sagen?
+Die Anlage hat noch eine ganze Menge Platz.
+Dafür hätt ich oben gern die Tür offen gelassen.
+Den einen Schlag hör ich noch durch den Gang.
+Die Hand kann auf dem {regler:Fader} liegen bleiben.
+Die zweite Seite leg ich gleich dahinter.
+
+# hands: finding
+[uebergang Durch]
+Eine geht durch das Gitter.
+Und die nächste {tausch:rein}
+
+# hands: flying
+[uebergang Durchbruch]
+Die erste höre ich noch aus dem Gang.
+Die zweite hat schon die erste Reihe.
+Die Tiefe {tausch:rüber}
+
+[uebergang Durchs Gitter]
+Hier, durchs {klappern:Gitter}.
+Vorsicht, {tausch:schwer}
+[kurz]
+{klappern:Hier}.
+{tausch:Fang}
+
+[uebergang Eine bleibt]
+Beide {regler:offen}.
+Beide laut.
+Eine {tausch:bleibt}
+[kurz]
+{regler:Beide}.
+{tausch:Eine}
+
+# hands: flying
+[uebergang Hier]
+Wenn die beiden einzeln so weit auseinander sind,
+will ich hören, was passiert, wenn ich genau hier {tausch:wechsle}
+
+# hands: flowing
+[uebergang Kante]
+Der alte Bass läuft bis an die Kante.
+Und da hört er {tausch:auf}
+
+# hands: flowing
+[uebergang Kurz]
+Warte kurz, bis die hier durch ist.
+Und dann {tausch:übernehmen}
+
+[uebergang Manieren]
+Die hier kriegt noch acht Takte.
+Die nächste fällt mit der {tausch:Tür ins Haus}
+
+# hands: flying
+[uebergang Nacht]
+Den Titel von der einen hab ich dir schon aufgeschrieben.
+Die zweite fängt schon leise {tausch:an}
+
+[uebergang Ohne Hülle]
+Die nächste hat keine Hülle mehr.
+Das Etikett {tausch:fehlt auch}
+
+# hands: flowing
+[uebergang Schlüssel]
+Der erste Kanal wird frei.
+Genau wenn ich hier {tausch:drehe}
+
+# hands: flying
+[uebergang Schwer]
+Beide Platten nebeneinander gehen gut.
+Bei den Bässen muss ich mich entscheiden.
+Den alten {tausch:raus}
+
+# hands: finding
+[uebergang Wechsel]
+Den alten Bass weg.
+Den neuen {tausch:drauf}
+
+# hands: flowing
+[uebergang Zwei]
+Vom ersten Schlag der neuen
+nehm ich nur den tiefen {tausch:Teil}
+
+# Ganze Wörter
+# Stufe 0 Ort
+raum: trezor
+[groove]
+# us Das {kick:Fass} da
+Das {kick:Ölfass}

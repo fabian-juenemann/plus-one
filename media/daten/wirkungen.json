@@ -1,0 +1,849 @@
+{
+ "hinweis": "Alle erlaubten Wirkungen. ersatz: was geschehen soll, solange die Wirkung nicht gebaut ist. neu: vom Textteil ergaenzt. klang: passende Dateien, die schon in sounds/geraeusche liegen. Alles, was etwas wegnimmt (bass_weg, kick_weg, dumpf, hoehen_weg), kommt in Groove-Zeilen nach hoechstens 8 Takten von selbst zurueck.",
+ "sichtbar": {
+  "hinweis": "Was der Raum bei diesem Wort wirklich zeigt (gelesen in licht/*.js, Stand 25.12.2026). Zeilen eines Raums duerfen nur diese Licht- und Bildwirkungen tragen, der Test wacht darueber. Kann ein Raum etwas Neues, hier eintragen. Geraete (laser, blinder, strobo, halo, nebel, strahl): Zeilen fuer ueberall kommen nur in Raeumen, bei denen sie hier stehen. Bleibt die Anlage aus (ANLAGE in licht/anlage.js), laser und blinder hier streichen, dann kommen auch die Zeilen nicht.",
+  "nur_licht": [
+   "dunkel",
+   "hell",
+   "gold",
+   "rot",
+   "blau",
+   "weiss",
+   "laternen_an",
+   "laternen_aus",
+   "kugel",
+   "strahl",
+   "strahlen_weg",
+   "sonne",
+   "daemmerung",
+   "feuer",
+   "schwarzlicht",
+   "bild",
+   "fenster",
+   "nebel",
+   "laser",
+   "blinder",
+   "strobo",
+   "halo"
+  ],
+  "kstreet": [
+   "dunkel",
+   "kugel",
+   "laternen_an",
+   "laternen_aus",
+   "nebel",
+   "strahl",
+   "strahlen_weg"
+  ],
+  "rombus": [
+   "blau",
+   "dunkel",
+   "hell",
+   "nebel",
+   "rot",
+   "strahl",
+   "strahlen_weg",
+   "weiss",
+   "laser",
+   "blinder",
+   "strobo",
+   "halo"
+  ],
+  "berghall": [
+   "blau",
+   "dunkel",
+   "hell",
+   "nebel",
+   "strahl",
+   "strahlen_weg",
+   "weiss",
+   "laser",
+   "strobo",
+   "halo"
+  ],
+  "kisskat": [
+   "bild",
+   "blau",
+   "dunkel",
+   "feuer",
+   "gold",
+   "kugel",
+   "nebel",
+   "rot",
+   "schwarzlicht",
+   "strobo"
+  ],
+  "housegarden": [
+   "daemmerung",
+   "dunkel",
+   "fenster",
+   "hell",
+   "rot"
+  ],
+  "barn": [
+   "blau",
+   "dunkel",
+   "hell",
+   "nebel",
+   "rot",
+   "strahl",
+   "weiss",
+   "daemmerung"
+  ],
+  "waterbridge": [
+   "bild",
+   "blau",
+   "daemmerung",
+   "dunkel",
+   "fenster",
+   "feuer",
+   "gold",
+   "hell",
+   "kugel",
+   "laternen_an",
+   "laternen_aus",
+   "nebel",
+   "rot",
+   "schwarzlicht",
+   "sonne",
+   "strahl",
+   "strahlen_weg",
+   "weiss"
+  ],
+  "weg": [
+   "dunkel",
+   "hell",
+   "laternen_an",
+   "laternen_aus"
+  ],
+  "trezor": [
+   "blau",
+   "dunkel",
+   "hell",
+   "nebel",
+   "rot",
+   "weiss",
+   "strobo"
+  ],
+  "globe": [
+   "blau",
+   "dunkel",
+   "gold",
+   "hell",
+   "nebel",
+   "rot",
+   "weiss"
+  ],
+  "elise-indoor": [
+   "blau",
+   "dunkel",
+   "hell",
+   "nebel",
+   "rot",
+   "strahl",
+   "strahlen_weg",
+   "weiss"
+  ],
+  "sunrise": [
+   "bild",
+   "blau",
+   "dunkel",
+   "fenster",
+   "gold",
+   "hell",
+   "rot",
+   "sonne"
+  ],
+  "elise-yard": [
+   "blau",
+   "dunkel",
+   "gold",
+   "hell",
+   "nebel",
+   "sonne",
+   "strahl",
+   "strahlen_weg",
+   "weiss"
+  ]
+ },
+ "wirkungen": {
+  "nebel": {
+   "was": "Nebel zieht herein"
+  },
+  "dunkel": {
+   "was": "Licht geht aus oder fast aus"
+  },
+  "hell": {
+   "was": "warmes Licht geht an"
+  },
+  "gold": {
+   "was": "goldenes Licht streift den Raum"
+  },
+  "rot": {
+   "was": "Raum blendet weich nach Rot, nie blitzen"
+  },
+  "blau": {
+   "was": "Raum blendet weich nach Blau"
+  },
+  "weiss": {
+   "was": "strahlendes Weiss, selten"
+  },
+  "neon": {
+   "was": "ein Schild zuendet"
+  },
+  "laternen_an": {
+   "was": "Laternen gehen an"
+  },
+  "laternen_aus": {
+   "was": "Laternen gehen aus"
+  },
+  "kugel": {
+   "was": "Spiegelkugel dreht und streut"
+  },
+  "strahl": {
+   "was": "ein Strahl kommt dazu"
+  },
+  "strahlen_weg": {
+   "was": "Strahlen verschwinden"
+  },
+  "sonne": {
+   "was": "Sonnenlicht kommt herein"
+  },
+  "daemmerung": {
+   "was": "Tageslicht rueckt ein Stueck weiter, abends dunkler, morgens heller"
+  },
+  "regen": {
+   "was": "Regen auf dem Dach zu hoeren",
+   "klang": [
+    "rain-window.mp3",
+    "rain-leaves.mp3"
+   ]
+  },
+  "wind": {
+   "was": "Haengendes bewegt sich: Faehnchen, Melonen, Fransen, Blaetter"
+  },
+  "bass_weg": {
+   "was": "Bass raus, in Groove-Zeilen kommt er nach hoechstens 8 Takten von selbst zurueck"
+  },
+  "bass_da": {
+   "was": "Bass rein"
+  },
+  "still": {
+   "was": "ein Schlag nichts"
+  },
+  "kick_weg": {
+   "was": "Kick raus, in Groove-Zeilen kommt sie nach hoechstens 8 Takten von selbst zurueck"
+  },
+  "kick_da": {
+   "was": "Kick rein"
+  },
+  "melodie": {
+   "was": "Melodie oder Instrument kommt dazu"
+  },
+  "stimme": {
+   "was": "eine Stimme erklingt"
+  },
+  "echo": {
+   "was": "ein Schlag der laufenden Musik wird geworfen und laeuft als Echo aus"
+  },
+  "hall": {
+   "was": "die Musik schwebt zwei Takte lang in einen grossen Raum"
+  },
+  "loop": {
+   "was": "der naechste Schlag haengt fest und wiederholt sich drei bis sechs Schlaege lang, das Ende liegt immer auf einer Eins"
+  },
+  "loop_los": {
+   "was": "der Loop laesst los, die Platte laeuft weiter"
+  },
+  "haende": {
+   "was": "Haende gehen hoch"
+  },
+  "nicken": {
+   "was": "Koepfe nicken"
+  },
+  "augen_zu": {
+   "was": "Augen schliessen sich"
+  },
+  "blick": {
+   "was": "jemand schaut den DJ an"
+  },
+  "laecheln": {
+   "was": "jemand laechelt"
+  },
+  "ente": {
+   "was": "die Ente ist da: Licht drauf, Wackeln oder Quaken"
+  },
+  "glas": {
+   "was": "Wasserglas zittert oder klirrt",
+   "klang": [
+    "glass-rattle-01.wav",
+    "glass-chink.wav",
+    "glass-tap.wav"
+   ]
+  },
+  "tor": {
+   "was": "das Tor bewegt sich"
+  },
+  "fenster": {
+   "was": "bunte Scheiben leuchten auf"
+  },
+  "rollladen": {
+   "was": "Rolllaeden gehen auf"
+  },
+  "feuer": {
+   "was": "der Drache spuckt Feuer oder glimmt"
+  },
+  "jetzt": {
+   "was": "der Drop"
+  },
+  "tausch": {
+   "was": "alter Bass raus, hoechstens zwei Takte spaeter neuer rein, der Raum wechselt die Farbe. Nur als letztes Wort in [uebergang ...]"
+  },
+  "faecher": {
+   "was": "ein Faecher klappt hoerbar",
+   "neu": true,
+   "ersatz": "echo"
+  },
+  "popcorn": {
+   "was": "Popcorn springt, hoerbar und sichtbar",
+   "neu": true,
+   "ersatz": "glas"
+  },
+  "schwarzlicht": {
+   "was": "Schwarzlicht an, Neonfarben leuchten",
+   "neu": true,
+   "ersatz": "blau"
+  },
+  "bild": {
+   "was": "ein Wandbild leuchtet auf",
+   "neu": true,
+   "ersatz": "neon"
+  },
+  "voegel": {
+   "was": "Voegel singen",
+   "neu": true,
+   "ersatz": "melodie",
+   "klang": [
+    "forest-birds.mp3"
+   ]
+  },
+  "tuer": {
+   "was": "Tuer geht auf, dumpfer Bass wird klar",
+   "neu": true,
+   "ersatz": "bass_da",
+   "klang": [
+    "heavy-close.wav",
+    "metal-door-open.wav"
+   ]
+  },
+  "dumpf": {
+   "was": "Filter faehrt zu, nach vier Takten von selbst wieder auf"
+  },
+  "bahn": {
+   "was": "eine Bahn faehrt in der Ferne vorbei",
+   "neu": true,
+   "ersatz": "echo"
+  },
+  "holz": {
+   "was": "Holz knarzt hoerbar",
+   "neu": true,
+   "ersatz": "echo",
+   "klang": [
+    "wood-creak.wav",
+    "wood-crack-01.wav",
+    "wood-crack-03.wav"
+   ]
+  },
+  "schritte": {
+   "was": "ein paar Schritte auf dem Boden des Raums",
+   "neu": true,
+   "ersatz": "echo",
+   "klang": [
+    "step-wood-01.wav",
+    "step-concrete-01.wav",
+    "step-gravel-01.wav",
+    "step-heels-01.wav"
+   ]
+  },
+  "tropfen": {
+   "was": "ein Tropfen faellt, mit dem Hall des Raums",
+   "neu": true,
+   "ersatz": "echo"
+  },
+  "klappern": {
+   "was": "etwas klappert kurz",
+   "neu": true,
+   "ersatz": "echo",
+   "klang": [
+    "wood-rattle.wav",
+    "tool-rattle-02.wav",
+    "metal-light.wav"
+   ]
+  },
+  "klick": {
+   "was": "ein kleines Klicken oder Ticken",
+   "neu": true,
+   "ersatz": "echo",
+   "klang": [
+    "switch-toggle-01.wav",
+    "metal-tick.wav",
+    "metal-click-01.wav"
+   ]
+  },
+  "summen": {
+   "was": "etwas summt oder brummt leise mit",
+   "neu": true,
+   "ersatz": "melodie",
+   "klang": [
+    "mechanical-hum.mp3"
+   ]
+  },
+  "quietschen": {
+   "was": "etwas quietscht kurz",
+   "neu": true,
+   "ersatz": "echo",
+   "klang": [
+    "door-creak-01.wav",
+    "door-creak-02.wav"
+   ]
+  },
+  "klatschen": {
+   "was": "die Leute klatschen vier Takte lang auf 2 und 4, erst zwei, dann mehr",
+   "neu": true,
+   "ersatz": "nicken"
+  },
+  "hihat": {
+   "was": "Hi-Hat und Becken treten vier Takte lang hervor"
+  },
+  "hoehen_weg": {
+   "was": "Hoehen raus, nach vier Takten von selbst zurueck"
+  },
+  "hoehen_da": {
+   "was": "macht Filter und Hoehen wieder auf. War nichts zu, glaenzt es zwei Takte lang"
+  },
+  "huepfen": {
+   "was": "die Leute huepfen ein paar Schlaege lang",
+   "neu": true,
+   "ersatz": "nicken"
+  },
+  "bass": {
+   "was": "der Bass tritt zwei Takte vor, alles andere einen Schritt zurueck. Er fehlt nie",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "rombus": [
+      "boxen_links",
+      "boxen_rechts"
+     ],
+     "kstreet": [
+      "drop_vorn"
+     ],
+     "kisskat": [
+      "flut_links",
+      "flut_rechts"
+     ],
+     "housegarden": [
+      "roehren"
+     ],
+     "barn": [
+      "pultlicht"
+     ]
+    },
+    "ton": "Bass vor, zwei Takte",
+    "leute": "die vorderste Reihe geht tiefer in die Knie"
+   }
+  },
+  "kick": {
+   "was": "vier Schlaege lang steht die Kick fast allein da",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "rombus": [
+      "streif_boden"
+     ],
+     "kisskat": [
+      "lauf_1",
+      "lauf_2",
+      "lauf_3"
+     ],
+     "kstreet": [
+      "neon_oben_1",
+      "neon_oben_2",
+      "neon_oben_3",
+      "neon_oben_4"
+     ]
+    },
+    "ton": "Rest vier Schlaege leiser"
+   }
+  },
+  "rille": {
+   "was": "eine Sekunde Knistern der Nadel in der Rille, das Licht am Pult waermt sich auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "alle": [
+      "pultlicht"
+     ]
+    },
+    "ton": "Knistern, eine Sekunde"
+   }
+  },
+  "regler": {
+   "was": "ein Regler am Pult dreht sich, sein Lichtring laeuft mit",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "alle": [
+      "pultlicht"
+     ]
+    },
+    "ton": "kleiner Klick",
+    "bild": "pult.js, Lichtring um den Regler"
+   }
+  },
+  "wand": {
+   "was": "Streiflicht wandert einmal ueber die Wand",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "rombus": [
+      "leisten_links_1",
+      "leisten_links_2",
+      "leisten_links_3",
+      "leisten_rechts_1",
+      "leisten_rechts_2",
+      "leisten_rechts_3"
+     ],
+     "kisskat": [
+      "tuch_a",
+      "tuch_b",
+      "tuch_c"
+     ],
+     "housegarden": [
+      "wand"
+     ],
+     "kstreet": [
+      "fenster_links",
+      "fenster_rechts"
+     ],
+     "gang": [
+      "notlicht",
+      "kaefiglampe"
+     ]
+    },
+    "ton": "ein Klopfen, das an der Wand zurueckkommt"
+   }
+  },
+  "saeule": {
+   "was": "die Saeulen treten aus dem Dunkel",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "rombus": [
+      "saeulen_links",
+      "saeulen_rechts"
+     ]
+    }
+   }
+  },
+  "boden": {
+   "was": "ein dumpfer Tritt, Licht laeuft ueber den Boden",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "rombus": [
+      "streif_boden"
+     ],
+     "kisskat": [
+      "lauf_1",
+      "lauf_2",
+      "lauf_3"
+     ]
+    },
+    "ton": "ein Stampfer von vielen Fuessen, auf dem Schlag",
+    "leute": "die vorderen Reihen stampfen einmal"
+   }
+  },
+  "decke": {
+   "was": "Licht laeuft einmal oben entlang, vom Pult weg",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "neon_oben_1",
+      "neon_oben_2",
+      "neon_oben_3",
+      "neon_oben_4"
+     ],
+     "rombus": [
+      "traeger_1",
+      "traeger_2",
+      "traeger_3"
+     ],
+     "kisskat": [
+      "punkte_mitte"
+     ],
+     "housegarden": [
+      "balken"
+     ],
+     "barn": [
+      "lampions"
+     ]
+    },
+    "ton": "leises Rieseln von oben",
+    "leute": "einer schaut hoch"
+   }
+  },
+  "bar": {
+   "was": "an der Bar wird es heller, jemand trinkt",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kisskat": [
+      "bar"
+     ],
+     "housegarden": [
+      "bar"
+     ]
+    },
+    "ton": "Flasche oder Glas",
+    "leute": "Geste trinken"
+   }
+  },
+  "schild": {
+   "was": "ein Neonschild flackert an",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "schild_offen"
+     ]
+    },
+    "ton": "neon"
+   }
+  },
+  "fisch": {
+   "was": "der Fisch am Schild flackert auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "schild_fisch"
+     ]
+    },
+    "ton": "neon"
+   }
+  },
+  "mond": {
+   "was": "der Mond ueber der Gasse leuchtet auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "schild_mond"
+     ]
+    },
+    "ton": "neon"
+   }
+  },
+  "schluessel": {
+   "was": "das Schluesselschild leuchtet auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "schild_schluessel"
+     ]
+    },
+    "ton": "Schluessel klirren"
+   }
+  },
+  "nudeln": {
+   "was": "das Nudelschild leuchtet auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "schild_nudeln"
+     ]
+    },
+    "ton": "neon"
+   }
+  },
+  "himmel": {
+   "was": "der Himmel wird ein Stueck heller",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "kstreet": [
+      "himmel"
+     ],
+     "rombus": [
+      "himmel_nacht",
+      "fenster_hoch"
+     ],
+     "housegarden": [
+      "fenster_nacht",
+      "fenster_blau"
+     ],
+     "barn": [
+      "himmel_blau",
+      "himmel_rosa",
+      "himmel_gold"
+     ],
+     "gang": [
+      "himmel"
+     ],
+     "hof": [
+      "himmel_nacht"
+     ]
+    },
+    "ton": "Wind, ganz leise",
+    "leute": "einer schaut hoch"
+   }
+  },
+  "laub": {
+   "was": "die Pflanzen bewegen sich und fangen Licht",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "housegarden": [
+      "pflanzen_links",
+      "pflanzen_rechts",
+      "pflanzen_hinten"
+     ]
+    },
+    "ton": "Blaetter"
+   }
+  },
+  "aquarium": {
+   "was": "das Aquarium leuchtet auf",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "housegarden": [
+      "aquarium"
+     ]
+    },
+    "ton": "Blasen"
+   }
+  },
+  "stampfen": {
+   "was": "die vorderen Reihen treten vier Schlaege lang fest auf",
+   "neu": true,
+   "ding": {
+    "ton": "Fuesse auf dem Schlag",
+    "leute": "kleine Schritte, Arme unten"
+   }
+  },
+  "haare": {
+   "was": "jemand streicht sich die Haare zurueck",
+   "neu": true,
+   "ding": {
+    "leute": "Geste haare"
+   }
+  },
+  "trinken": {
+   "was": "jemand trinkt einen Schluck",
+   "neu": true,
+   "ding": {
+    "ton": "Glas oder Flasche",
+    "leute": "Geste trinken"
+   }
+  },
+  "ohr": {
+   "was": "jemand haelt sich die Hand ans Ohr",
+   "neu": true,
+   "ding": {
+    "leute": "Geste ohr"
+   }
+  },
+  "muetze": {
+   "was": "jemand fasst an die Muetze",
+   "neu": true,
+   "ding": {
+    "leute": "Geste muetze"
+   }
+  },
+  "winken": {
+   "was": "jemand winkt zum Pult",
+   "neu": true,
+   "ding": {
+    "leute": "Geste winken"
+   }
+  },
+  "zeigen": {
+   "was": "jemand zeigt auf das Pult",
+   "neu": true,
+   "ding": {
+    "leute": "Geste zeigen"
+   }
+  },
+  "kleid": {
+   "was": "das Licht findet den, der gelobt wird, Lack und Glas glaenzen",
+   "neu": true,
+   "ding": {
+    "licht": {
+     "alle": [
+      "platz unter dem Gast"
+     ]
+    },
+    "leute": "der Gemeinte freut sich"
+   }
+  },
+  "reden": {
+   "was": "das Gemurmel im Raum hebt sich zwei Takte lang",
+   "neu": true,
+   "ding": {
+    "ton": "murmeln",
+    "leute": "zwei stecken die Koepfe zusammen"
+   }
+  },
+  "lachen": {
+   "was": "jemand lacht hoerbar",
+   "neu": true,
+   "ding": {
+    "ton": "lachen",
+    "leute": "Miene laecheln"
+   }
+  },
+  "pfiffe": {
+   "was": "ein Pfiff aus der Menge",
+   "neu": true,
+   "ding": {
+    "ton": "pfiffe"
+   }
+  },
+  "rufe": {
+   "was": "jemand ruft aus der Menge",
+   "neu": true,
+   "ding": {
+    "ton": "rufe",
+    "leute": "der Rufer hebt den Kopf"
+   }
+  },
+  "raunen": {
+   "was": "ein Raunen geht durch den Raum",
+   "neu": true,
+   "ding": {
+    "ton": "raunen",
+    "leute": "Koepfe drehen sich"
+   }
+  },
+  "laser": {
+   "was": "ein Laser kommt zwoelf Schlaege lang dazu, in Rombus ein Blatt aus Linien, in Berghall eine einzelne Linie"
+  },
+  "blinder": {
+   "was": "die Blinder gehen einmal warm auf, nach vier Schlaegen sind sie aus. Nur bei vollem Licht"
+  },
+  "strobo": {
+   "was": "eine Salve von vier Schlaegen. Nur bei vollem Licht"
+  },
+  "halo": {
+   "was": "die Lichtringe ueber der Menge gehen an, einer je Schlag"
+  },
+  "jubel": {
+   "was": "kurzer Jubel aus dem ganzen Raum, groesser als rufe. Selten"
+  }
+ }
+}

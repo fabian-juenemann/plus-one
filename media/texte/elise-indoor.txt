@@ -1,0 +1,398 @@
+raum: elise-indoor
+
+[ankommen]
+Kein Fenster, kein Himmel, eine {kick:Kick}.
+Noch ist die Luft {nebel:klar}.
+Die {bar:Bar} leuchtet.
+Orange im {nebel:Nebel}
+Kellerluft.
+Rein ins {dunkel:Dunkel}
+Dicht hier.
+An den Stufen vorbei nach vorn.
+Ich hör die Tür hinter mir.
+Ich hör schon drinnen und seh noch draußen.
+Innen riecht das Hemd gleich anders.
+Die Dreiecke seh ich noch mit geschlossenen Augen.
+
+[groove]
+Erst verschwindet die {nebel:Wand}, dann das Podest, dann ihr.
+Gerade stand da noch ein {nebel:Podest}.
+Man erkennt sich hier an den {kleid:Schultern}.
+Mehr {nebel:Nebel}, ich sehe noch Gesichter.
+Lüften können wir morgen.
+Kurz reißt der {nebel:Nebel} auf. Ach, da ist ja die Bar.
+Vorn ist noch Platz, man sieht ihn nur {nebel:schlecht}.
+Mach mal {dunkel:dunkel}, ich will was probieren.
+Draußen ist {dunkel:Nacht}, hier drin erst recht.
+Zerknittertes {wand:Silber}, und in jeder Falte ein anderes Licht.
+Die {schritte:Gittertreppe} geht hoch und hört im Nebel auf.
+Fünf {schritte:Stufen} hoch, und du siehst nur Köpfe.
+Vom Podest {winken:winkt} einer und sucht seine Leute.
+Den {bass_weg:Bass} kurz vor die Tür stellen.
++ Und {bass_da:wieder} rein damit.
+{dumpf:Filter} zu, als käme es von draußen.
++ Und {hoehen_da:rein}.
+{loop:Festhalten}, genau diese Stelle.
++ Noch einmal {loop:rum}.
++ Und {loop_los:raus}.
+Den {hall:Hall} aufziehen, bis der Raum doppelt so groß ist.
+Dieselbe {rille:Platte} wie draußen, nur nachts.
+Der {bass:Bass} ist trocken, alles andere hier nicht.
+Auf dieser {rille:Platte} passiert fast nichts. Genau das will ich.
+Die {hihat:Becken} zischen wie die Nebelmaschine.
+Sieht aus wie in hundert Jahren, riecht nach {nebel:Keller}.
+Die {melodie:Töne} kommen aus einer Maschine, die niemand mehr baut.
+Da vorn {laecheln:grinst} was im Nebel.
+Der da vorn hat seinen {kleid:Pulli} aufgegeben.
+Lasst die {haende:Hände} oben, dann finde ich euch.
+Sucht euch nicht. Ihr trefft euch eh an der {bar:Bar}.
+Ihr {laecheln:bleibt} so. Ich mache nur lauter.
+Da lehnt einer an der {bar:Bar} und tanzt trotzdem mit.
+{nebel:Nebel} bis zur Bar.
+Da oben {winken:winkt} wer.
+Das Blech {summen:summt}
+Die {schritte:Stufen} rauf.
+Blech an {klappern:Blech}
+Die {kick:Kick} drückt.
+{nebel:Dunst} bis zum {regler:Mixer}
+Hoch mit dem {bass:Bass}
+Vorne ein {strahl:Strahl}
+Dahinter {rot:Rot} bitte.
+Den Filter {dumpf:schließen}
+Mehr {nebel:Dunst}
+Kurz {blau:blau}
+Wieder {hell:hell}
+Hörst du?
+Vorn mehr {bass:Bass}
+Nur {nebel:Dunst} da.
+{hihat:Blech} im Takt.
+Noch {echo:Echo} dran.
+Oben {blau:blau} dazu.
+Bis zur {bar:Bar} hin.
+Oben am Geländer die zwei.
+Über dem Tresen {hell:Licht}
+Einen {strahl:Strahl} quer durchs Blau.
+Hinten wird die {bar:Bar} heller.
+Ich geh mit an den Rand.
+Ihr kriegt das {blau:Blau} zuerst.
+Das Metall ist noch kühl.
+Einmal {hall:Hall} fürs Treppenhaus.
+Kurz die {kick:Kick} unters Podest.
+Das {klappern:Blech} lass ich so lose.
+Es {summen:brummt} da unterm Fader.
+An der {rille:Rille} seh ich es noch.
+Ein {echo:Echo} an die kalte Wand.
+Tiefes {blau:Blau} zum hohen {hihat:Blech}
+Der {regler:Mixer} steht näher als sonst.
+Bei der {bar:Bar} seh ich euch am deutlichsten.
+Ich will mal sehen, wie tief der {nebel:Nebel} hängt.
+Auf dem Absatz höre ich {schritte:Schritte} im Takt.
+Wenn der {faecher:Fächer} da vorne aufgeht,
++ kommt wenigstens ein bisschen {wind:Luft} bis hier.
+Das {blau:Blau} einmal an die ganze Wand.
+@85-100 Ich warte auf dich unten an der Treppe.
+Im Hof hätte ich die {rille:Platte} umgedreht.
+Den Bass {bass_weg:raus} und die Tür wieder zu.
++ Jetzt hör ich die {schritte:Schritte} auf den Stufen.
++ Und jetzt die ganze Tiefe wieder {bass_da:rein}
+Von dem {regler:Fader} hier geht nur die obere Hälfte
++ und die reicht mir heute für den ganzen Raum.
+Den {hall:Hall} von hier würd ich gern mit rausnehmen.
+Ich schick den letzten Schlag als {echo:Echo} an die Bar.
+Vom Rattern da draußen nehm ich den Takt
++ und setz hier die {hihat:Becken} genau dazwischen.
+Den nächsten Schlag hör ich noch aus dem Hof.
+Vom Hof hab ich die {rille:Platte} mit reingenommen
++ und ein bisschen Dreck am Kabel.
+Den {bass:Bass} hier spür ich durch die Tür.
+
+[outfit]
+&bogen0a Der Nebel kommt. Sie {blick:tanzt} einfach weiter.
+&grosser Nebel hin oder her, ihn {blick:findet} man.
+&brille Die Fassung sitzt.
+&zopf Den {haare:Zopf} seh ich noch durch den Nebel.
+
+# hands: finding
+[aufbau Abstand]
+Wie viel Luft ist noch zum Podest?
+{jetzt:Genug}
+
+# hands: flowing
+[aufbau An der Tür]
+Vom Hof her hab ich noch den Anfang
+von der Platte hier im Ohr.
+Den Rest will ich lieber hier
+{jetzt:hören}
+
+# hands: flowing
+[aufbau Ausflug]
+Wenn ich die Kick kurz {kick_weg:wegnehme}
+hör ich unterm Podest den alten Bass.
+Ich kenne ihn.
+Das ist {jetzt:unserer}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Unserer}
+
+# hands: first
+[aufbau Blick]
+Bis unters Blech
+{jetzt+nebel:Nebel}
+
+[aufbau Blind]
+Augen {augen_zu:zu}.
+Macht eh keinen Unterschied.
+{jetzt:Augen auf}
+[kurz]
+Augen {augen_zu:zu}.
+{jetzt:Auf}
+
+# hands: flowing
+[aufbau Fall]
+Das kurze Kabel ist mir lieber.
+Da muss ich entscheiden, wo ich stehen will.
+Heute bleib ich
+{jetzt:vorn}
+
+# hands: finding
+[aufbau Frage]
+Wo hört die Treppe auf?
+Mitten im
+{jetzt+nebel:Nebel}
+
+# hands: flying
+[aufbau Gipfel Folie]
+Ich seh im Silber an der Wand noch einen zweiten Mixer.
+Ich könnte mal versuchen, die Platte von da aus zu spielen.
+Ich dreh in die falsche Richtung.
+Oder war die richtig?
+{jetzt:Andersrum}
+
+[aufbau Gipfel Nebel]
+Der {nebel:Nebel} steigt über die erste Stufe.
+Über die zweite, über die dritte.
+Vom Podest kommt nur noch eine Stimme.
+Die Bar ist weg, die Treppe ist weg.
+Ein letztes Dreieck leuchtet.
+{jetzt:Und hinein}
+[kurz]
+{nebel:Nebel}.
+{jetzt:Rein}
+
+# hands: flying
+[aufbau Gipfel Tür]
+Ich stand mit der neuen Platte in der Hand noch vor der Tür
+und konnte mich nicht entscheiden, ob ich sie
+hier drin oder doch noch einmal draußen spielen will.
+Jetzt seid ihr
+{jetzt:dran}
+
+# hands: first
+[aufbau Innen]
+Hof vorbei
+{jetzt:Drinnen}
+
+# hands: flying
+[aufbau Oben]
+Du kannst von der Treppe aus vielleicht erkennen,
+wo ich den Filter {dumpf:schließe}
+ich seh hier unten fast nichts mehr.
+Hörst du es?
+{jetzt:Offen}
+[kurz]
+{dumpf:Dicht}
+{jetzt:Offen}
+
+# hands: finding
+[aufbau Ränder]
+Wie lange läuft der Ton nach?
+Einen Takt?
+{jetzt:Länger}
+
+# hands: flowing
+[aufbau Sicht]
+Wenn ich die {haende:Hände} sehe,
+weiß ich, wie viel Platz noch nach oben ist.
+Nur noch einen Tick
+{jetzt:höher}
+[kurz]
+{haende:Hände}
+{jetzt:Höher}
+
+# hands: finding
+[aufbau Spät]
+Die hier wollte schon vorhin auf den Teller.
+{jetzt:Drinnen}
+
+# hands: first
+[aufbau Stufe]
+Die Stufen
+{jetzt:runter}
+
+[aufbau Suchen]
+Ich seh {dunkel:nichts}.
+Ich such den Regler.
+{jetzt:Gefunden}
+[kurz]
+{dunkel:Wo}?
+{jetzt:Gefunden}
+
+# hands: first
+[aufbau Tür]
+Durch die Tür
+{jetzt:Rein}
+
+# hands: flowing
+[aufbau Verschwinden]
+Den Filter {dumpf:zu} und dann
+hör ich wieder nur die Tür von draußen.
+Lass mich noch mal
+{jetzt:rein}
+[kurz]
+{dumpf:Dumpf}
+{jetzt:Rein}
+
+# hands: flying
+[aufbau Zurück]
+Ich hab die Nadel vorhin aus genau der Rille gehoben,
+als du mir das Zeichen gegeben hast.
+Ich leg sie wieder dahin.
+Hier war es.
+{jetzt:Weiter}
+
+# hands: finding
+[aufbau Über]
+Genau über den Köpfen ist noch
+{jetzt:Platz}
+
+[break Abzug]
+Der {nebel:Nebel} zieht ab.
+Da seid ihr ja.
+[kurz]
+{nebel:Weg}.
+Ihr da!
+
+[break Atem]
+Einer {lachen:lacht} im Nebel.
+
+# hands: flowing
+[break Bar]
+Das {glas:Glas} von der Bar hör ich.
+
+# hands: finding
+[break Blech]
+Was am Blech noch {summen:summt}
+
+# hands: flying
+[break Hören]
+Mit dem {nebel:Nebel} wird mir das hier gerade recht.
+
+# hands: first
+[break Luft]
+Kurz Luft rein.
+
+# hands: flying
+[break Nachbar]
+Ich hör die andere Platte schon im Hof.
+
+# hands: flowing
+[break Raum]
+Die Tür einmal {dumpf:schließen}
+
+# hands: first
+[break Signal]
+Ein {klick:Klick} reicht mir.
+
+# hands: flowing
+[break Treppe]
+Ein {echo:Echo} auf den Stufen.
+
+# hands: finding
+[break Tropfen]
+Oben {tropfen:tropft} es.
+
+# hands: flying
+[break Wand]
+Du hörst das {summen:Summen} auch von deiner Seite.
+
+[drop]
+Ich sehe nichts mehr, ich höre nur noch euch.
+Hände aus dem Nebel, überall Hände.
+Bleibt genau so, ich fasse nichts an.
+Alles leuchtet, und trotzdem sieht man nichts.
+Das Blech ist nass, die Luft ist nass, weiter.
+Das geht unter den Boden und kommt an den Stufen wieder hoch.
+Und davon jetzt noch zwei Minuten, mindestens.
+Am liebsten hier.
+Schön eng jetzt.
+Die passt durch.
+Genauso dicht.
+Einmal rum.
+Eher so.
+Lief doch.
+Die hier ja.
+Wieder drin.
+Bleibt uns noch die {kick:Kick}
+Die eine Seite geht noch.
+@weiter Den {hall:Hall} noch mit rein.
+Hier drin geht es besser.
+Eigentlich wollte ich nur die andere Seite spielen.
+Ich hör sie jetzt zum ersten Mal hier drinnen.
+Die zweite Hälfte nehm ich mit nach draußen.
+Den Rest der Platte kann ich von hier aus laufen lassen.
+Zwischen der Box und mir steht nur noch mein Glas.
+
+# hands: flowing
+[uebergang Anfang]
+Eine Seite bleibt noch.
+Die andere fängt schon mal {tausch:an}
+
+# hands: finding
+[uebergang Austausch]
+Die eine bleibt im Hof.
+Die nächste kommt {tausch:rein}
+
+[uebergang Bass fehlt]
+Höhen sind drin, Mitten sind drin.
+Fehlt noch der {tausch:Bass}
+
+# hands: flowing
+[uebergang Beide]
+Die eine klingt hier noch weiter.
+Ich geh schon {tausch:rüber}
+
+# hands: flowing
+[uebergang Ende]
+Vom Ende der einen bleibt die beste Stelle.
+Da steig ich {tausch:ein}
+
+# hands: flying
+[uebergang Griff]
+Ich hab von der einen noch den Fader in der Hand
+und greife mit der freien an den {tausch:anderen}
+
+# hands: flying
+[uebergang Handy]
+Von der hier hab ich den Titel auf die Hand geschrieben.
+Der ist schon fast {tausch:weg}
+
+# hands: flying
+[uebergang Hof]
+Als ich die hier draußen spielen wollte, war es zu hell.
+Hier drin ist sie genau {tausch:richtig}
+
+# hands: finding
+[uebergang Innen]
+Die von draußen.
+Jetzt die von {tausch:hier}
+
+# hands: flying
+[uebergang Tief]
+Für die beiden lass ich die Lautstärke so,
+wie sie jetzt ist.
+Nur den Bass tausche ich {tausch:aus}
+
+# hands: flowing
+[uebergang Treppenhaus]
+Die da hat den ersten Schritt gemacht.
+Den zweiten macht die {tausch:andere}

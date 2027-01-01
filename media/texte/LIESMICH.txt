@@ -1,0 +1,138 @@
+So funktionieren die Texte
+
+Du bist der DJ. Was du tippst, tust du mit der Musik,
+oder du sagst es zu deinen Leuten. Kurz, gesprochen, warm, frech. Keine Geschichten über Figuren, kein Essen, keine Tiere, kein Klamauk.
+Frage für jede Zeile: Hält einer, der hinter dir mitliest, dich für einen DJ? Sonst weg damit.
+
+Jede Datei ist reiner Text (UTF-8). Zeilen mit # am Anfang sind Notizen.
+
+raum: kstreet            Ab hier gehören die Zeilen in diesen Raum.
+[groove]                Einzelne Zeilen, das Spiel mischt sie.
++ am Zeilenanfang       Diese Zeile kommt immer direkt nach der Zeile darüber.
+[aufbau Regen]          Eine Folge. Kommt als Ganzes, endet auf {jetzt:Wort} ohne Punkt.
+                        2 bis 4 Zeilen, wenn sie zusammen höchstens 65 Zeichen hat, sonst 4 bis 7.
+                        Das Ende steht im Drop riesig auf der Tafel: ein Wort, das man in den Raum rufen will.
+                        Die ersten Abende haben eigene, ganz kurze Aufbauten in anfang.txt.
+[aufbau Gipfel Gleis]   Heißt sie Gipfel, wartet sie auf das letzte große Stück im Raum. 170 bis 190 Zeichen.
+[break Staub]           Eine Folge. Kurz, leise, wenige Tasten. Höchstens 3 Zeilen und 90 Zeichen.
+[kurz]                  Kurzfassung der Folge direkt darüber, mit denselben Wirkungen und demselben Einsatz.
+                        Alle Zeilen zusammen höchstens 12 Anschläge, Leerzeichen und Satzzeichen zählen mit.
+[uebergang Koffer]      Der Plattenwechsel. 2 bis 3 Zeilen, zusammen 34 bis 110 Zeichen, endet auf {tausch:Wort}
+                        ohne Punkt. Mit dem letzten Buchstaben geht der alte Bass, dann kommt der neue.
+[danach drop]           Lob: drop und aufbau bleiben im Vorrat. Nach dem Drop ist kein Lob zu tippen.
+                        zeile, uebergang und gut bleiben für Serien und Plattenwechsel außerhalb des Drops.
+@urteil                 Diese Einzelzeile bewertet das eigene Spiel. Auch als Ersatz im Drop und im Rollen gesperrt.
+@weiter                 Erste reguläre [drop]-Zeile: Was kommt als Nächstes in der Musik?
+[ansage]                Kündigt die nächste Platte an. <titel> <name> <bpm> <takte> füllt das Spiel mit echten Werten.
+[outfit]                Kompliment an jemanden, der wirklich da steht: &faecher am Zeilenanfang. Nur Einzelzeilen, kein +.
+[owner]                 Fest vorgegebene Sätze. Sie bleiben wörtlich so stehen und kommen höchstens einmal je Abend.
+@abend2                 am Zeilenanfang: erst ab dem zweiten Abend.
+[faden Der Flug]        Eine kleine Geschichte, die über die Nacht weitergeht, siehe Ende von ueberall.txt. Jede Zeile beginnt mit
+                        ihrem Raum (@kstreet, @rombus), jeder Raum höchstens einmal. Höchstens zwei Geschichten an einem Abend,
+                        und die nächste Zeile kommt nur, wenn heute schon eine davor dran war. Erst, wenn alle Tasten offen sind.
+
+motto-highnachten.txt    Zwei Mottos für den K-Street. Dasselbe Format wie kstreet.txt, ergänzt den Raum nur.
+motto-duckside.txt       Zeilen für Deko, die noch nicht gebaut ist, stehen am Ende als Notiz mit #.
+
+hof.txt                  Die Pause am Feuer zur Halbzeit. Eigene Regeln, sie stehen oben in der Datei.
+
+[einlass 1]              Der Satz, der abends das Tor öffnet. Endet auf {tor:Wort}. Nummer 1 gehört dem ersten Abend.
+[vorlage]                Zeilen mit Lücken: <1> und <2> füllt das Spiel mit Wörtern aus klangwoerter.txt.
+                        Dieselbe Füllung kommt an den nächsten fünf Abenden nicht wieder.
+
+[soundcheck leicht]     Die ersten Zeilen eines neuen Spielers: leicht (alles klein), dann gross, dann voll.
+                        Danach kommen Q, X, Y, J, Umlaute und ß 600 Anschläge lang höchstens einzeln.
+
+@55-80 Der Himmel wird blau.
+                        Die Zeile gilt nur zwischen 55 und 80 Prozent der Zeit in diesem Raum. Vor der ersten
+                        Zeile einer Folge gilt es für die ganze Folge. Nicht in raum: ueberall.
+                        K-Street: Sonne bis 45, blauer Himmel 55 bis 80, Neon und Nacht ab 60.
+                        House Garden: Nacht bis 30, Blau 15 bis 50, heller ab 50, Tag ab 75.
+                        Hinter der Scheune: kühl bis 40, Sonne ab 55.
+
+@tag @daemmerung @nacht @morgengrauen
+                        am Zeilenanfang, nur in Räumen draußen, deren Tag abläuft (elise-yard): Die Zeile kommt nur, wenn es dort
+                        gerade so aussieht. Vor der ersten Zeile einer Folge gilt es für die ganze Folge.
+
+Einzelne Zeilen: ankommen, groove, drop, ausklang.
+ankommen  läuft im ersten Raum am Anfang und in jedem anderen gleich hinter der Tür, ein bis zwei Zeilen im Drop.
+          Der Raum ist da schon voll und laut. Also nichts von leerer Halle oder kalten Boxen.
+ausklang  läuft nur im letzten Raum, am Morgen. Dort wohnt der Heimweg: Späti, Nachtbus, Bäcker, Spree.
+          Der Gang (weg) ist geschlossen: Kacheln, Röhre, Pfützen, Notausgang, eine Stahltür. Dort gibt es kein Draußen.
+Waterbridge nah, melodisch, mit Fluss und Lichtdecke, Berghall hoch, dunkel, gelassen, Elise Yard entspannt und gemischt, Elise Indoor
+ein nebliges Raumschiff mit Kellergeruch.
+Jeder Raum hat seine Stimme: K-Street warm und rollend, Rombus knapp und hart, KissKat fordernd mit Würde, House Garden weit und
+träumend, Hinter der Scheune zärtlich und müde, Gang mit der Kiste unterm Arm, Hof leise am Feuer.
+Was eine Zeile zeigt, muss der Raum auch tun: durch ein Wirkwort, durch @von-bis, oder die Zeile erzählt
+etwas zum Hören, Riechen, Fühlen oder etwas außerhalb des Blicks. Bewegt sich die ganze Menge, braucht es ein
+Wort unter "Menschen". Sie kann Arme heben, klatschen, hüpfen, nicken, Augen schließen und zum Pult schauen.
+Mindestens zwei Drittel handeln von Musik, mindestens jede dritte Groove-Zeile tut etwas. Trockener Humor ja, etwa jede zehnte Zeile,
+und immer ist es der DJ, der den Witz macht. Satzbau und Länge wechseln, nicht dreimal „X aus, Y an“ hintereinander.
+Vorsicht bei Wörtern, die klein geschrieben kippen: Linie, Stoff, Druck, Anschlag. Nichts, was nach Schlafzimmer oder Schlager klingt.
+Seltene Buchstaben kommen aus dem Club: Synthie, Vinyl, Mix, Equalizer, Frequenz, Typ, quer, exakt.
+Ziffern dürfen als Ziffern stehen: 128, 6:45, Kabine 7. Nur wer alle Tasten kennt, bekommt sie.
+anfang.txt: Einsteiger haben weder Punkt noch Komma. Dort muss jede Zeile auch ohne Satzzeichen sitzen.
+Zeilenlänge 3 bis 62 Zeichen. Keine Gedankenstriche, keine drei Punkte.
+
+Wirkwörter: {nebel:Nebel} heißt, beim letzten Buchstaben von "Nebel" kommt Nebel.
+Zwei auf einmal: {jetzt+weiss:Weiß}. Höchstens zwei Wirkwörter je Zeile.
+Das Wort muss sagen, was passiert.
+
+Licht      dunkel hell gold rot blau weiss neon laternen_an laternen_aus kugel strahl strahlen_weg
+           sonne daemmerung feuer schwarzlicht bild fenster rollladen
+           rollladen: nur in sunrise.txt, auf dem letzten Wort eines Aufbaus. Er öffnet die Jalousien und kommt
+           deshalb nur im Gipfel des Raums. Dort nimmt das Spiel immer einen davon.
+           strobo (geplant): Zeilen damit bleiben bei sanftem Licht weg, das gilt auch, bis jemand das Licht gewählt hat.
+Luft       nebel regen wind
+Griffe     bass_weg bass_da kick_weg kick_da still echo hall dumpf hoehen_weg hoehen_da hihat loop loop_los
+Klang      melodie stimme
+Geräusch   glas holz schritte tropfen klappern klick summen quietschen klatschen voegel popcorn bahn
+Menschen   haende nicken augen_zu blick laecheln faecher huepfen
+Raum       ente tor tuer
+Dinge      bass kick rille regler wand saeule boden decke bar schild fisch mond schluessel nudeln himmel laub aquarium
+Leute      stampfen haare trinken ohr muetze winken zeigen kleid reden lachen pfiffe rufe raunen
+Der Drop   jetzt
+Wechsel    tausch
+
+Dinge und Leute: Genau das, was im Wort steht, antwortet im selben Schlag, klein und echt.
+Mindestens jede zweite neue Zeile trägt so ein Wort. Was ein Raum kann, steht in spiel/licht/dinge.js.
+lachen und raunen nur selten. {rufe:...}: Die Menge ruft ohne Worte, die nächste Zeile mit + ist die Antwort vom Pult.
+
+Was die Griffe tun
+bass_weg      Der Bass geht, Kick und Rest laufen weiter. Im Groove kommt er nach 16 Schlägen von selbst zurück.
+kick_weg      Das ganze Schlagzeug geht, auch die Becken. Kommt genauso zurück.
+hoehen_weg    Die Höhen gehen für 16 Schläge. hoehen_da macht Höhen und Filter wieder auf.
+dumpf         Der Filter geht zu und nach drei Takten von selbst wieder auf.
+hihat         Vier Takte mehr Becken.  echo  Der letzte Schlag läuft als Echo aus.  hall  Zwei Takte schweben.
+loop          Ein Schlag hängt fest, drei bis sechs Schläge lang, das Ende liegt immer auf einer Eins. loop_los lässt ihn los. Die Zeile muss auch stimmen, wenn er schon los ist.
+Im Einlass, im Gang, am Feuer und im Halt wirken die Griffe nicht.
+
+Wen man loben darf
+Nur wer im Raum steht, nur Kleidung und Haltung, nie den Körper. Plätze wechseln, also kein links und rechts.
+
+Kennung    Aussehen                                                                   Räume
+brille     Frau, dunkles Haar streng zurück, schmale Brille, schwarz                  alle
+grosser    groß, Glatze, Bart, schwarzes Trägerhemd, Augen zu                         alle
+muetze     junger Mann, senfgelbe Mütze, schwarzes ärmelloses Hemd                    alle
+zopf       Frau, langer dunkler Zopf, blaues Hemd offen                               alle
+faecher    Frau, dunkler Zopf, weinrotes Mieder, schwarzer Fächer                     kstreet kisskat barn
+finger     Mann, nasse schwarze Haare, runde Brille, Silberkette, schwarzes Shirt     kstreet rombus housegarden
+blaumann   älterer Mann, Schnurrbart, Brille auf der Stirn, Blaumann                  rombus
+hut        ältere Frau, graue Locken, schwarzer Hut, Türkis, Perlenketten             housegarden
+bogen7a    Mann, weißblondes kurzes Haar, Silberketten auf der Brust                  zurzeit nirgends
+bogen7b    Frau, hoher Pferdeschwanz, schwarzes Netzoberteil, silberner Halsreif      zurzeit nirgends
+bogen7c    Mann, schwarzer Harness (nur den erwähnen, der Rest ist nicht zu sehen)    zurzeit nirgends
+bogen11a   Frau, kupferrote Zöpfe, rote Samtjacke, goldenes Mieder                    zurzeit nirgends
+bogen11b   Mann, Schnurrbart, rote Federn auf einer Schulter                          zurzeit nirgends
+bogen13a   Mann, roter Bart, Badekappe mit Blumen, rosa Netzpulli                     kisskat vorn
+bogen14a   Person, neongelbes Haar, Anzug in Violett und Orange                       kisskat vorn
+bogen9b    Frau, langes rotes Haar, türkise Federn an den Schultern                   kisskat vorn
+bogen9a    Frau, kurzes türkises Haar, hochgeschlossenes Oberteil aus Silber          kisskat vorn
+bogen15a   Mann, grauer Schnurrbart, rosa Federboa, Schwimmbrille um den Hals         kisskat vorn
+bogen8a    Frau, Glitzer auf dem kahlen Kopf, roter Lackanzug, große Ohrringe         kisskat vorn
+bogen12b   Mann, hellblonde Dreadlocks                                                kisskat, nur Kopf sicher
+bogen13b   Frau, violettes Haar                                                       kisskat, nur Kopf sicher
+bogen10b   Person, silberblondes Haar, silbernes Oberteil, lange Silberhandschuhe     kisskat
+bogen15b   Frau, kurzes pinkes Haar                                                   kisskat, nur Kopf sicher
+bogen8b    Mann, violetter Zylinder                                                   kisskat, nur Hut sicher
+bogen10a, grosser, muetze, zopf, harness, rot, zwei_a und zwei_b sind im KissKat meist verdeckt und bekommen dort keine Zeile.

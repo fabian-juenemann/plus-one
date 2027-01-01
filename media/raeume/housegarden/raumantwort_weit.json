@@ -1,0 +1,189 @@
+{
+ "raum": "housegarden_weit",
+ "name": "House Garden",
+ "datei": "raumantwort_weit.wav",
+ "abtastrate": 48000,
+ "kanaele": [
+  "L zu links",
+  "L zu rechts",
+  "R zu links",
+  "R zu rechts"
+ ],
+ "laenge_s": 0.211,
+ "trennung_hz": 110.0,
+ "bass_verzoegerung_ms": 2.5,
+ "bass_db": 0.0,
+ "pegel_db": -0.3,
+ "lautheit_ziel_lu": 0,
+ "raum_ab_ms": 6.5,
+ "crowd": {
+  "datei": "crowd.wav",
+  "laenge_s": 0.144,
+  "links_rechts_grad": [
+   -40,
+   40
+  ]
+ },
+ "fassung": "weit",
+ "engine": {
+  "name": "House Garden",
+  "impulse": "raumantwort_weit.wav",
+  "level": -0.3,
+  "bass": 0.0,
+  "split": 0.0065,
+  "crowd": {
+   "impulse": "crowd.wav",
+   "level": 0
+  }
+ },
+ "kennwerte": {
+  "nachhall_geschaetzt_s": {
+   "125": 0.52,
+   "250": 0.48,
+   "500": 0.4,
+   "1000": 0.36,
+   "2000": 0.32,
+   "4000": 0.29,
+   "8000": 0.25
+  },
+  "nachhall_s": {
+   "250": 0.45,
+   "500": 0.39,
+   "1000": 0.33,
+   "2000": 0.29,
+   "4000": 0.29
+  },
+  "direkt_zu_raum_db": 5.5,
+  "c50_db": 15.7,
+  "c80_db": 21.7,
+  "frueh_5_80ms_zu_direkt_db": -5.8,
+  "iacc_mitte_frueh": 0.61,
+  "iacc_seite_frueh": 0.13,
+  "iacc_spaet": 0.14,
+  "bass": {
+   "tiefster_einbruch_db": 0.0,
+   "hoechste_spitze_db": 1.4,
+   "nachklang_ab_60ms_db": -32.3
+  },
+  "musik": {
+   "lautheit_aenderung_lu": 0.3,
+   "lautheit_streuung_lu": 0.2,
+   "verfaerbung_groesste_db": 0.6,
+   "verfaerbung_bei_hz": 1260,
+   "verfaerbung_mittel_db": 0.3,
+   "verfaerbung_je_terz": {
+    "31": -0.0,
+    "39": 0.0,
+    "50": 0.1,
+    "62": 0.1,
+    "79": 0.3,
+    "99": 0.5,
+    "125": -0.2,
+    "157": -0.2,
+    "198": -0.4,
+    "250": -0.3,
+    "315": -0.1,
+    "397": 0.1,
+    "500": 0.3,
+    "630": -0.2,
+    "794": -0.2,
+    "1000": 0.2,
+    "1260": 0.6,
+    "1587": 0.2,
+    "2000": 0.2,
+    "2520": 0.4,
+    "3175": 0.4,
+    "4000": 0.3,
+    "5040": 0.4,
+    "6350": 0.4,
+    "8000": -0.4,
+    "10079": 0.4,
+    "12699": -0.3
+   },
+   "seite_vorher": {
+    "bass": 0.1,
+    "tiefmitten": 8.0,
+    "mitten": 25.0,
+    "hoehen": 29.6
+   },
+   "seite_nachher": {
+    "bass": 0.0,
+    "tiefmitten": 9.9,
+    "mitten": 43.9,
+    "hoehen": 34.6
+   },
+   "iacc_vorher": 0.49,
+   "iacc_nachher": 0.22,
+   "kick_crest_vorher_db": 13.8,
+   "kick_crest_nachher_db": 16.6,
+   "kick_bass_crest_aenderung_db": -0.2
+  }
+ },
+ "annahmen": {
+  "masse": [
+   9,
+   12,
+   3.5
+  ],
+  "ohr": [
+   5.1,
+   6.6,
+   1.7
+  ],
+  "flaechen": {
+   "links": "holz",
+   "rechts": {
+    "glas": 0.75,
+    "holz": 0.25
+   },
+   "vorn": {
+    "holz": 0.6,
+    "pflanzen": 0.4
+   },
+   "hinten": {
+    "holz": 0.6,
+    "pflanzen": 0.4
+   },
+   "boden": "crowd",
+   "decke": {
+    "holz": 0.8,
+    "pflanzen": 0.2
+   }
+  },
+  "boxen": [
+   {
+    "ort": [
+     3.1,
+     9.3,
+     1.9
+    ],
+    "kanal": "L"
+   },
+   {
+    "ort": [
+     7.1,
+     9.3,
+     1.9
+    ],
+    "kanal": "R"
+   }
+  ],
+  "raum_db": 6.5,
+  "seite_db": 4,
+  "streuung": 2.2,
+  "spaet_db": 1,
+  "raum_hoch_db": -5,
+  "raum_ab_hz": 300,
+  "nachhall": 1,
+  "versatz": 0.6,
+  "ziel_db": {
+   "125": 0.8,
+   "250": 1.6,
+   "500": 0.8,
+   "1000": 0,
+   "4000": -0.6,
+   "8000": -1.3,
+   "16000": -2.8
+  }
+ }
+}

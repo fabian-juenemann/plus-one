@@ -1,0 +1,165 @@
+/* Gleicher Ausschnitt wie #buehne. Das mittlere 70-Prozent-Feld bleibt
+   durchgehend frei, auch während des Stromausfalls und beim Abschied. */
+#lichtzeichen {
+  --glas: #ffda7c;
+  --ton: 255, 171, 75;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(100vw, 160vh);
+  height: min(100vh, 62.5vw);
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  contain: layout paint style;
+}
+#lichtzeichen[data-raum="trezor"],
+#lichtzeichen[data-raum="berghall"],
+#lichtzeichen[data-raum="rombus"] { --ton: 147, 184, 225; --glas: #bddeef }
+#lichtzeichen[data-raum="kisskat"],
+#lichtzeichen[data-raum="waterbridge"],
+#lichtzeichen[data-raum="elise-indoor"] { --ton: 170, 144, 210; --glas: #d7bcf2 }
+
+#lichtzeichen .lz-rand {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 15%;
+  overflow: hidden;
+}
+#lichtzeichen .lz-r { left: auto; right: 0; transform: scaleX(-1) }
+#lichtzeichen .lz-rand i { position: absolute; inset: 0; opacity: 0 }
+#lichtzeichen .lz-schatten {
+  background: linear-gradient(90deg, #03050aeb 0%, #03050acf 34%, #03050a00 100%);
+  transition: opacity 1s ease-in-out;
+}
+#lichtzeichen.lz-ausfall .lz-rand:not(.lz-strom) .lz-schatten { opacity: 1 }
+
+/* Der Kontakt wartet ohne Blinken. Die schmale Lücke im Ring zeigt zum Text. */
+#lichtzeichen .lz-rand svg {
+  position: absolute;
+  left: 0;
+  top: 35%;
+  width: 68%;
+  transform: translateY(-50%);
+  color: var(--glas);
+  opacity: 0;
+  transition: opacity .65s ease-out;
+}
+#lichtzeichen .lz-draht { opacity: .08; transition: opacity .65s ease-out }
+#lichtzeichen:is(.lz-frei,.lz-ausfall,[data-wartet="l"],[data-wartet="r"]) .lz-rand svg { opacity: .72 }
+#lichtzeichen[data-wartet="l"] .lz-l svg,
+#lichtzeichen[data-wartet="r"] .lz-r svg,
+#lichtzeichen .lz-treffer svg,
+#lichtzeichen.lz-ausfall .lz-strom svg { opacity: 1; transition-duration: .15s }
+#lichtzeichen[data-wartet="l"] .lz-l .lz-draht,
+#lichtzeichen[data-wartet="r"] .lz-r .lz-draht { opacity: .64; transition-duration: .18s }
+#lichtzeichen .lz-rand:is(.lz-strom,.lz-treffer) .lz-draht { opacity: 1; transition-duration: .07s }
+#lichtzeichen .lz-zug .lz-draht { transform: rotate(9deg); transform-origin: 60px 40px }
+
+/* Nur die Randreflexe bewegen sich. Dicht getippte Folgen halten die Helligkeit. */
+#lichtzeichen .lz-hof {
+  background: radial-gradient(ellipse 58% 23% at 40% 35%, rgba(var(--ton), .23), rgba(var(--ton), .08) 49%, transparent 100%);
+  transition: opacity .82s ease-out, transform .34s ease;
+}
+#lichtzeichen .lz-rest {
+  background: radial-gradient(ellipse 42% 25% at 12% 54%, rgba(var(--ton), .16), transparent 100%);
+  transition: opacity .85s ease-out, transform .65s ease-out;
+}
+#lichtzeichen .lz-zug .lz-hof { transform: translateY(2%) }
+#lichtzeichen .lz-klingt .lz-hof { opacity: .64; transition-duration: .12s, .24s }
+#lichtzeichen .lz-treffer .lz-hof { opacity: 1 }
+#lichtzeichen[data-stil="ruhig"] .lz-hof { transition-duration: 1.65s, .65s }
+#lichtzeichen[data-stil="ruhig"] .lz-klingt .lz-hof { opacity: .84; transition-duration: .18s, .55s }
+#lichtzeichen[data-stil="wechsel"] .lz-wechsel .lz-rest {
+  opacity: .85;
+  transform: translateY(-8%);
+  transition-duration: .28s, .52s;
+}
+#lichtzeichen[data-stil="serie"] .lz-rest {
+  background: radial-gradient(ellipse 26% 12% at 20% 48%, rgba(var(--ton), .16), transparent),
+              radial-gradient(ellipse 23% 10% at 31% 57%, rgba(var(--ton), .13), transparent),
+              radial-gradient(ellipse 17% 8% at 43% 64%, rgba(var(--ton), .1), transparent);
+}
+#lichtzeichen[data-stil="serie"] .lz-klingt .lz-rest { opacity: 1; transition: opacity .18s ease-in }
+
+/* Dieselben Drucke wie im Vorspann. Die B-Seite zeigt die fertige, vordere
+   Box aus dem Werkstattbild. Die offene Rückwand und das Werkzeug bleiben draußen. */
+#lichtzeichen .lz-druck { opacity: 0; transition: opacity .7s ease-out }
+#lichtzeichen:is(.lz-frei,[data-wartet="l"],[data-wartet="r"],[data-antwort="l"],[data-antwort="r"]) .lz-druck {
+  opacity: 1;
+  transition-duration: .18s;
+}
+#lichtzeichen .lz-druck svg { display: block; width: 100% }
+#lichtzeichen .lz-mina,
+#lichtzeichen .lz-box {
+  position: absolute;
+  bottom: 42%;
+  transform-origin: 50% 95%;
+  transition: transform .48s ease-out;
+}
+#lichtzeichen .lz-mina { width: 8.8%; left: 1.8%; transform: rotate(-3deg) }
+#lichtzeichen.lz-frei .lz-mina { left: auto; right: 1.8% }
+#lichtzeichen .lz-mina::after {
+  content: "";
+  position: absolute;
+  bottom: -1%;
+  left: 1%;
+  width: 98%;
+  height: 6%;
+  background: #ffda32;
+  transform: rotate(-5deg);
+  clip-path: polygon(0 13%, 100% 0, 98% 38%, 100% 64%, 97% 100%, 0 89%, 2% 55%);
+}
+#lichtzeichen .lz-box {
+  left: 1.6%;
+  width: 14.6%;
+  clip-path: polygon(1.5% 32.4%,16.6% 20.9%,58% 27.3%,58% 86.3%,43% 98%,1.5% 91.3%);
+}
+/* Die Delle im Lack kennzeichnet die linke Box. */
+#lichtzeichen .lz-box::after {
+  content: "";
+  position: absolute;
+  left: 47%;
+  top: 53%;
+  width: 7%;
+  height: 10%;
+  transform: skewY(-32deg);
+  border-radius: 52% 42% 45% 55%;
+  background: repeating-radial-gradient(ellipse at 38% 55%, #1b150f 0 11%, #c78238 14% 19%);
+  box-shadow: inset 1px 2px 2px #17100a, 1px 1px #ffda32;
+}
+#lichtzeichen[data-antwort="l"] .lz-mina { transform: translateY(-4%) rotate(-7deg); transition-duration: .14s }
+#lichtzeichen[data-antwort="r"] .lz-mina { transform: translateY(-3%) rotate(4deg); transition-duration: .14s }
+#lichtzeichen[data-antwort="l"] .lz-box { transform: rotate(-2deg); transition-duration: .14s }
+#lichtzeichen[data-antwort="r"] .lz-box { transform: scale(1.045) rotate(2deg); transition-duration: .14s }
+
+/* Ein einziger Abschiedsgruß. Entweder öffnen sich die beiden Lichtkegel
+   nach oben oder ihr letzter Schein sinkt in die Ecken des Pults. */
+#lichtzeichen[data-ausklang] .lz-rand :is(svg,.lz-hof,.lz-rest,.lz-schatten),
+#lichtzeichen[data-ausklang] .lz-druck { opacity: 0; transition: opacity .8s ease-out }
+#lichtzeichen[data-ausklang="hoch"] .lz-gruss {
+  background: linear-gradient(152deg, transparent 26%, rgba(var(--ton), .24) 43%, transparent 63%),
+              radial-gradient(ellipse 64% 45% at 30% 42%, rgba(var(--ton), .28), transparent);
+  clip-path: polygon(0 0, 20% 0, 34% 64%, 35% 0, 77% 0, 43% 64%, 91% 0, 100% 0, 100% 18%, 39% 72%, 29% 72%, 0 36%);
+  transform-origin: 34% 72%;
+  animation: lz-auf 2.8s ease-in-out both;
+}
+#lichtzeichen[data-ausklang="leise"] .lz-gruss {
+  background: radial-gradient(ellipse 76% 32% at 5% 50%, rgba(var(--ton), .36), transparent);
+  animation: lz-sinkt 3.4s ease-in-out both;
+}
+@keyframes lz-auf {
+  from { opacity: 0; transform: scale(.35,.52) }
+  31% { opacity: .96 }
+  to { opacity: 0; transform: scale(1.3,1.5) }
+}
+@keyframes lz-sinkt {
+  from { opacity: 0; transform: translateY(-12%) }
+  28% { opacity: .8 }
+  to { opacity: 0; transform: translateY(43%) }
+}
+@media (prefers-reduced-motion: reduce) {
+  #lichtzeichen :is(.lz-hof,.lz-rest,.lz-draht,.lz-mina,.lz-box) { transform: none !important }
+  #lichtzeichen[data-ausklang] .lz-gruss { animation-name: lz-ruhig }
+}
+@keyframes lz-ruhig { 0%,100% { opacity: 0 } 36% { opacity: .65 } }

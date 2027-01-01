@@ -1,0 +1,142 @@
+# Zuletzt auf der Tafel. Ein Name, ein Satz.
+strich: Tipp das Zeichen über dem Strich.
+luecke: Steht der Strich im Leeren, drück die Leertaste.
+fehler: Tipp beim dicken Strich weiter, ohne zu löschen.
+nachholen: Die nächsten zwei Tasten holen den Buchstaben nach.
+blass: Die blassen Buchstaben kommen von allein.
+grau: Die graue Zeile zeigt dir den nächsten Satz.
+umbruch: Die zweite helle Zeile gehört noch zum selben Satz.
+zurueckgezogen: Die Vorschau ist weg, schreib oben weiter.
+hinweis: Den kleinen Satz unter der Zeile liest du nur.
+letzte: Mit „letzte platte“ beendest du den Abend.
+akzent: Tipp den Buchstaben ohne den Akzent.
+hand: Tipp mit dem Finger, der leuchtet.
+pfeil: Der Pfeil zeigt deinem Finger den Weg zur Taste.
+doppel: Bei zwei Pfeilen greifst du bis zur Zahlenreihe.
+shift: Halte Umschalt mit dem kleinen Finger der anderen Hand.
+heben: Hebt sich der helle Finger, lass Umschalt los.
+balken: Der längste Strich zeigt dir, welcher Finger dran ist.
+daumen: Für die Leertaste reicht ein Daumen.
+heim: Leg die Zeigefinger auf die beiden fühlbaren Striche.
+sicher: Der Finger verschwindet, wenn du die Taste sicher triffst.
+wieder: Der Finger zeigt dir die Taste noch einmal.
+neu: Die neue Taste tippst du jetzt selbst.
+fader: Der helle Regler zeigt dir den nächsten Finger.
+kontur: Nach dem Griff kommt dein Finger an den leeren Platz.
+anschlag: Dein Buchstabe leuchtet auf, sobald du ihn triffst.
+klang: Der kurze Ton kommt von deiner Taste.
+rand: Das Licht am Rand antwortet auf deine Taste.
+wort: Am Wortende läuft Licht über deine Buchstaben.
+sauber: Das Licht folgt deiner fehlerfreien Zeile.
+schild: Dein Wort leuchtet noch einmal im Raum.
+spur: Die Farbe zeigt dir den Finger zur Taste.
+funken: Ab Stufe drei steigen am Wortende Funken auf.
+band: Auf Stufe vier wandert Licht durch deine Schrift.
+loesen: Auf Stufe vier hebt sich deine fehlerfreie Zeile.
+rohr: Richtige Anschläge verlängern den Strich am Rand.
+kombo: Richtige Griffe am Stück bringen dich eine Stufe höher.
+rettung: Mit ein paar richtigen Griffen holst du die Stufe zurück.
+gerettet: Du hast die Stufe zurück, die Zahl leuchtet wieder.
+serie: So viele Anschläge hast du ohne Fehler getippt.
+bestwert: Das ist deine längste Serie heute.
+serieende: Die Serie klingt aus, schreib am Strich weiter.
+pads: Die Tasten am Pult zeigen, wie deine Serie wächst.
+hut: Mit deiner Serie setzt leise die Hi-Hat ein.
+klatsch: Ab Stufe zwei hörst du Klatschen und Holz dazu.
+akkord: Ab Stufe drei hörst du einen neuen Klang im Takt.
+becken: Auf Stufe vier kommt eine hohe Stimme dazu.
+nachklang: Die Musik hat deine Stufe noch kurz gehalten.
+lichter: Die Lichter hast du auf der letzten Platte gesammelt.
+platte: Der helle Titel am Pult zeigt dir, was gerade läuft.
+naechste: Auf der dunkleren Seite siehst du die nächste Platte.
+wahl: Tipp die umrandete Taste für deine Platte.
+gewaehlt: Dein Titel rückt in die Mitte, tipp nur am Strich.
+raten: Tipp für die Punkte den Titel deiner Platte.
+aufloesung: Jetzt schreibst du den Titel wie eine normale Zeile.
+einlass: Mit deinen Tasten öffnest du das Tor.
+klopfen: Drück bei jedem Bassschlag eine Taste.
+kanal: Jeder neue Finger öffnet einen Kanal am Pult.
+bassfrage: Tipp „passt“, wenn der Bass so bleiben soll.
+platz: Die Leertaste wechselt den Platz, Enter wählt ihn.
+torwahl: Mit „nacht“ schreibst du, mit „takt“ klopfst du mit.
+motto: Mit „passt“ nimmst du das Motto für diesen Raum.
+stimmen: Diese Zeile schreibt sich selbst, du liest nur mit.
+aufbau: Mit jedem Anschlag baust du die Musik weiter auf.
+halt: Die Stille gehört dazu, lass die Hände kurz ruhen.
+drop: Das große Wort hast du schon getippt.
+motiv: Deine letzten Griffe hörst du jetzt als kurze Folge.
+antwort: Der kleine Satz unterm großen Wort ist nur zum Lesen.
+break: Die Musik tritt zurück, schreib in deinem Tempo weiter.
+klein: Der Bass setzt kurz aus, schreib einfach weiter.
+wechsel: Mit dem letzten Zeichen holst du die nächste Platte rein.
+mischen: Beide Platten laufen, schreib an der Marke weiter.
+taktmix: Die Platte wechselt, die nächsten Kreise zeigen den Einsatz.
+zugabe: Die Platte spielt noch eine Runde mit dir.
+ruhe: Hände frei, die nächste Zeile kommt von allein.
+weiter: Hör einfach zu oder steig mit „weiter“ früher ein.
+leiser: Wenn du innehältst, wartet die Zeile auf dich.
+gehen: Deine letzte Zeile geht mit dem Licht aus.
+ende: Eine Taste blättert den Abspann zu.
+lernen: Mit „lernen“ fängst du bei der Grundreihe an.
+alles: Du tippst jetzt mit allen Tasten.
+bass_weg: Dein Wort nimmt den Bass aus der Platte.
+bass_da: Dein Wort holt den Bass zurück.
+kick_weg: Dein Wort nimmt das Schlagzeug aus der Platte.
+kick_da: Dein Wort holt das Schlagzeug zurück.
+dumpf: Dein Wort schließt den Filter, die Platte klingt dumpfer.
+hoehen_weg: Du drehst mit dem Wort die Höhen zurück.
+hoehen_da: Dein Wort macht den Klang wieder heller.
+hihat: Mit dem Wort holst du die Hi-Hat nach vorn.
+hall: Dein Wort lässt die Platte länger nachhallen.
+hall_clap: Dein Wort lässt nur das Klatschen nachhallen.
+echo: Dein Wort schickt einen Schlag ins Echo.
+loop: Ein Schlag läuft in Schleife, schreib weiter.
+enger: Du hast die Schleife auf einen halben Schlag verkürzt.
+loop_los: Dein Wort löst die Schleife auf der nächsten Eins.
+paar: Mit dem zweiten Wort lässt du den Regler wieder los.
+offen: Der Griff hat sich schon gelöst, tipp weiter.
+still: Dein Wort macht die Platte einen Schlag lang leiser.
+bass: Mit deinem Wort tritt der Bass nach vorn.
+kick: Du holst die Trommeln mit dem Wort nach vorn.
+ding: Das Licht zeigt, was du gerade geschrieben hast.
+geraeusch: Das Geräusch gehört zum Wort, das du getippt hast.
+licht: Dein Wort verändert das Licht im Raum.
+nebel: Mit deinem Wort holst du Nebel in den Raum.
+bewegung: Die Leute reagieren auf dein Wort.
+ruf: Der Ruf kommt aus dem Raum, du schreibst weiter.
+applaus: Die Leute antworten auf deine Treffer mit Klatschen.
+taktvor: Die blauen Kreise spielen dir den Rhythmus vor.
+taktmit: Der weiße Punkt zeigt, wo du mitgeklopft hast.
+zahlen: Nach der letzten Zahl bist du mit Klopfen dran.
+anlauf: Die kleinen Punkte zeigen, wo du gleich einsetzen kannst.
+einsatz: Die goldene Klammer zeigt deinen ersten Einsatz.
+ring: Tipp, wenn der farbige Kreis im weißen Ring sitzt.
+kappe: Die große Taste links zeigt deinen nächsten Griff.
+wechselgriff: Tipp den Buchstaben, der im nächsten Kreis steht.
+genau: Der große helle Ring zeigt einen genauen Treffer.
+weich: Auch der kleine Lichtkreis zählt als Treffer.
+griff: Im leeren Kreis steht kurz die richtige Taste.
+verpasst: Lass den leeren Kreis ziehen, nimm den nächsten.
+taktzahl: Die Zahl unterm Ring zählt deine Treffer am Stück.
+taktspur: Links kam dein Griff vor dem Schlag, rechts danach.
+taktwort: Tipp das Wort im Rhythmus der Kreise.
+taktstimme: Mit deinen Treffern wird aus dem Klick ein Instrument.
+schicht: Deine Treffer laufen weiter, du spielst die nächste Figur.
+wirbel: Im Wirbel klopfst du erst mit F, dann mit J.
+zusammen: Jetzt klopfen die anderen mit dir.
+taktantwort: Dein Rhythmus klingt nach, die Hände haben kurz frei.
+frueh: Du warst vor dem Bass, klopf etwas später.
+spaet: Du warst hinter dem Bass, klopf etwas früher.
+taktvoll: Die Lichtspur zeigt deine Reihe ohne Lücken.
+taktluft: Solange keine Kreise kommen, hörst du nur zu.
+eins: Der Bass ist wieder da, warte auf den Strich.
+rein: Mit „wieder rein“ kommst du vom Feuer zurück.
+freigabe: Mit dem letzten Wort löst du die Schleife.
+ersetzt: Unten wechselt der Satz, oben tippst du weiter.
+fluester: Den kleinen Satz liest du nur, tipp am Strich weiter.
+wortlicht: Das Licht antwortet auf dein fertiges Wort.
+strahl: Der Strahl bleibt nach deiner Zeile stehen.
+welle: Die Zahl zeigt dir das Tempo der Platte.
+bilanz: Deine Anschläge stehen da, die Titel folgen von allein.
+blitz: Mit F9 stellst du das Licht sofort auf sanft.
+taktstrich: Die langen Striche zeigen dir den ersten Schlag im Takt.

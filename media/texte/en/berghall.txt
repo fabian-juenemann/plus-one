@@ -1,0 +1,375 @@
+raum: berghall
+
+[ankommen]
+Let the room answer first.
+Listen to the height of that {hall:reverb}.
+A little patience on this floor.
+You made it through the queue.
+We have all of Sunday.
+The {bass:bass} got here before us.
+I can hear the stairs from here.
+Leave your watch with your coat.
+Four stacks and a long way up.
+Fancy a dance in the {dunkel:dark}?
+
+[groove]
+Let it climb.
+The room has its own tuning.
+Take your time.
+A single {nicken:nod} will do.
+One low {melodie:note}.
+I can lose a whole bar in that {hall:tail}.
+Have we met?
+Take a breath on four.
+Let it breathe.
+I heard that from upstairs.
+Expect a long mix.
+The {kick:kick} reaches the ceiling before I do.
+A {strahl:beam} of light.
+My cue is a quiet {klick:click}.
+Easy on the ride.
+Give the snare some {hall:space}.
+Low in the stack.
+Leave the space between the drums alone.
+Come on in.
+A chord as wide as the room.
+
+Wait for the {echo:echo}.
+Let the drums go on ahead.
+That slow wobble.
+One slow {regler:turn}. Listen closely.
+Close your {augen_zu:eyes}.
+How long is a Sunday?
+Half a beat late.
+Even your {schritte:steps} are in time.
+Just a whisper.
+That vibration is coming through the desk.
+Listen above us.
+Hear that {echo:echo} on the clap?
+Heavy as Sunday.
+A shadow on the back stairs.
+Heat off the amps.
+A thin line of {weiss:white} above the crowd.
+Where is the one?
+I can hear the vinyl crackle.
+A soft {kick:kick} now.
+Turn the record by hand.
+
+You stayed.
+The last note is still going up there.
+Deep in the mix.
+See the {blau:blue} behind the grid?
+Follow that {summen:hum}.
+This is the long version.
+One more octave.
+Cut the {hoehen_weg:highs}. Feel the weight.
+Hands off the EQ.
+The next bar is all yours.
+{weiss:White} on steel.
+A nudge on the pitch fader.
+Can we stay here?
+I can barely see my hand in this {nebel:fog}.
+Hold that chord.
+Slow down the second deck.
+The quiet side.
+That {bass:bass} came up the stairs.
+Just past noon?
+Save the {bass:bass} for the end of the phrase.
+
+Is it Monday?
+Do you hear the organ?
+Feel the {boden:floor}.
+This track has no middle.
+A hollow sound.
+You went for your coat an hour ago.
+Let the tape run.
+The rails are humming too.
+The hats drift.
+The right deck is cued.
+Out of the {nebel:fog}.
+I bought this {rille:record} in the nineties.
+Next to the rail.
+Catch the organ in a {loop:loop}.
+Mind the step.
+That chord never resolves.
+A lazy shuffle.
+Whoever cut this left a mile of silence.
+Skip the fill.
+Listen between the kicks.
+
+A rare {rille:pressing}.
+I took Monday off for this.
+Let it swing.
+I can hear the room through my headphones.
+Low and steady.
+A melody under the drums.
+Just the keys.
+My jacket zip is buzzing.
+Four tall stacks.
+Sunday begins where the queue ends.
+A brush of noise.
+Six minutes of intro. Good.
+Hear that bend?
+The shaker has its own swing.
+A distant {stimme:voice}.
+You can tell the time by the voices.
+Just the pulse.
+Hear the space open up?
+Bare concrete.
+Drop the {dumpf:filter} by a hair.
+
+Meet by the {bar:bar}.
+The snare leans a fraction to the left.
+Still dark in here.
+A slow turn on the landing.
+One ear free.
+Are you still at the back?
+Give it a bar.
+The bass is warmer by the left stack.
+A long way up.
+My cue light is just a dot.
+Under the {decke:lights}.
+I miss that minor third.
+A jazz chord.
+Feel the handrail when the low note hits.
+Time slips away.
+Just a trace of delay.
+A hint of hiss.
+Take the {hihat:hats} up one notch.
+Feel it settle.
+Which of us is going to leave first?
+
+[aufbau Height]
+From the floor to the very top.
+Let it hang.
+{jetzt:Fall}
+[kurz]
+Lift
+{jetzt:Fall}
+
+[aufbau Landing]
+Up one flight.
+Past the rail.
+Keep climbing {jetzt:higher}
+
+[aufbau Breath]
+Take a breath.
+Keep it for a moment.
+{jetzt:Exhale}
+[kurz]
+Inhale
+{jetzt:Exhale}
+
+[aufbau Queue]
+All that time in the queue.
+Now the floor is {jetzt:yours}
+
+[aufbau Concrete]
+Put your palm on the concrete.
+Feel the {jetzt:pulse}
+
+[aufbau Sunday]
+Midnight went by.
+So did noon.
+Still {jetzt:here}
+[kurz]
+We are {jetzt:here}
+
+[aufbau Far]
+Send it all the way {echo:back}.
+Now bring it {jetzt:home}
+[kurz]
+{echo:Back}
+And {jetzt:home}
+
+[aufbau Low]
+How low can that note go?
+Under the floor.
+{jetzt:Deeper}
+
+[aufbau Halo]
+One {strahl:beam}.
+A speck of dust.
+A whole {jetzt:galaxy}
+[kurz]
+{strahl:Beam}
+{jetzt:Galaxy}
+
+[aufbau Shape]
+Make a little space.
+Just enough for the {jetzt:bass}
+
+[aufbau Hold]
+The drums go {kick_weg:quiet}.
+Hold the space.
+Let it {jetzt:roll}
+[kurz]
+{kick_weg:Quiet}
+{jetzt:Roll}
+
+[aufbau Door]
+Rest a hand on the filter.
+Feel it turn.
+{jetzt:Open}
+
+[aufbau Long]
+That last bar.
+Let it stretch.
+One beat {jetzt:more}
+
+[aufbau Cloth]
+One hand on the record.
+Let it slip.
+{jetzt:Spin}
+[kurz]
+Now
+{jetzt:Spin}
+
+[aufbau Voice]
+A {stimme:voice} in the dark.
+Just one word.
+{jetzt:Stay}
+[kurz]
+{stimme:Voice}
+{jetzt:Stay}
+
+[aufbau In]
+From the back of the room.
+Right up to the desk.
+Come {jetzt:closer}
+
+[break Concrete]
+One {echo:echo}. Wait for the next.
+
+[break Air]
+I can hear you breathing.
+[kurz]
+Breathe
+
+[break Ticket]
+Still got your coat ticket?
+
+[break Steps]
+Two sets of {schritte:footsteps}.
+Halfway up the stairs.
+[kurz]
+{schritte:Steps}
+Above
+
+[break Ear]
+One ear to the room.
+The other one is resting.
+
+[break Blue]
+A little {blau:blue} at the bar.
+[kurz]
+Just {blau:blue}
+
+[break Time]
+Two minutes to Monday.
+Give or take a day.
+
+[break Hold]
+Leave the needle down.
+There is more.
+
+[break Iron]
+That railing feels cold again.
+
+[drop]
+@weiter Let the {kick:kick} carry the room.
+@weiter Keep the edges {dumpf:soft}.
+@weiter Give the next chord a whole bar.
+@weiter Let that first note reach the stairs.
+@weiter Hold the low end steady.
+@weiter Pick up the rhythm in the ride.
+@weiter Leave the next two beats bare.
+@weiter Float the snare on a little {hall:reverb}.
+@weiter Bring the second voice in slowly.
+@weiter Ease the pitch back.
+@weiter Leave that hum in the mix.
+@weiter Let the {bass:bass} settle in the middle.
+@weiter Take the long way through this phrase.
+@weiter Give the offbeat a little weight.
+@weiter Leave room for a breath.
+@weiter Ease the {hihat:hats} back into the mix.
+@weiter Keep the left deck turning.
+@weiter Slip the keys in underneath.
+@weiter Give the next drum a softer landing.
+@weiter Follow the note that hangs in the air.
+My sleeves are dancing on their own.
+The railing hums a low E.
+That clap came back twice.
+Karo knows the next four bars by heart.
+Eight of us used to be a crowd.
+A ring taps the metal in time.
+I can feel the kick in my back teeth.
+The shadows reach the stairs before us.
+Mina catches my eye on the fourth beat.
+My shoes are wet again.
+One head nods above the rest.
+There goes my plan to leave at six.
+
+[uebergang Long]
+Leave the last chord hanging.
+Ease the fader {tausch:down}
+[kurz]
+Ease it {tausch:down}
+
+[uebergang Stairs]
+One tune comes downstairs.
+Send the next one {tausch:upstairs}
+
+[uebergang Floor]
+The floor is still playing the old tune.
+Try this {tausch:one}
+
+[uebergang Key]
+These two share a single note.
+Slide {tausch:across}
+
+[uebergang Time]
+We have been here since Saturday.
+Hello {tausch:Monday}
+
+[uebergang Friend]
+I know that voice on the other deck.
+Let her {tausch:sing}
+[kurz]
+Now {tausch:sing}
+
+[uebergang Seam]
+See if you can hear the join.
+Somewhere in {tausch:here}
+
+[uebergang Hands]
+I can take my hand off this one.
+Now your {tausch:turn}
+[kurz]
+Your {tausch:turn}
+
+[uebergang Rail]
+Keep one hand on the rail.
+We go a little {tausch:lower}
+
+[uebergang Towers]
+All four towers on the first deck.
+Now the {tausch:other}
+[kurz]
+The {tausch:other}
+
+[ausklang]
+I can finally hear the stairs.
+Time to find that coat ticket.
+The room gets the last {echo:echo}.
+See you on some other Sunday.
+
+[outfit]
+&muetze That beanie makes you easy to {blick:find}.
+&brille I like those narrow frames in black.
+&brille The {kleid:glasses} finish the look.
+&grosser That black vest belongs here.
+&grosser Eyes {augen_zu:shut} and still leading the dance.
+&muetze The yellow {muetze:hat} is a fine choice.
+&zopf You could lead a band with that {haare:braid}.
+&zopf That open blue {kleid:shirt} catches the light.

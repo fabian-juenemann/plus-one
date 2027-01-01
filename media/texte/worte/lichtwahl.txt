@@ -1,0 +1,15 @@
+# Das Warnschild am Tor und die Wahl des Lichts. Sachlich, kein Witz. Es steht vor dem ersten Tippen, davor blitzt nichts.
+# Bis jemand gewählt hat, gilt sanftes Licht. Sanftes Licht darf nirgends wie ein Schutz klingen.
+# Inhalt abgeglichen mit den Warnhinweisen von Xbox, PlayStation und Nintendo (25.12.2026), eigene Worte, nicht ärztlich geprüft.
+schild: Achtung, Stroboskop. Wer Epilepsie hat oder auf Blitze empfindlich reagiert, soll dieses Spiel nicht spielen.
+mehr: Starkes Blitzlicht und schnelle Farbwechsel können Anfälle auslösen, auch bei Menschen, die noch nie einen hatten.
+notfall: Wird dir schwindlig, siehst du komisch oder zuckt etwas: Schau weg, hör sofort auf und geh zum Arzt.
+hinweis: Sanftes Licht ist nur ruhiger. Ein Schutz bei Epilepsie ist es nicht.
+frage: Welches Licht? Tipp das Wort.
+voll: voll
+sanft: sanft
+kurz: Achtung, Stroboskop: Wer Epilepsie hat oder auf Blitze empfindlich reagiert, soll nicht spielen.
+jetzt voll: Volles Licht. Gleich kommen Blitze.
+jetzt sanft: Sanftes Licht. Ruhiger, aber kein Schutz bei Epilepsie.
+taste: Pfeil rechts schaltet zwischen vollem und sanftem Licht um.
+taste sanft: F9 macht das Licht sofort sanft.

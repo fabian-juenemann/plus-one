@@ -1,0 +1,15 @@
+{"raum":"elise-yard","name":"elise-yard","wirkungen":{"wasser":[0],"dielen":[1,2,3,4,5,6,7,8],"hochbahn":[9],"bretter":[10,11,12,13]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":35.236,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"wasser":{"rolle":"wirkung","klaenge":[0]},"dielen":{"rolle":"wirkung","klaenge":[1,2,3,4,5,6,7,8]},"hochbahn":{"rolle":"wirkung","klaenge":[9]},"bretter":{"rolle":"wirkung","klaenge":[10,11,12,13]}},"klaenge":[
+{"instrument":"wasser","rolle":"wirkung","wirkung":"wasser","name":"k_wasser_kai_1","start":0.101,"dauer":13.999646,"pegel":-1.04},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_a_1","start":14.161,"dauer":0.85,"pegel":-3.15},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_b_2","start":15.061,"dauer":1.05,"pegel":-1.47},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_c_3","start":16.161,"dauer":0.75,"pegel":-4.87},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_d_4","start":16.961,"dauer":0.35,"pegel":-0.56},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_a_5","start":17.361,"dauer":0.95,"pegel":-3.17},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_b_6","start":18.361,"dauer":0.85,"pegel":-8.38},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_c_7","start":19.261,"dauer":1.250021,"pegel":-7.94},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_d_8","start":20.561,"dauer":0.95,"pegel":-8.1},
+{"instrument":"hochbahn","rolle":"wirkung","wirkung":"hochbahn","name":"k_hochbahn_1","start":21.561,"dauer":11.999646,"pegel":-4.07},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-rattle_1","start":33.621,"dauer":0.57,"pegel":-2.78},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-thump_1","start":34.241,"dauer":0.24975,"pegel":-4.68},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-knock-02_1","start":34.541,"dauer":0.294729,"pegel":-1.44},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-knock-03_1","start":34.881,"dauer":0.215125,"pegel":-0.72}]}

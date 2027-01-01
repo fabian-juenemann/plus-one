@@ -1,0 +1,366 @@
+raum: waterbridge
+
+[ankommen]
+First row by the glass.
+Put a little {melodie:piano} under that view.
+I can see the river from here.
+Bench on the left, Spree on the right.
+Careful with your head in here.
+One touch and the {decke:lights} are off and running.
+I never thought we would get back in.
+The whole city fits in that window.
+Come a little closer to the {bass:bass}.
+Take the spot by the beam.
+
+[groove]
+Eyes up on four.
+A long {echo:echo} for the far bank.
+Hear that wobble?
+The bench is for coats.
+It gets warm here.
+That boat has kept time for three bars.
+Follow the {decke:lights}.
+Hear that bassline bend?
+It rolls in waves.
+Even the bridge has a beat.
+Hear those hats?
+A line of lights runs down to the water.
+Just a trim here.
+Tuck the {melodie:keys} under the kick.
+Save me some {bass:bass}.
+My elbows need a little room.
+Give me a bar.
+Turn the {regler:dial} until the glass sings.
+Skim the surface.
+The view comes in stereo.
+A jazzy little run.
+Four bars to the bridge.
+Try a drop of {gold:gold}.
+The ceiling has a pulse of its own.
+Count the rows.
+Put some {rot:red} on the glass.
+The Spree is close.
+Look up when the chorus hits.
+Did the bass dip?
+The river gets a copy of every light.
+A big round {kick:kick}.
+I can almost touch the grid.
+Cue the strings.
+I see you twice in the glass.
+Six notes will do.
+Wait for the voice at the end of the bar.
+Play it in minor.
+Send some light to the {bar:bar}.
+Tap the {glas:glass}.
+The synth is slightly sharp.
+Catch the swell.
+Here comes the yellow {bahn:train} on the one.
+A chord in transit.
+I miss the old door stamp.
+I see both towers.
+Let the next note shine.
+Bring up the {hihat:hats}.
+At this angle the lights touch the Spree.
+Face the river.
+A ripple across the {decke:ceiling}.
+On the offbeat.
+A chorus in every carriage.
+Sing the high part.
+I can fit the whole bassline on one key.
+Go a shade {blau:bluer}.
+Towers make good cue points.
+Skip the intro.
+I like this side of the mix.
+Ride that shaker.
+The TV tower is blinking out of time.
+The window hums.
+I can hear a {tropfen:drop} of water.
+Stamp the {boden:floor}.
+Bass right under the bench.
+Bend it slowly.
+@80-100 The far bank looks {daemmerung:brighter} already.
+The glass is cool.
+Try a quiet clap on four.
+Keep it in phase.
+Does that bridge swing too?
+Nudge the {regler:dial}.
+I kept a record from our last night here.
+Feel that buzz?
+@0-50 A {hell:glow} above black water.
+A dry little snare.
+The pad floats out of tune.
+We share the booth.
+The city got in without a wristband.
+Cut the {bass_weg:bass} here.
+I love that crooked shuffle.
+Easy on the gain.
+The melody fits in one hand.
+The bass glides.
+Even the empty bottles have a pitch.
+I see red on you.
+Ease the {dumpf:filter} shut.
+Give me a {winken:wave}.
+What key is the river in?
+Mind that beam.
+Put a little {hall:space} between the banks.
+Was that a splash?
+I pan the claps to the left.
+Half a bar to go.
+Hear the pick hit the string?
+Fade to {dunkel:black}.
+I thought this room was gone for good.
+Keep the clap dry.
+Let that {stimme:voice} float past.
+Missed your train?
+That pad is pure velvet.
+Just one more row.
+The tune is all over your faces.
+{loop:Loop} that click.
+The tall ones know to duck.
+Hear the fifth?
+I can mix by the reflection.
+A dotted quarter.
+Try dancing in the space between claps.
+We change key here.
+The {rille:record} knows this place.
+Make it {echo:echo}.
+One heel stays in the air.
+One more crossing.
+A {nicken:nod} from the back will do nicely.
+Lean into the turn.
+@50-78 The view is turning blue.
+I hear a low buzz.
+Save the remix for later.
+Turn up the {melodie:keys}.
+I used to take the long way home for this.
+
+[aufbau Bridge]
+Watch the lights cross the ceiling.
+All the way back.
+{jetzt:Wave}
+[kurz]
+A big
+{jetzt:Wave}
+
+[aufbau Tap]
+One tap.
+One dot.
+Now a whole {jetzt:row}
+[kurz]
+Tap
+A {jetzt:row}
+
+[aufbau Surface]
+Take a breath.
+Go {dumpf:under}.
+Back to the {jetzt:surface}
+[kurz]
+{dumpf:Down}
+Back {jetzt:up}
+
+[aufbau Towers]
+First tower.
+Second tower.
+Mind the gap.
+{jetzt:Jump}
+
+[aufbau Glass]
+Put a hand on the glass.
+Feel it start to {jetzt:hum}
+
+[aufbau Signal]
+A little {rot:red} up ahead.
+Wait for the signal.
+{jetzt:Move}
+[kurz]
+{rot:Red}
+{jetzt:Move}
+
+[aufbau Lean]
+Lean on the beam.
+Feel it in your shoulder?
+Lean {jetzt:in}
+
+[aufbau Curtain]
+Let the room go {dunkel:dark}.
+Just the river.
+Now {jetzt:light}
+[kurz]
+{dunkel:Dark}
+{jetzt:Light}
+
+[aufbau Bank]
+From this bank
+to the other {jetzt:side}
+[kurz]
+Far
+{jetzt:Side}
+
+[aufbau Boat]
+Engines {summen:running}.
+Let go of the rope.
+{jetzt:Drift}
+[kurz]
+{summen:Hum}
+{jetzt:Drift}
+
+[aufbau Seat]
+You just sat down.
+Bad timing.
+On your {jetzt:feet}
+[kurz]
+On your
+{jetzt:feet}
+
+[aufbau Carriage]
+All aboard the yellow {bahn:train}.
+Next stop, the {jetzt:floor}
+[kurz]
+{bahn:Train}
+Get {jetzt:on}
+
+[aufbau Little]
+A note so small it fits in one light.
+Then another.
+One more for the corner.
+Fill the {jetzt:ceiling}
+
+[aufbau Skipping]
+A stone skips across the Spree.
+One little splash.
+Then two.
+Here comes the {jetzt:third}
+
+[aufbau Gipfel Closing]
+Imagine having to pick the last record.
+The one they close this place with.
+I could spend all night looking for it.
+So could you.
+We still have a few minutes together.
+Play {jetzt:this}
+
+[aufbau Gipfel Fingers]
+Put one finger on a key.
+See that little light above the booth?
+It travels all the way to the bar.
+Look at the faces as it goes.
+Now give me a whole word to play with.
+Light up the {jetzt:room}
+
+[break Glass]
+Just the water and the {melodie:keys}.
+[kurz]
+Just {melodie:keys}
+
+[break Tower]
+One light on the tower.
+
+[break Bench]
+Take the bench.
+Just for a bar.
+
+[break Travel]
+A yellow {bahn:train} goes by.
+The bridge is quiet.
+[kurz]
+{bahn:Train}
+Gone
+
+[break Room]
+A little {nebel:mist} on the glass.
+[kurz]
+A soft {nebel:mist}
+
+[break Eyes]
+Can you see the grid with your {augen_zu:eyes} shut?
+[kurz]
+{augen_zu:Eyes} shut
+
+[break Boat]
+The wake reaches the wall.
+
+[break Count]
+One row at a time.
+
+[break Memory]
+I know this part by heart.
+
+[drop]
+@weiter Bring the {hihat:hats} in like rain.
+@weiter Catch the {echo:echo} off the glass.
+@weiter Hold that {melodie:chord} over the river.
+@weiter Keep the {kick:kick} up front.
+@weiter Slide the {bass:bass} under the bridge.
+@weiter Let the {stimme:voice} take the next line.
+@weiter Give the snare some {hall:room}.
+@weiter Bring the highs {hoehen_da:back}.
+@weiter Tap out a beat on the {decke:ceiling}.
+@weiter Give that {regler:dial} a quarter turn.
+The whole grid just took off.
+All that light in such a small room.
+This is the bit you look up for.
+Now the river has a bassline.
+The glow reaches all the way to the bar.
+We get to have this place again.
+Even the bench feels it.
+A whole city in the palm of your hand.
+That wave went right over our heads.
+We just missed another train.
+
+[uebergang Ferry]
+Here comes the other side of the river.
+All {tausch:aboard}
+[kurz]
+All {tausch:aboard}
+
+[uebergang Current]
+Keep your eyes on the water.
+Feel the current {tausch:shift}
+[kurz]
+Feel a {tausch:shift}
+
+[uebergang Crossing]
+One track on each side of the river.
+Meet in the {tausch:middle}
+
+[uebergang Bench]
+One tune gives up its seat.
+The other sits {tausch:down}
+[kurz]
+Sit {tausch:down}
+
+[uebergang Blend]
+Both melodies fit in the window.
+Keep the lower {tausch:one}
+[kurz]
+Lower {tausch:one}
+
+[uebergang Walk]
+I can hear two kicks through the floor.
+Keep the rounder {tausch:one}
+
+[uebergang Transfer]
+The train rattles off the bridge.
+Here comes the {tausch:shaker}
+
+[uebergang Booth]
+The next record is already spinning.
+Let it take {tausch:over}
+[kurz]
+Take {tausch:over}
+
+[uebergang Lights]
+A row of lights for each record.
+Watch them {tausch:cross}
+[kurz]
+Rows {tausch:cross}
+
+[uebergang Note]
+One note ties these two together.
+Pull the old one {tausch:free}
+
+[ausklang]
+I can still see the rows with my eyes shut.
+Take a last look at the Spree.
+Let the last boat have the window.
+I never did learn to say goodbye here.

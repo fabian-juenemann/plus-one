@@ -1,0 +1,377 @@
+# These are German choice cues. The optional record patch reads the two lines below each cue.
+
+
+wort cheese-burger: poltert
+# hands: flowing
+zeile cheese-burger: Zwei hohle Schläge.
+# hands: flying
+zeile cheese-burger: Der hohle Ton ist auch ohne das Blech noch da.
+
+wort neogafric: klickt
+# hands: first
+zeile neogafric: Zweimal Klick.
+# hands: flying
+zeile neogafric: Ich komm mit den zwei Klicks allein bis zur Eins.
+
+wort bot-10243: scheppert
+# hands: first
+zeile bot-10243: Tickt quer.
+# hands: flying
+zeile bot-10243: Ich hör das kurze Schaben zwischen den tiefen Schlägen.
+
+wort nightshift: taucht ab
+# hands: first
+zeile nightshift: Das lange U.
+# hands: flying
+zeile nightshift: Und dann so eine trockene Clap auf dem langen U.
+
+wort ai-chous: antwortet
+# hands: first
+zeile ai-chous: Da ruft wer.
+# hands: flying
+zeile ai-chous: Kaum klopft es einmal auf Holz, ruft einer zurück.
+
+wort dance-by-dawn: knarzt
+# hands: first
+zeile dance-by-dawn: Das raue Ah.
+# hands: flying
+zeile dance-by-dawn: Ich hör das raue Ah noch durch die offenen Becken.
+
+wort smallface: schabt
+# hands: finding
+zeile smallface: Das schabt schön.
+# hands: flying
+zeile smallface: Da zischt es zweimal hinterm Akkord.
+
+wort razor: gluckst
+# hands: finding
+zeile razor: Kurz abgerutscht.
+# hands: flying
+zeile razor: Ich hör das kleine Glucksen noch durch die Trommeln.
+
+wort paramo2-magdalena: klirrt
+# hands: first
+zeile paramo2-magdalena: Blech im Hall.
+# hands: flying
+zeile paramo2-magdalena: Das kurze Blech hat einen ziemlich langen Weg zurück.
+
+wort kerfuffle-gil: federt
+# hands: first
+zeile kerfuffle-gil: Metallklicks.
+# hands: flying
+zeile kerfuffle-gil: Im kurzen Stottern zähl ich an den Klicks weiter.
+
+wort continuum-mechanics: rattert
+# hands: finding
+zeile continuum-mechanics: Das feine Rattern.
+# hands: flying
+zeile continuum-mechanics: Ich hör dem Klappern zu und erwisch den Ton da drin.
+
+wort zweitausend: spukt
+# hands: finding
+zeile zweitausend: Blech mit Echo.
+# hands: flying
+zeile zweitausend: Beim zweiten Metallton dreh ich mich jedes Mal um.
+
+wort gameover: ruft
+# hands: finding
+zeile gameover: Ruf und Glocken.
+# hands: flying
+zeile gameover: Ich weiß nie, ob der Ruf zwischen den Glocken von euch ist.
+
+wort stand-your-ground: läutet
+# hands: first
+zeile stand-your-ground: Die Glocken.
+# hands: flowing
+zeile stand-your-ground: Am Läuten zähl ich weiter.
+
+wort last-warning: schnappt
+# hands: finding
+zeile last-warning: Das schnappt zu.
+# hands: flying
+zeile last-warning: Der Ton hat kaum Zeit zum Knicken.
+
+wort hotfixx: sägt
+# hands: finding
+zeile hotfixx: Jetzt ohne Säge.
+# hands: flowing
+zeile hotfixx: Eben hat noch alles gesägt.
+
+wort reborn-b: galoppiert
+# hands: finding
+zeile reborn-b: Zwei hohle Töne.
+# hands: flying
+zeile reborn-b: Unten rennt es, oben klopft es immer nur zweimal.
+
+wort world-rev-kurz: pfeift
+# hands: first
+zeile world-rev-kurz: Wie das heult.
+# hands: flying
+zeile world-rev-kurz: Das Pfeifen zieht hoch, die kleinen Schläge bleiben unten.
+
+wort torture-chamber: klappert
+# hands: finding
+zeile torture-chamber: Blech auf Blech.
+# hands: flying
+zeile torture-chamber: Erst scheppert es, dann tropft es.
+
+wort quantum: peitscht
+# hands: finding
+zeile quantum: Clap aus Blech.
+# hands: flying
+zeile quantum: Die Becken über den kurzen Trommeln.
+
+wort solitary-enzyme: klopft
+# hands: finding
+zeile solitary-enzyme: Schief geklopft.
+# hands: flying
+zeile solitary-enzyme: Ich zähl die Lücke an dem schiefen Klopfen mit.
+
+wort warm-flesh: ratscht
+# hands: finding
+zeile warm-flesh: Ein Wirbel quer.
+# hands: flowing
+zeile warm-flesh: Der Wirbel mitten im Loop.
+
+wort asymmetric: flattert
+# hands: first
+zeile asymmetric: Der hohe Ruf.
+# hands: flying
+zeile asymmetric: Von dem ganzen Flattern bleibt der eine Ruf.
+
+wort neunziger: wippt
+# hands: first
+zeile neunziger: Staubige Clap.
+# hands: flying
+zeile neunziger: Das kurze Stück vom Akkord, das hab ich vermisst.
+
+wort morovvat: pocht
+# hands: first
+zeile morovvat: Eine Glocke.
+# hands: flying
+zeile morovvat: Mein Einsatz ist der eine helle Schlag.
+
+wort sweet-dreams: haucht
+# hands: finding
+zeile sweet-dreams: Das halbe Wort.
+# hands: flying
+zeile sweet-dreams: Bei der Stimme zähl ich das kurze Luftholen mit.
+
+wort obsidian-halted: blubbert
+# hands: first
+zeile obsidian-halted: Es blubbert.
+# hands: flying
+zeile obsidian-halted: Der letzte Blubberton klingt schon ganz scharf.
+
+wort heads-earth: rauscht
+# hands: first
+zeile heads-earth: Rauscht breit.
+# hands: flying
+zeile heads-earth: Sogar in dem Rauschen hör ich es unten noch gurgeln.
+
+wort prav: schraubt
+# hands: finding
+zeile prav: Der hohe Wirbel.
+# hands: flying
+zeile prav: Nach dem Wirbel ist unten keine Lücke mehr.
+
+wort up-there: kreiselt
+# hands: finding
+zeile up-there: Die enge Kurve.
+# hands: flying
+zeile up-there: Ich bleib an dem gezupften Ton hängen, der da kreist.
+
+wort see-the-abyss: kippt
+# hands: finding
+zeile see-the-abyss: Die scharfe Säge.
+# hands: flying
+zeile see-the-abyss: Den Wirbel schneidet es mitten in der Drehung ab.
+
+wort kairo: klimpert
+# hands: finding
+zeile kairo: Das Klavier da.
+# hands: flying
+zeile kairo: Ich zuck jedes Mal bei dem einen Klavierakkord.
+
+wort hervor: klatscht
+# hands: finding
+zeile hervor: Der hohe Gesang.
+# hands: flying
+zeile hervor: Die Clap steht noch da, wo eben die Stimmen waren.
+
+wort nu-jazz: spricht
+# hands: finding
+zeile nu-jazz: Er redet ins Echo.
+# hands: flying
+zeile nu-jazz: In den Pausen zwischen den Sätzen trommelt es so schön.
+
+wort ryko-patry: hüpft
+# hands: first
+zeile ryko-patry: Hohl im Echo.
+# hands: flying
+zeile ryko-patry: Ich kenn den hohlen Ton auch unter dem Filter.
+
+wort infinite: kullert
+# hands: first
+zeile infinite: Ein Klick nur.
+# hands: flying
+zeile infinite: Eben noch Saiten, jetzt Gummi.
+
+wort iris: holzig
+# hands: finding
+zeile iris: Wasser auf Holz.
+# hands: flying
+zeile iris: Das helle Pfeifen dauert länger als der ganze Holzlauf.
+
+wort arcturus: tickert
+# hands: finding
+zeile arcturus: Hartes Klacken.
+# hands: flying
+zeile arcturus: Wenn es hinten zirpt, vermiss ich das harte Klackern.
+
+wort ag: federt tief
+# hands: finding
+zeile ag: Die lange Kurve.
+# hands: flying
+zeile ag: Für den ganzen Akkord reicht auf einmal der eine Basston.
+
+wort todo-sigue: streicht
+# hands: first
+zeile todo-sigue: Lange Bögen.
+# hands: flying
+zeile todo-sigue: Da zwitschert es schon, bevor die Streicher fertig sind.
+
+wort estate: schwebt
+# hands: finding
+zeile estate: Ein Ton ganz oben.
+# hands: flying
+zeile estate: Den langen hellen Ton hör ich durch die Kick durch.
+
+wort qayllakuy: wischt
+# hands: first
+zeile qayllakuy: Weicher Besen.
+# hands: flying
+zeile qayllakuy: Dieses Wischen nach dem Akkord.
+
+wort ich-bin-dur: zupft
+# hands: first
+zeile ich-bin-dur: Jetzt Gitarre.
+# hands: flying
+zeile ich-bin-dur: Nach dem leisen Tropfen die verzerrte Gitarre.
+
+wort purgatory: hämmert
+# hands: first
+zeile purgatory: Es schabt.
+# hands: flying
+zeile purgatory: Vorn am Schlag die blanke Kante.
+
+wort angular: schnarrt
+# hands: finding
+zeile angular: Ganz feine Klicks.
+# hands: flying
+zeile angular: Mir bleibt das Rasseln auch nach der Pause im Ohr.
+
+wort mode-two: dröhnt
+# hands: finding
+zeile mode-two: Zwei tiefe Rufe.
+# hands: flying
+zeile mode-two: Der zweite tiefe Ruf hängt mir noch im Ohr.
+
+wort paramo2-brendon: knattert
+# hands: finding
+zeile paramo2-brendon: Es rattert nass.
+# hands: flying
+zeile paramo2-brendon: Wie lange das Rattern nach dem Schlag noch da ist.
+
+wort overfeeding: quietscht
+# hands: finding
+zeile overfeeding: Das hohe Zirpen.
+# hands: flying
+zeile overfeeding: Das Zirpen geht durch die ganze Kick.
+
+wort envy: schwillt
+# hands: finding
+zeile envy: Die Saiten oben.
+# hands: flying
+zeile envy: Eine Saite ist noch da, wenn unten die Trommeln anfangen.
+
+wort white: tropft
+# hands: first
+zeile white: Zwei Tropfen.
+# hands: flying
+zeile white: Den kleinen Plopp hör ich noch unter der lauten Clap.
+
+wort blossom: fließt
+# hands: finding
+zeile blossom: Das feine Tropfen.
+# hands: flying
+zeile blossom: Aus dem leisen Tropfen kommt die ganze Fläche.
+
+wort mothership: springt
+# hands: finding
+zeile mothership: Der Satz davor.
+# hands: flying
+zeile mothership: Ich war noch bei dem Satz, da hüpft schon der Bass.
+
+wort carousel-probe: klackt
+# hands: first
+zeile carousel-probe: Holz im Takt.
+# hands: flying
+zeile carousel-probe: Die tiefen Töne passen in die Lücken im Klackern.
+
+wort wishes: summt
+# hands: finding
+zeile wishes: Der helle Plopp.
+# hands: flying
+zeile wishes: Der kleine Plopp vor dem Zischen.
+
+wort convex: quäkt
+# hands: first
+zeile convex: Das halbe Ä.
+# hands: flying
+zeile convex: Dieses halbe Wort kenn ich am schiefen Ä.
+
+wort regular: gurgelt
+# hands: first
+zeile regular: Tief im Rohr.
+# hands: flying
+zeile regular: Über dem tiefen Gurgeln so ein trockenes Becken.
+
+wort bare-en-maind: knurrt
+# hands: finding
+zeile bare-en-maind: Tiefes Knurren.
+# hands: flying
+zeile bare-en-maind: Für das Knurren da unten lass ich die hellen Töne hüpfen.
+
+wort borokol: schmatzt
+# hands: finding
+zeile borokol: Luft vor der Kick.
+# hands: flying
+zeile borokol: Erst so ein langer Bogen und dann nur Plopp.
+
+wort footwork: schnippt
+# hands: finding
+zeile footwork: Tasten und Blech.
+# hands: flying
+zeile footwork: Den weichen Akkord kann ich mitschnippen.
+
+wort happy-people: singt
+# hands: finding
+zeile happy-people: Ein Wort im Hall.
+# hands: flying
+zeile happy-people: Auf dem letzten Wort ist er mit der Kick wieder da.
+
+# hands: first
+legende: Meine Wahl
+oder: oder
+druck: treibt / ruhiger
+waerme: wärmer / kühler
+
+# hands: flowing
+eine: Ich hab <titel> genommen.
+eine: Aus der Kiste kam <titel>.
+mehrere: <zahl> Mal selber ausgesucht.
+
+# hands: flying
+mehrere: Bei der letzten Wahl hab ich <titel> genommen.
+mehrere: <zahl> Mal in die Kiste gegriffen, zuletzt für <titel>.

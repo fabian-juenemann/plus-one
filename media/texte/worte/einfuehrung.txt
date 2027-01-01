@@ -1,0 +1,41 @@
+# Die ersten 20 Sekunden am Tor, einmal im Leben. Wer vorher aufgelegt hat, übergibt dir das Pult.
+# Jede Zeile steht allein auf der Tafel, bis der Spieler sie getippt hat oder ihre Zeit um ist.
+# < jemand sagt es, die Tafel schreibt es selbst   = das tippt der Spieler   ~ 3 so viele Sekunden bleibt es stehen
+# Nie das Wort Fehler, nie eine Anleitung. Die Pausen ergeben 15 Sekunden, der Rest ist zum Tippen.
+
+[übergabe]
+< Du übernimmst? Gut.
+~ 2
+< Blasse Buchstaben kommen von allein.
+~ 2
+< Tipp den Buchstaben über dem hellen Strich.
+~ 3
+= Das ist der Bass
+< Siehst du. Läuft.
+~ 2
+< Je sicherer du wirst, desto mehr tippst du.
+~ 3
+< Und welcher Finger dran ist, leuchtet am Pult.
+~ 3
+
+# Kürzer, für alle, die gleich loslegen
+[übergabe kurz]
+< Du übernimmst? Gut.
+~ 2
+< Blasse Buchstaben kommen von allein.
+~ 2
+< Tipp den Buchstaben über dem hellen Strich.
+~ 3
+= Das ist der Bass
+< Läuft. Mach das Tor auf.
+~ 2
+
+# Einzeln, genau dann, wenn es zum ersten Mal vorkommt. Je einmal im Leben, klein unter der Zeile
+[zum ersten mal]
+taste neu: Die ist neu. Der Finger leuchtet.
+finger kommt wieder: Dieser Finger.
+finger geht weg: Den findest du allein.
+takt: Jede Taste ein Schlag.
+wort wirkt: Schreib es, dann passiert es.
+aufbau: Das letzte Wort lässt den Bass fallen.
+übergang: Das letzte Wort holt die nächste Platte rein.

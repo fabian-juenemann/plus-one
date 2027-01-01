@@ -1,0 +1,385 @@
+/* Ein Blatt auf dem Tisch, daneben die Notiz aus der Plattenkiste. */
+#einlass #sammlung {
+  --sa-weiss: #fff3da;
+  --sa-tinte: #141218;
+  --sa-gelb: #ffda32;
+  --sa-linie: #605953;
+  --sa-rand: clamp(16px, 4vw, 88px);
+  --sa-meta: clamp(14px, min(1.45vw, 2.35vh), 24px);
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background:
+    radial-gradient(ellipse at 29% 42%, #4a3537, transparent 56%),
+    repeating-linear-gradient(130deg, #fff1d905 0 1px, transparent 1px 5px),
+    var(--sa-tinte);
+  color: var(--sa-weiss);
+  font: 600 var(--sa-meta)/1.25 var(--plakat-grotesk);
+  outline: none;
+}
+#sammlung :is(h1, h2, p) { margin: 0 }
+/* Eigener Dialog neben dem Menüdruck. Der Fokus wandert unabhängig vom Fach. */
+#einlass #sammlung button {
+  appearance: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 44px;
+  padding: .48em .8em;
+  touch-action: manipulation;
+}
+#einlass #sammlung button:disabled {
+  opacity: 1;
+  cursor: default;
+  color: #b7aca5;
+}
+#einlass #sammlung button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+#einlass #sammlung button:enabled:hover {
+  background: rgb(255 243 218 / .10);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+#sammlung .sa-kopf, #sammlung .sa-fuss {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(5px, 1.4vh, 24px) var(--sa-rand);
+  gap: 1.25em;
+  background: var(--sa-tinte);
+}
+#sammlung .sa-kopf { border-bottom: 1px solid var(--sa-linie) }
+#sammlung .sa-fuss { border-top: 1px solid var(--sa-linie) }
+#sammlung h1 {
+  margin-right: auto;
+  text-transform: uppercase;
+  letter-spacing: -.05em;
+  font-size: 1.45em;
+  font-weight: 900;
+}
+#sammlung h1::before {
+  content: '';
+  display: inline-block;
+  vertical-align: -.02em;
+  width: .84em;
+  height: .8em;
+  margin-right: .4em;
+  background: repeating-linear-gradient(110deg, var(--sa-gelb) 0 17%, transparent 17% 26%);
+}
+#sammlung .sa-sprache { display: flex; align-items: center }
+#sammlung .sa-sprache small {
+  margin-right: .65em;
+  color: #decdb6;
+}
+#sammlung :is(.sa-kopf, .sa-fuss) button {
+  white-space: nowrap;
+}
+#einlass #sammlung .sa-kopf button { font-size: max(14px, .87em) }
+#einlass #sammlung .sa-sprache button {
+  min-width: 42px;
+  padding: .4em .55em;
+  font-family: var(--plakat-mono);
+}
+#einlass #sammlung [aria-pressed=true] {
+  color: var(--sa-gelb);
+  text-decoration: underline 2px;
+  text-underline-offset: .24em;
+}
+#einlass #sammlung .sa-esc { border-left: 1px solid var(--sa-linie) }
+#sammlung .sa-fuss {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+#einlass #sammlung .sa-zurueck { justify-self: start }
+#einlass #sammlung .sa-vor {
+  justify-self: end;
+  color: var(--sa-tinte);
+  background: var(--sa-gelb);
+}
+#einlass #sammlung .sa-vor:enabled:hover { background: var(--sa-weiss) }
+#sammlung .sa-stand, #sammlung .sa-nummer, #sammlung .sa-register span {
+  font: 700 1em/1.2 var(--plakat-mono, monospace);
+  font-variant-numeric: tabular-nums;
+}
+#sammlung .sa-innen {
+  display: grid;
+  grid-template-columns: min(42vw, 55vh) min(39vw, 55vh);
+  gap: min(9vw, 12vh);
+  justify-content: center;
+  align-items: center;
+  align-content: safe center;
+  padding: 3vh 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#sammlung .sa-stapel {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 4 / 5;
+  transform: rotate(-2.3deg);
+}
+#sammlung .sa-stapel::before,
+#sammlung .sa-stapel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #d7bc91;
+  box-shadow: .2em .5em 1em #100c10b8;
+  transform: rotate(5deg);
+}
+#sammlung .sa-stapel::after {
+  background: #fff2ca;
+  transform: rotate(2deg) translate(.4em, .2em);
+}
+#sammlung .sa-stapel > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  box-shadow: 0 .1em .3em #1d161684;
+}
+#sammlung .sa-mono { font-family: var(--plakat-mono, monospace); font-weight: 700 }
+#sammlung .sa-block {
+  font-family: 'Arial Black', Arial, sans-serif;
+  letter-spacing: -.055em;
+  stroke: currentColor;
+  color: #15121b;
+  stroke-width: .013em;
+}
+#sammlung .sa-stift {
+  font-family: 'Segoe Print', 'Comic Sans MS', cursive;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: -.05em;
+}
+#sammlung .sa-seite { min-width: 0 }
+#sammlung .sa-nummer {
+  display: inline-block;
+  padding: .3em .55em;
+  transform: rotate(-2deg);
+  background: var(--sa-gelb);
+  color: var(--sa-tinte);
+  text-transform: uppercase;
+  letter-spacing: .045em;
+}
+#sammlung h2 {
+  margin: .25em 0;
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: clamp(36px, min(6vw, 8.3vh), 108px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.055em;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+@supports (font-size: 1cqi) {
+  #sammlung .sa-seite { container-type: inline-size }
+  #sammlung .sa-seite h2 { font-size: min(6vw, 8.3vh, 14cqi, 108px) }
+}
+#sammlung p {
+  max-width: 33ch;
+  font-size: clamp(17px, min(1.8vw, 2.85vh), 36px);
+  line-height: 1.35;
+  font-weight: 500;
+  text-wrap: pretty;
+}
+#sammlung strong:not(:empty) {
+  display: block;
+  padding-top: .8em;
+  color: var(--sa-gelb);
+}
+#sammlung .sa-register {
+  display: grid;
+  margin-top: clamp(14px, 4vh, 60px);
+  border-top: 1px solid var(--sa-linie);
+}
+#einlass #sammlung .sa-register button {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  position: relative;
+  padding: .59em .6em .59em 1em;
+  border-bottom: 1px solid var(--sa-linie);
+  text-align: left;
+  letter-spacing: -.015em;
+  gap: .6em;
+}
+#sammlung .sa-register span {
+  font-size: max(13px, .84em);
+  letter-spacing: normal;
+  white-space: nowrap;
+  margin-left: auto;
+}
+#einlass #sammlung .sa-register [aria-current=true] {
+  background: linear-gradient(90deg, #ffda3219, transparent);
+  color: var(--sa-gelb);
+}
+#einlass #sammlung .sa-register [aria-current=true]::before {
+  content: "";
+  position: absolute;
+  left: .4em;
+  top: 26%;
+  bottom: 26%;
+  border-left: .22em solid currentColor;
+  transform: skewY(-15deg);
+}
+@media (max-aspect-ratio: 6/7), (max-width: 649px) {
+  #sammlung .sa-innen {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3.5vh;
+    padding: 4vh 8vw;
+  }
+  #sammlung .sa-stapel { width: min(60vw, 33vh); justify-self: center }
+  #sammlung .sa-kopf, #sammlung .sa-fuss { gap: .5em }
+  #sammlung h1 { font-size: 1.12em }
+  #sammlung h1::before, #sammlung .sa-sprache small { display: none }
+  #sammlung h2 { font-size: clamp(29px, 7vw, 56px) }
+  #sammlung p { max-width: none }
+  #sammlung .sa-register { margin-top: 1em }
+  #einlass #sammlung button, #einlass #sammlung .sa-sprache button { padding: .45em }
+}
+@media (max-height: 560px) and (min-width: 650px) {
+  #sammlung .sa-innen { grid-template-columns: 48vh min(48vw, 480px); gap: 8vw }
+  #sammlung h2 { font-size: 30px }
+  #sammlung p { font-size: 16px; max-width: none }
+  #sammlung .sa-register { margin-top: .5em }
+  #einlass #sammlung .sa-register button { min-height: 38px; padding-block: .4em }
+}
+@media (min-width: 370px) and (max-width: 570px) {
+  #einlass #sammlung .sa-kopf h1 { flex-basis: auto }
+}
+@media (forced-colors: active) {
+  #sammlung .sa-stapel > svg { forced-color-adjust: none }
+  #einlass #sammlung button { border: 1px solid ButtonText }
+  #einlass #sammlung button:disabled { color: GrayText; border-color: GrayText }
+  #einlass #sammlung button:focus-visible { outline: 3px solid Highlight; outline-offset: -4px }
+  #einlass #sammlung .sa-register [aria-current=true] { text-decoration: underline double }
+}
+/* Vorderseite aus dem Roman, Rückseite aus der Sammlung. */
+dialog.clubszene {
+  --club-mono: "Cascadia Mono", Consolas, monospace;
+  --club-papier: #fff3da;
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%; max-width: none; height: 100%; max-height: none;
+  padding: 0; border: 0; margin: 0;
+  overflow: auto; overscroll-behavior: contain;
+  background: linear-gradient(105deg, #100e176b, #110f17b3 34%, #100e16f7 54%, #100e16ee),
+    var(--club-ort) center / cover no-repeat, #100e16;
+  color: var(--club-papier);
+  font: 400 clamp(18px, min(1.75vw, 2.8vh), 40px)/1.44 "Segoe UI", Arial, sans-serif;
+  cursor: default;
+}
+.clubszene::backdrop { background: #100e16 }
+.clubszene article {
+  display: grid;
+  grid-template-columns: min(36vw, 53vh, 830px) min(41vw, 65vh, 950px);
+  align-items: center;
+  justify-content: center;
+  gap: min(9vw, 13vh);
+  box-sizing: border-box;
+  min-height: 100%;
+  padding: 5vh 0;
+}
+.clubszene figure {
+  position: relative; margin: 0;
+  aspect-ratio: 4 / 5; min-width: 0;
+  transform: rotate(-2.2deg);
+  box-shadow: .2em .5em 1.2em #080609b8;
+  background: #201b22;
+}
+.clubszene .club-abzug {
+  position: absolute; inset: 0;
+  background: var(--club-ort) center / cover;
+  border: .24em solid var(--club-papier);
+}
+.clubszene img:not([hidden]) {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+}
+.clubszene i {
+  position: absolute; bottom: -6%; left: -9%; width: 31%;
+  transform: rotate(-6deg);
+}
+.clubszene i svg { display: block; width: 100% }
+.clubszene .club-druck {
+  display: none; position: absolute; inset: 0;
+  width: 100%; height: 100%; overflow: hidden;
+  font: 900 1em Arial, sans-serif;
+}
+.clubszene[data-seite="flyer"] .club-druck { display: block }
+.clubszene[data-seite="flyer"] .club-abzug { visibility: hidden }
+.clubszene .sa-mono { font-family: var(--club-mono); font-weight: 700 }
+.clubszene .sa-block {
+  font-family: "Arial Black", Arial, sans-serif;
+  color: #15121b; stroke: currentColor; stroke-width: .013em;
+  letter-spacing: -.055em;
+}
+.clubszene .sa-stift {
+  font-family: "Segoe Print", "Comic Sans MS", cursive;
+  font-style: italic; font-weight: 700; letter-spacing: -.05em;
+}
+.clubszene section { min-width: 0; overflow-wrap: anywhere }
+.clubszene header {
+  color: var(--club-farbe); font: 600 max(.68em, 14px)/1.3 var(--club-mono);
+  text-transform: uppercase; letter-spacing: .085em;
+}
+.clubszene h1 {
+  margin: .28em 0 .58em;
+  font: 400 1.9em/1.05 Georgia, Cambria, serif;
+  letter-spacing: -.024em; text-wrap: balance;
+}
+.clubszene p { margin: 0; text-wrap: pretty; color: #f6f0e9 }
+@media (min-width: 1000px) and (min-height: 610px) {
+  .clubszene p { min-height: 5.76em }
+}
+.clubszene footer { margin-top: 1.65em; font-size: max(.72em, 15px) }
+.clubszene footer div { display: flex; flex-wrap: wrap; gap: .3em 1.2em; margin-top: .55em }
+.clubszene button {
+  display: inline-flex; gap: .72em; align-items: baseline;
+  padding: .6em .2em; border: none; background: transparent;
+  cursor: pointer; color: #eee1d5; font: inherit; font-weight: 600;
+  min-height: 44px; touch-action: manipulation;
+}
+.clubszene kbd { font: 500 .94em/1.25 var(--club-mono) }
+.clubszene .club-aktion { background: var(--club-farbe); color: #161317; padding: .7em 1em }
+.clubszene button:is(:hover, :focus-visible) { outline: 2px solid #fff3da; outline-offset: 3px }
+@media (max-aspect-ratio: 1/1), (max-width: 640px) {
+  dialog.clubszene { background: linear-gradient(#100e1775 0%, #100e16f5 38%), var(--club-ort) center / cover, #100e16 }
+  .clubszene article { grid-template-columns: minmax(0, 1fr); gap: 5vh; padding: 4vh 8vw }
+  .clubszene figure { width: min(32vh, 55vw); justify-self: center }
+  .clubszene h1 { font-size: 1.55em; margin-bottom: .35em }
+  .clubszene footer { margin-top: .9em }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .clubszene article { animation: club-einblenden .35s ease-out }
+  .clubszene[data-seite="flyer"] .club-druck { animation: club-einblenden .32s ease-out }
+}
+@keyframes club-einblenden { from { opacity: 0 } to { opacity: 1 } }
+/* Auch die Unterlängen passen in die Zeile. Mit den beiden Rändern
+   bleibt die Höhe eines einzeiligen Titels insgesamt bei 1,5 em. */
+#sammlung h2 {
+  line-height: 1.2;
+  margin-block: .15em;
+}
+
+/* Im Hochformat bekommt die zusätzliche Szenentaste Platz aus den
+   Rändern. Bei geringerer Höhe bleibt das Fach scrollbar. */
+@media (max-aspect-ratio: 6/7), (max-width: 649px) {
+  #sammlung .sa-innen:has(.sa-szene:enabled) {
+    padding-block: max(12px, 1.5vh);
+    gap: max(18px, 2vh);
+  }
+}

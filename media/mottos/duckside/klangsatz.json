@@ -1,0 +1,13 @@
+{"raum":"duckside","name":"duckside","wirkungen":{"funk":[0,1,2],"ping":[3,4,5,6],"tritt":[7,8,9,10],"mondquak":[11]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":8.139,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"funk":{"rolle":"wirkung","klaenge":[0,1,2]},"ping":{"rolle":"wirkung","klaenge":[3,4,5,6]},"tritt":{"rolle":"wirkung","klaenge":[7,8,9,10]},"mondquak":{"rolle":"wirkung","klaenge":[11]}},"klaenge":[
+{"instrument":"funk","rolle":"wirkung","wirkung":"funk","variante":0,"start":0.101,"dauer":0.392979,"pegel":-31.46},
+{"instrument":"funk","rolle":"wirkung","wirkung":"funk","variante":1,"start":0.541,"dauer":0.393437,"pegel":-31.42},
+{"instrument":"funk","rolle":"wirkung","wirkung":"funk","variante":2,"start":0.981,"dauer":0.393104,"pegel":-31.38},
+{"instrument":"ping","rolle":"wirkung","wirkung":"ping","variante":0,"start":1.421,"dauer":0.699667,"pegel":-25.64},
+{"instrument":"ping","rolle":"wirkung","wirkung":"ping","variante":1,"start":2.181,"dauer":0.697146,"pegel":-26.82},
+{"instrument":"ping","rolle":"wirkung","wirkung":"ping","variante":2,"start":2.921,"dauer":0.699396,"pegel":-28.09},
+{"instrument":"ping","rolle":"wirkung","wirkung":"ping","variante":3,"start":3.681,"dauer":0.695333,"pegel":-27.22},
+{"instrument":"tritt","rolle":"wirkung","wirkung":"tritt","variante":0,"start":4.421,"dauer":0.396625,"pegel":-20.51},
+{"instrument":"tritt","rolle":"wirkung","wirkung":"tritt","variante":1,"start":4.861,"dauer":0.392729,"pegel":-20.39},
+{"instrument":"tritt","rolle":"wirkung","wirkung":"tritt","variante":2,"start":5.301,"dauer":0.394104,"pegel":-20.56},
+{"instrument":"tritt","rolle":"wirkung","wirkung":"tritt","variante":3,"start":5.741,"dauer":0.395979,"pegel":-20.89},
+{"instrument":"mondquak","rolle":"wirkung","wirkung":"mondquak","variante":0,"start":6.181,"dauer":1.818104,"pegel":-10.24}]}

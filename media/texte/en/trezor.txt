@@ -1,0 +1,354 @@
+raum: trezor
+
+[ankommen]
+Follow the kick down here.
+Close the gate behind us.
+The lights went out. I still have the beat.
+You made it through the fog.
+Mind the last step.
+There you are, right up against the bars.
+Hear that {klappern:rattle}? We are in.
+The air is thick down here.
+I can just see your eyes.
+Welcome to my side of the gate.
+
+[groove]
+Grip the rail.
+One sharp {klick:click} in the dark.
+Keep it dry.
+That snare has teeth.
+Just us in here.
+I can feel the {bass:bass} through the rail.
+Lean in a bit.
+Hear the latch catch?
+Cut it close.
+Turn the {regler:gain} back a hair.
+Ease off the sub.
+That kick sounds like a bolt sliding home.
+
+Take the top off.
+Let the pipes do the rest.
+The grate {klappern:rattles}.
+Use the gate as a snare.
+Stay down here.
+Count the bars between the bars.
+Go easy on the EQ.
+That ring is in the steel.
+Hear that {echo:echo}?
+Who put a mic in the duct?
+Keep the grit.
+The snare has a little rust on it.
+
+Keep that hiss.
+Even the air sounds wired.
+Check the {regler:trim}.
+That red line is close.
+Knock on the {wand:wall}.
+The steel door is shaking in its frame.
+Tuck your chin in.
+Low ceiling, high volume.
+I hear {schritte:boots}.
+The stairs keep good time.
+I need headroom.
+I could cue this mix by touch alone.
+
+One ear free.
+I need to hear the room.
+Let the {kick:kick} out.
+I want the dry hit first.
+Feel the recoil.
+I mistook your {pfiffe:whistle} for the synth.
+Cue the vinyl.
+The label is long gone.
+Mind the {rille:needle}.
+I know the cut by its edge.
+Mix it by ear.
+My cleanest record sounds filthy here.
+
+The pipes {summen:hum}.
+That low note is in tune.
+Tighten the mix.
+I like a stiff downbeat.
+Sleeves shaking?
+The air moves before you hear the bass.
+Cut the {dunkel:lights}.
+One bulb would do me.
+A dash of {rot:red}.
+Let it sit on the bars.
+I see you now.
+You were right there all along.
+
+Shake the lock.
+Give the hinges a workout.
+More {hihat:hats} on top.
+Let them scrape the roof.
+Hold that thought.
+I want that latch on the next record.
+Hear the {tropfen:drip}?
+It lands just after four.
+Cue up the dub.
+That dub has no manners.
+Down to a {summen:hum}.
+The corridor adds a beat of its own.
+
+Work the gap.
+The space is in the mix.
+A bank of {nebel:fog}.
+I lost the back row again.
+Lean on the cage.
+I can see one face through the fog.
+Quiet on deck.
+I trust you in the {dunkel:dark}.
+A sliver of {weiss:white}.
+It leaks under the door.
+What time is it?
+No one down here agrees on the time.
+
+Roll the lows in.
+No sub this deep upstairs.
+Ride the {bass:bass}.
+It gets under the booth.
+Hear that buzz?
+The cable runs right past the mains.
+Tuck the lead in.
+The patch bay is full.
+Catch the {loop:loop}.
+Hold it against the beat.
+One beat of {still:air}.
+One tick late and the drums start to grind.
+
+Tape that clang.
+The door has good timing.
+Let the {hall:tail} ring.
+It hangs above your head.
+Back to the grid.
+The {kick:kick} comes down like a press.
+Lock the pitch.
+Stay just shy of frantic.
+Give me a {nicken:nod}.
+Shout over the monitors.
+Keep the edge.
+Even the dust jumps on the downbeat.
+
+Cue the acid.
+Take the squeal down a bit.
+Feel the {boden:floor}.
+The rubber mat is moving.
+A {rille:dusty} groove.
+This one lived in a crate for years.
+Back to zero.
+Leave the pitch alone.
+Turn the {regler:knob}.
+Find the notch at noon.
+Need a track ID?
+I can shout the title through the bars.
+
+[aufbau Lock]
+One turn of the key.
+Listen for the {klick:click}.
+{jetzt:Open}
+[kurz]
+{klick:Click}.
+{jetzt:Open}
+
+[aufbau Line check]
+Can the back hear this?
+How about
+{jetzt:now}
+
+[aufbau Down the hall]
+Three doors between us.
+Two doors.
+One last {jetzt:gate}
+[kurz]
+One {jetzt:gate}
+
+[aufbau Steel]
+Palm on the rail.
+Wait for the
+{jetzt:shock}
+
+[aufbau Test pressing]
+The label says play it loud.
+How {jetzt:loud}
+
+[aufbau Dead centre]
+One beat in each ear.
+Bring them
+{jetzt:together}
+
+[aufbau Loose wire]
+I hear a little {summen:buzz}.
+Make it a
+{jetzt:roar}
+[kurz]
+{summen:Buzz}.
+{jetzt:Roar}
+
+[aufbau Grate]
+You on that side.
+Me on this side.
+Same {jetzt:kick}
+
+[aufbau Shutters]
+Let me take the lights {dunkel:out}.
+Find me by the
+{jetzt:bass}
+[kurz]
+{dunkel:Out}.
+{jetzt:Bass}
+
+[aufbau Headroom]
+You know that low ceiling?
+Give me another
+{jetzt:metre}
+
+[aufbau Impact]
+On the way down
+I counted every step.
+I missed the
+{jetzt:last}
+
+[aufbau Pressure gauge]
+Watch the needle climb.
+Past the red.
+{jetzt:Buried}
+
+[aufbau Narrow cut]
+Strip it down to the hiss.
+Now hit the
+{jetzt:drum}
+
+[aufbau Wall test]
+You get one {still:gap}.
+Put the whole room
+{jetzt:through}
+[kurz]
+{still:Gap}.
+{jetzt:Through}
+
+[aufbau Gipfel Bootleg]
+I have a tape of my first night down here.
+I held the little mic up to the booth for an hour.
+When I got home I could hear two things.
+My thumb rubbing against the mic.
+And this
+{jetzt:kick}
+
+[aufbau Gipfel The gap]
+If I stand here I can see one eye between the bars.
+If I lean over a little I can see the other one.
+I was going to ask you something.
+Never mind.
+I know exactly what you want.
+{jetzt:More}
+
+[break Bolt]
+Only the hum of the wires.
+
+[break Condensation]
+Hear that {tropfen:drop}?
+Wrong tempo.
+
+[break Blind]
+I can find the cue button in the {dunkel:dark}.
+[kurz]
+{dunkel:Dark}.
+
+[break Depth]
+How far down did we come?
+
+[break Air duct]
+The vent is in B flat.
+
+[break Speck]
+A bit of dust on the {rille:needle}.
+Leave it.
+
+[break Behind the gate]
+Just the room and your shoes.
+[kurz]
+Just us.
+
+[break In between]
+That pause was on the record.
+
+[break Return path]
+A short {echo:echo} from the vault.
+[kurz]
+{echo:Echo}.
+
+[drop]
+@weiter Keep the {loop:chain} running.
+@weiter Give the gate another {kick:hit}.
+@weiter Push the lows down the hall.
+@weiter Let the {hihat:hats} rattle.
+@weiter I want the next bar just as rough.
+@weiter Take the snare up a notch.
+@weiter Feed that hit into the {loop:loop}.
+@weiter Carry the rumble up the stairs.
+@weiter Let the high end bite.
+@weiter Straight into the next eight.
+The bolt is loose.
+We shook the dust off that one.
+All the way back.
+Right through the booth.
+The {bass:bass} got out.
+Good luck sleeping upstairs.
+I felt that in the soles of my feet.
+Even the bars are warm.
+It pays to stand this close.
+Is the door still there?
+
+[uebergang Vault]
+One key for each side of the gate.
+Turn {tausch:both}
+[kurz]
+Turn {tausch:both}
+
+[uebergang Clearance]
+One bass line is plenty down here.
+Let the new one take {tausch:over}
+
+[uebergang Unmarked]
+No title on this sleeve.
+Just an arrow pointing {tausch:down}
+
+[uebergang Hidden]
+I buried a second kick under the first.
+Dig it {tausch:out}
+[kurz]
+Dig it {tausch:out}
+
+[uebergang Coupling]
+Two drums on the same bolt.
+Tighten it {tausch:up}
+
+[uebergang Rust]
+I kept the rough edge of that last track.
+It fits right {tausch:here}
+
+[uebergang Cold start]
+The new one takes a while to warm up.
+Give it some {tausch:juice}
+
+[uebergang Corridor]
+Send one back up the corridor.
+Bring one {tausch:in}
+[kurz]
+One {tausch:in}
+
+[uebergang Side door]
+You heard the first one coming.
+This one slips in {tausch:sideways}
+
+[uebergang Red mark]
+There is a red mark on the sleeve.
+That means cut the old bass
+{tausch:here}
+
+[ausklang]
+Last record behind the bars.
+I can hear my own steps again.
+Save me a spot on the night bus.
+How bright is it up there?

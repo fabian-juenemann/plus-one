@@ -1,0 +1,488 @@
+raum: sunrise
+
+[ankommen]
+Unten war {bass:Arbeit}. Hier ist Feierabend.
+Die {decke:Decke} schwebt. Ich habe noch gar nichts gemacht.
+Hier oben habt ihr euch also {blick:versteckt}.
+Im Koffer liegt genug {rille:House} für zwei Tage.
+Hier bleibt man immer zu {dunkel:lange}.
+Wieder oben.
+Noch Luft.
+Letzte Stufe schon im Takt.
+Mina hebt den tätowierten Arm.
+Ich spiel auch für die Bank.
+Die Treppe hab ich noch in den Knien.
+Die zwei Gläser stell ich weiter rein.
+
+[groove]
+Eine Handvoll {hall_clap:Hall auf die} Clap.
+{dumpf:Filter} zu, als stünden wir noch im Treppenhaus.
++ Und {hoehen_da:auf}. Wir sind oben.
+Etwas mehr {hihat:Hi-Hat}. Noch etwas. Stopp.
+Diese {rille:Platte} habe ich dreimal gekauft.
+Das {rille:Knistern} ist älter als die meisten hier.
+Auf der {rille:Hülle} klebt noch ein Preis in Mark.
+Etwas {melodie:Kitsch}. Ganz kurz. Versprochen.
+Das ist die {rille:B-Seite}. Die A-Seite war für unten.
+Zwei {melodie:Akkorde}, und die Bank wird leer.
+Das Geländer hält alles. Vor allem {trinken:Getränke}.
+Die {klappern:Ketten} am Pult klirren auf die Zwei.
+Auf der Bank wird {reden:geredet}. Die Füße tanzen schon.
+Vorn {winken:grüßt} mich wer, den ich nicht kenne. Schön.
+Einer tanzt nur die {hihat:Hi-Hat} mit. Sieht gut aus.
+Wer müde ist, sitzt. Wer sitzt, {nicken:wippt}.
+Die von unten erkennt man am {blick:Blinzeln}.
+Auf der {holz:Bank} sitzen acht. Gebaut ist sie für fünf.
+@nacht Es ist früh. Also {dunkel:spät}.
+@nacht Der Samstag läuft noch ein paar {rille:Rillen} weiter.
+@morgengrauen Dünne {fenster:Ritzen}, ganz hell. Keiner sagt etwas.
+@morgengrauen Draußen ist längst {fenster:Tag}. Das bleibt unter uns.
+@morgengrauen Es ist Morgen, und die {rille:Platte} läuft wie um drei.
+@morgengrauen Da draußen frühstücken Leute. {bass:Seltsam}.
+@morgengrauen Finger weg vom {regler:Schalter}. Noch.
+@morgengrauen Zwei {rille:Platten} lang ist noch Nacht. Vielleicht drei.
+@morgengrauen Soll ich {rufe:aufmachen}?
++ Noch nicht.
+@tag Ach, so seht ihr {blick:aus}.
+@tag Den {bass_weg:Bass} kurz raus. Nur Sonne.
++ Und jetzt {bass_da:beides}.
+@tag Die {kleid:Sonnenbrille} war nachts schon auf. Jetzt passt sie.
+@tag Die Lampen sind noch an. Das merkt keiner {hell:mehr}.
+@tag Einer hält das Gesicht in die {sonne:Sonne} und tanzt weiter.
+@tag Blinzeln zählt als {nicken:Tanzen}.
+@tag Jetzt die langen {rille:Platten}. Die mit neun Minuten.
+@tag Am {fenster:Fenster} stehen die, die gerade gehen wollten.
+@tag Eine steht in der {sonne:Sonne} und rührt sich nicht. Zu Recht.
+@tag Die Sonne steht genau im {trinken:Glas}.
+@tag So hell, und immer noch {reden:redet} keiner von Montag.
+@tag Eine {rille:Platte} für genau dieses Licht. Endlich.
+Ich rücke mal.
+Die {bar:Theke} heller.
+Hast du {trinken:Wasser} da?
+Ich steh ganz gut.
+@morgengrauen Das Licht ist da.
+@tag Augen kurz {augen_zu:zu}
+@tag Noch mehr {sonne:Sonne}
+Hier mehr {bass:Bass}
+Fader {regler:anfassen}
+Die {rille:Nadel} im Licht
+Takte im {loop:Kreis}
+Etwas {hall:Hall} darauf.
+Das Licht {rot:rot} halten.
+Die {kick:Kick} zum Wippen
+Komm auf die Eins.
+Nur ein {glas:Glas}
+Setz dich.
+Im Sitzen.
+Kalte Kacheln.
+Oben {rot:Rot}
+Hier oben?
+Licht {decke:oben}
+@nacht Noch zu.
+@tag So hell.
+Bass kurz {bass_weg:weg}
+Ein {echo:Echo} mehr.
+Die {rille:Nadel} sitzt.
+Hier der {bass:Bass}
+Höhen {hoehen_da:rein}
+Nur {hihat:Blech}
+{hall:Hall} im Haus.
+Es {klick:klickt} noch
+Da hinten wird {reden:geredet}
++ Ich kenn die Stimme doch.
+Einmal um den {saeule:Pfeiler}
+Die {haende:Arme} bis ans Licht.
+Das Licht über der {bar:Bar}
+Den Ärmel aus der {klappern:Kette}
+@nacht Bloß das {blau:Blau} noch.
+@morgengrauen Schon hell an den {fenster:Rändern}
+Die {kick:Kick} reicht für oben.
+Auf die Clap ein {echo:Echo}
+Der {bass:Bass} hat hier Zeit.
+Das {rille:Vinyl} liegt ganz ruhig.
+Etwas {hall:Hall} auf die Akkorde.
+Von der {bar:Bar} bis an den Mixer.
+Dreh die {hihat:Becken} näher ran.
+Die Höhen {hoehen_weg:weg} für die {stimme:Stimme}
+Dafür hab ich die {rille:Platte} mit.
+Am {regler:Fader} bleibe ich dran.
+Fast wär mir die {kick:Kick} zu laut.
+Ein {klick:Klick} auf die Zwei.
+Der {bass:Bass} kommt von der Treppe.
+Für den {regler:Regler} hab ich Zeit.
+Wie viel {hall:Hall} passt da rein?
+@nacht Ein wenig {rot:Rot} zur {kick:Kick}
+@morgengrauen Der {bass:Bass} drunter bleibt.
+@tag Die Höhen {hoehen_weg:raus} bei dem Licht.
+@tag Viel zu hell für die {rille:Seite}
+@tag Die {hihat:Becken} jetzt im Hellen.
+Das ist die lange vom Mai.
+Quer über die {rille:Platte} ein Strich.
+Zur {kick:Kick} ein bisschen {gold:Gold}
+Ich halt mich kurz an einer {klappern:Kette} fest.
+Oben auf der Treppe hab ich mich entschieden.
+Der Platz da auf der Bank ist für dich.
+Ich mag den Blick zwischen den {klappern:Ketten} durch.
+Die {haende:Hände} auf der anderen Seite auch.
+Die an der {bar:Bar} kriegen die ganze Seite.
+@nacht Ich mach das {rot:Rot} über den Fenstern an.
+@nacht Ich mach erst mal über der {bar:Theke} Licht.
+@morgengrauen Ich wüsste gern, wie hell es schon ist.
+@tag Die {sonne:Sonne} steht jetzt auf meinem Mixer.
+@tag Jetzt seh ich den Staub auf dem Mixer.
+Am liebsten würde ich die {kick:Kick} so lassen
++ bis jemand von der Bank was anderes will.
+Vom Flur aus hör ich immer nur den {bass:Bass}
+Die {hihat:Becken} lass ich überm Tresen laufen.
+Von dieser {rille:Platte} habe ich noch zwei.
++ Eine für hier und eine fast ohne Kratzer.
+Der {regler:Fader} hat genau an der Stelle eine Kerbe.
+Den {melodie:Akkord} da nehm ich mit auf die andere Seite.
+Vom nächsten Takt will ich nur den einen {loop:Schlag}
++ und von dem noch einen. Dann {loop_los:weiter}
+Die {rille:Platte} hab ich im Sitzen ausgesucht
++ und keine Minute davon sitzend gehört.
+Am Ende hat das Vinyl noch einen hellen {rille:Ring}
+@nacht Bis der erste helle Streifen kommt,
++ lass ich die {rille:Seite} in Ruhe zu Ende laufen.
+@morgengrauen Ich kann die Nummer auf dem {regler:Regler} lesen.
+@tag Das {rille:Vinyl} muss gleich in den Schatten.
+@tag Ich hör die {kick:Kick} auch bei Tag gern so dicht vor mir.
+
+# hands: finding
+[outfit]
+&kette Die Kette glänzt.
+&brille Gute Brille.
+&gold Stehen dir, die Kreolen.
+&bogen15b Das Rosa hätte ich gern an der {decke:Decke}
+
+[aufbau Der Schalter]
+Die Hand am {regler:Schalter}.
+Noch nicht.
+Noch nicht.
+{jetzt+rollladen:Jalousien auf}
+[kurz]
+{regler:Warten}.
+{jetzt+rollladen:Auf}
+
+# hands: flowing
+[aufbau Der Spalt]
+Bei dem Licht kann ich die Rillen sehen.
+Den Titel noch nicht.
+Eine Idee
+{jetzt+rollladen:heller}
+
+[aufbau Eiswürfel]
+Leiser.
+Noch leiser.
+Man hört die {glas:Eiswürfel}.
+Und {jetzt:Krach}
+[kurz]
+{glas:Eis}.
+{jetzt:Krach}
+
+# hands: flowing
+[aufbau Entscheidung]
+Wie viel von der ersten Platte
+willst du auf der zweiten noch hören?
+Das hier?
+Den {jetzt:Bass}
+
+# hands: first
+[aufbau Erste Ritze]
+Alle da
+Alle {jetzt+rollladen:Fenster}
+
+# hands: first
+[aufbau Es reicht]
+Ich mach mal
+{jetzt+rollladen:Tag}
+
+[aufbau Farbe]
+@nacht {rot:Rot} halten.
+Weiter halten.
+Weiter.
+{jetzt+blau:Blau}
+[kurz]
+{rot:Rot}.
+{jetzt+blau:Blau}
+
+[aufbau Gipfel Augen auf]
+Meine Hand liegt am {regler:Schalter}.
+Da liegt sie schon seit drei Platten.
+Ich wollte euch die Nacht noch lassen.
+Nur für einen Moment die Augen {augen_zu:zu}.
+Und wartet auf den Bass.
+{jetzt+rollladen:Augen auf}
+[kurz]
+{regler:Augen} {augen_zu:zu}.
+{jetzt+rollladen:Auf}
+
+# hands: flying
+[aufbau Gipfel Hand]
+Seit zwei langen Platten hab ich die Hand am Schalter.
+Vorhin hast du mich noch mal angeguckt
+und ich hab die Hand wieder weggenommen.
+Aber jetzt guckst du zum Fenster.
+{jetzt+rollladen:Morgen}
+
+# hands: flying
+[aufbau Gipfel Lamellen]
+Ich weiß genau, wie spät es draußen ist.
+Der Streifen an der Wand ist schon so breit,
+dass ich hinten auf der Hülle deinen Namen lesen kann.
+Darunter steht in kleiner Schrift
+{jetzt+rollladen:Aufmachen}
+
+[aufbau Guten Morgen]
+Danke für diese {dunkel:Nacht}.
+{jetzt+rollladen:Guten Morgen}
+[kurz]
+{dunkel:Nacht}.
+{jetzt+rollladen:Morgen}
+
+# hands: first
+[aufbau Heller]
+Eine Rille
+Dann {jetzt+rollladen:Licht}
+
+# hands: finding
+[aufbau Hocker]
+Auf der Bank ist gerade noch Platz.
+Zum
+{jetzt:Tanzen}
+
+# hands: flying
+[aufbau Kaffee]
+@tag Für die Platte hab ich mir bis jetzt Zeit gelassen.
+Sie klingt im Hellen viel besser.
+Jetzt weiß ich auch wieder warum.
+Die {jetzt:Stimme}
+
+# hands: flowing
+[aufbau Kette]
+Die Kette am Pult bewegt sich mit.
+Ich halte einen Moment dagegen.
+An der Stelle
+lass ich {jetzt:los}
+
+# hands: finding
+[aufbau Lamellen]
+Hier unten an der Kante ist es schon
+{jetzt+rollladen:Tag}
+
+# hands: finding
+[aufbau Letztens]
+Einen Moment, ich mach zum Lesen
+{jetzt+rollladen:hell}
+
+# hands: first
+[aufbau Namen]
+Alle sechs
+{jetzt+rollladen:aufwärts}
+
+# hands: finding
+[aufbau Seite]
+Auf der Hülle steht es ganz klein.
+{jetzt:House}
+
+# hands: flying
+[aufbau Tag]
+Ich hab gewartet, bis die Stelle kommt,
+an der ich das zum ersten Mal gemacht hab.
+Damals war ich unten und du hier.
+Jetzt mach ich dir
+{jetzt+rollladen:Licht}
+
+[aufbau Von der Treppe]
+Einer kommt die {schritte:Treppe} rauf.
+Er hört den Bass.
+{jetzt:Er rennt}
+[kurz]
+{schritte:Hoch}.
+{jetzt:Schnell}
+
+# hands: finding
+[aufbau Von unten]
+Was eben im Gang so gedämpft klang.
+Die
+{jetzt:Kick}
+
+# hands: flowing
+[aufbau Zeit]
+Von hier aus geht es mit einem Schalter.
+Jetzt ist es noch Nacht.
+Was macht die aus?
+Ein {jetzt+rollladen:Klick}
+
+# hands: flowing
+[aufbau Zur Bank]
+Ich hätte die hier fast zu Hause gelassen.
+Jetzt spiele ich sie allen vor.
+Von der ersten
+{jetzt:Rille}
+
+# hands: finding
+[aufbau Zurück]
+Die hier war mal unten.
+Jetzt spielt sie
+{jetzt:oben}
+
+[break Bank]
+Kurz {holz:setzen}.
+Die Bank ist noch warm.
+[kurz]
+{holz:Bank}.
+Warm.
+
+# hands: finding
+[break Bank]
+Bin noch bei dem Ton.
+
+# hands: flowing
+[break Da]
+Die {klappern:Kette} an meinem Pult.
+
+[break Eis]
+Eis im {glas:Glas}.
+Sonst nichts.
+[kurz]
+{glas:Eis}.
+Nur das.
+
+# hands: flying
+[break Halt]
+Eben hätte ich schon den Schalter gedrückt.
+
+# hands: flying
+[break Kacheln]
+Der {hall:Hall} an den Kacheln hört noch nicht auf.
+
+# hands: flying
+[break Nacht]
+@tag Einmal die {augen_zu:Augen} zu für die alte Seite.
+
+# hands: flying
+[break Platz]
+Es ist noch ein bisschen Platz im Takt.
+
+# hands: flowing
+[break Post]
+@morgengrauen Durch die {fenster:Ritzen} schon Tag.
+
+# hands: first
+[break Taste]
+Die {melodie:Taste} da.
+
+[break Treppe]
+Unten {dumpf:grollt} es.
+Hier oben ein Akkord.
+[kurz]
+{dumpf:Unten}?
+Bass.
+
+# hands: finding
+[break Uhr]
+@nacht Noch reicht {rot:Rot}
+
+# hands: flowing
+[break Zeiger]
+Ein leises {klick:Klicken} von oben.
+
+[drop]
+Alle Hände oben, und keiner hat darum gebeten.
+Die Ketten klirren, das Pult schwingt, ich halte mich fest.
+Zwei umarmen sich, und der Bass macht einfach weiter.
+Die Bar ist leer, alle sind hier vorn.
+Oh, die kannten das Stück doch.
+@tag Alle blinzeln, keiner hört auf.
+@tag Das ist das beste Licht der ganzen Nacht.
+@tag Hell, laut, warm, und der Koffer ist noch halb voll.
+@tag Jetzt sieht man endlich, wie viele ihr seid.
+Oben ist gut.
+Ich bin noch dran.
+Jetzt von hier.
+Von unten her.
+Das hält lange.
+Das reicht.
+Die hier noch.
+Noch da.
+Genau jetzt.
+@weiter Den {regler:Fader} bis zum Strich.
+Einmal die ganze Seite.
+Die kann noch bleiben.
+So passt sie hier oben.
+Dabei bleib ich sitzen.
+Dafür geht man die Treppe hoch.
+Ich schau mir das heute mal von hier aus an.
+Die Jacke kann noch eine Seite hängen.
+@tag Der erste Takt in diesem Licht gehört dir.
+@tag Jetzt kann ich endlich das Etikett lesen.
+@tag Die helle Stelle lass ich noch mal kommen.
+@tag Ich hab noch eine lange für die da am Fenster.
+
+# hands: flying
+[uebergang An der Bar]
+Ich hatte der ersten versprochen, sie zu Ende zu spielen.
+Die andere fängt schon mal leise {tausch:an}
+
+# hands: flowing
+[uebergang Dahinter]
+Das war die von unten.
+Die andere lag schon {tausch:dahinter}
+
+# hands: flowing
+[uebergang Farbe]
+Den Rest der alten lass ich oben.
+Der Bass kommt von der {tausch:neuen}
+
+[uebergang Für jetzt]
+@tag Die hier war für die Nacht.
+Die nächste ist für {tausch:jetzt}
+
+[uebergang Ich]
+Noch läuft die eine, schon summt die andere.
+Keiner muss sich entscheiden.
+Nur {tausch:ich}
+
+# hands: flying
+[uebergang Jalousien]
+@tag Eine hab ich vorhin auf die Bank gelegt.
+Genau für dieses Licht.
+Die wird jetzt {tausch:aufgelegt}
+
+# hands: finding
+[uebergang Kette]
+Eine geht schon.
+Die hier bleibt {tausch:oben}
+
+# hands: flowing
+[uebergang Klingeln]
+Ich leg dir die nächste so dicht an die erste,
+dass beide kurz zusammen {tausch:klingen}
+
+# hands: flowing
+[uebergang Lösung]
+Ich stelle die zweite mal daneben.
+So, und die erste {tausch:raus}
+
+# hands: flying
+[uebergang Platzwechsel]
+Wenn die beiden so gut zusammen laufen,
+dann lass ich ruhig die erste noch ein Stück
+und jetzt die {tausch:zweite}
+
+# hands: flying
+[uebergang Unten]
+Die hier hab ich unten nicht gespielt.
+Die andere auch nicht.
+Der richtige Platz ist {tausch:hier}
+
+# hands: finding
+[uebergang Wechsel]
+Ich lass die erste auslaufen.
+Die zweite {tausch:rein}
+
+[uebergang Zwölf Mark]
+Die nächste hat mal zwölf Mark gekostet.
+Das war sie {tausch:wert}

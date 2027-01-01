@@ -1,0 +1,319 @@
+raum: elise-yard
+
+[ankommen]
+Room to move out here.
+Give the river a little {bass:bass}.
+Take the side with the breeze.
+Mind the gap by the tree.
+Feel the give in those boards.
+Under the same clear {decke:roof} at last.
+I brought the long mixes.
+Upstairs, can you feel that?
+@tag Come dance in the shade.
+@nacht Follow the orange tubes to the decks.
+
+[groove]
+Settle in.
+I like a long intro out here.
+Hear that buzz?
+Those {laub:leaves} keep good time.
+Let it ride.
+The wind keeps turning my set list over.
+Join in on four.
+A little swing on the hats.
+Feel the floor.
+One plank joins the {kick:kick}.
+The snare is late.
+Can you hear the hats over by the fence?
+Lean on the rail.
+The containers sing in E.
+Let the keys ring.
+Take the lead, back row.
+Give me a {nicken:nod}.
+The neighbours just got the extended mix.
+Is that {regen:rain}?
+The roof is my drum kit.
+Hold that {melodie:note}.
+Take it down a semitone.
+Mind the tree.
+Eight sides to that planter, all taken.
+Lean into it.
+The organ comes in sideways.
+Sit out a beat.
+Try a {klatschen:clap} on the two.
+I hear {schritte:heels}.
+That kick travels right across the water.
+No need to rush.
+Leave some air in the mix.
+Heels on wood.
+A little more {bass:bass} up top.
+Roll the snare.
+The bass sounds warmer by the wall.
+Let the {hihat:hats} hiss.
+Hear the edge of that clap?
+Go easy on the EQ.
+Two decks and a tailwind.
+Slide the {regler:fader}.
+A petal just did a lap on my record.
+Half time, folks.
+Weave round the maple.
+A hint of jazz.
+I can mix to that {bahn:train}.
+Lift those {haende:hands}.
+Let that {melodie:chord} hang out over the yard.
+Cool by the maple.
+@tag I play by feel in this glare.
+@tag Hot on the decks.
+@tag Keep the vinyl in the shade.
+@tag Highs up a {regler:notch}.
+@tag I can read every label without the lamp.
+Leave the hiss in.
+You can dance sitting down.
+Dust in the {rille:groove}.
+Wrong speed on the label.
+Find the one yet?
+Feel the spring in these {holz:boards} on two.
+Take the long way.
+An {echo:echo} off the containers.
+Hit the offbeat.
+Four to a bar, two to a seat.
+Soften the {hoehen_weg:highs}.
+I left a gap for the rattle of the train.
+@daemmerung Still light out.
+@daemmerung Time for a deeper cut.
+@daemmerung Fade in the keys.
+@daemmerung Orange suits those chords.
+Let the {bass:bass} roll.
+@daemmerung Watch the sky change between records.
+Tap a toe for me.
+Hear the congas talking?
+Just let it {loop:loop}.
+Fancy a bit of {melodie:piano}?
+Just a shade fast.
+I save this cut for a big wooden floor.
+@nacht Dark past the rail.
+@nacht Neon on the white ropes.
+You up there too?
+@nacht I can hear you over the {kick:kick}.
+@nacht Still in shades?
+@nacht Warm enough for a whole side of vinyl.
+@morgengrauen Is it that late?
+@morgengrauen Grey through the {decke:roof}.
+@morgengrauen Slow the fade.
+@morgengrauen The first shift gets a set.
+@morgengrauen I can see faces.
+@morgengrauen The quiet side of the river wakes up.
+
+[drop]
+@weiter Let the {bass:bass} drift across the yard.
+@weiter Take that {loop:loop} round the tree.
+@weiter Slide in the second snare.
+@weiter Stay on this side of the beat.
+@weiter A splash of keys for the back row.
+@weiter Give the {kick:kick} a bit of room.
+@weiter Play the gaps between the claps.
+@weiter Send a high note over the fence.
+@weiter Ease the pitch back a hair.
+@weiter Run the next eight bars clean.
+@weiter Let the {hihat:hats} race the train.
+@weiter Keep the piano low for now.
+@weiter Follow the swing in those boards.
+@weiter Leave the long drum break in.
+@weiter Float a {stimme:voice} above the leaves.
+@weiter Pan the shaker to the left.
+@weiter Double up the last two beats.
+@weiter Open the filter all the way.
+@weiter Send an {echo:echo} upstairs.
+@weiter Give the front bench the next solo.
+
+[aufbau Bank]
+From the gate to the water.
+Let me see your {haende:hands}.
+{jetzt:Lift}
+[kurz]
+{haende:Hands}
+{jetzt:Lift}
+
+[aufbau Heel]
+Heel on the wood.
+Toe in the air.
+{jetzt:Stamp}
+[kurz]
+Feet
+{jetzt:Stamp}
+
+[aufbau Steps]
+One step up.
+Keep climbing.
+Right to the {jetzt:top}
+
+[aufbau Rope]
+Pull on that white rope.
+Tighter.
+Let it {jetzt:snap}
+[kurz]
+Make it {jetzt:snap}
+
+[aufbau Local]
+I hear the {bahn:train}.
+Count the wheels.
+Here we {jetzt:go}
+
+[aufbau Shelter]
+One drop on the roof.
+A second on the snare.
+{jetzt:Rain}
+
+[aufbau Leaves]
+Listen to the leaves.
+The wind is picking up.
+{jetzt:Gust}
+
+[aufbau Planter]
+Eight sides to the box.
+One beat per side.
+All the way {jetzt:round}
+[kurz]
+Once {jetzt:round}
+
+[aufbau Afternoon]
+@tag Look at all that shade.
+One step to the side.
+{jetzt:Sun}
+
+[aufbau Bench]
+Feet under the bench.
+Feet on the boards.
+Everybody {jetzt:up}
+[kurz]
+Get {jetzt:up}
+
+[aufbau Petal]
+A red petal on the deck.
+Another turn.
+Blow it {jetzt:off}
+
+[aufbau Gate]
+Stand outside the gate.
+Hear it through the fence.
+Come {jetzt:in}
+[kurz]
+Come {jetzt:in}
+
+[aufbau Metal]
+Tap the side of a container.
+Hear it ring.
+Now the whole {jetzt:stack}
+
+[aufbau Roots]
+Send that low note down.
+Under the wood.
+Into the {jetzt:roots}
+
+[aufbau Detour]
+Straight down the middle.
+Mind that tree.
+Sharp {jetzt:left}
+[kurz]
+Sharp {jetzt:left}
+
+[aufbau Gipfel Balcony]
+Give me a {klatschen:clap} from the benches.
+Pass it round the maple.
+Now take it up the stairs to the rail.
+I want to hear it run the length of those containers.
+Send it all the way {jetzt:back}
+
+[break Fence]
+Hear the wind in the mic.
+[kurz]
+Just air
+
+[break Shade]
+Cool under here.
+
+[break Offbeat]
+Let the offbeat go.
+Keep the sway.
+
+[break Ropes]
+White ropes overhead.
+[kurz]
+Look up
+
+[break Needle]
+A speck of dust.
+There it goes.
+
+[break Train]
+Hear the {bahn:train}?
+[kurz]
+The {bahn:train}
+
+[break Canopy]
+Soft {regen:rain} on the roof.
+
+[break Bench]
+Take a seat.
+I can wait.
+[kurz]
+Sit a bit
+
+[break Dawn]
+@morgengrauen Still warm by the speakers.
+
+[uebergang Yard]
+Catch the sleeve before it flies.
+Next one {tausch:in}
+[kurz]
+Next one {tausch:in}
+
+[uebergang Crossing]
+The old tune is halfway across the river.
+Let it {tausch:go}
+
+[uebergang Seats]
+This one gets a seat by the tree.
+Your turn to {tausch:stand}
+[kurz]
+We {tausch:stand}
+
+[uebergang Shade]
+@tag Take this record out of the sun.
+Slip the next one {tausch:on}
+
+[uebergang Branch]
+I can still hear the first chord.
+Time to change {tausch:key}
+[kurz]
+Change {tausch:key}
+
+[uebergang Shuffle]
+One deck swings a little more.
+Follow that {tausch:one}
+
+[uebergang Rail]
+I owe the top floor a record.
+Here it {tausch:comes}
+[kurz]
+In it {tausch:comes}
+
+[uebergang Garden]
+Hear the leaves between the two?
+Make the {tausch:cut}
+
+[uebergang Stack]
+The drums have been sharing a bench.
+Slide {tausch:over}
+[kurz]
+Slide {tausch:over}
+
+[uebergang Orange]
+@daemmerung That was the last of the afternoon records.
+Time for the night {tausch:shift}
+
+[ausklang]
+Last spin under the clear roof.
+Someone save me a spot by the maple.
+I found a red petal in my record bag.
+You can hear the river again.

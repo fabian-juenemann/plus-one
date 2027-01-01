@@ -1,0 +1,63 @@
+[The yellow tape]
+- {tuer} The door closes behind you.
+~ 8
+< Is there room for one more?
+~ 5
+> Give me a second.
+~ 8
+- You move the record bag over.
+~ 7
+< Did you play outside this morning?
+~ 4
+> How could you tell?
+~ 14
+< Yellow tape on the sleeve.
+~ 10
+- {holz} A log shifts in the fire.
+~ 14
+> We had to tape the decks to the table.
+~ 6
+< I know. It was my table.
+~ 12
+> Oh.
+~ 8
+< I still use it.
+~ 10
+< The left leg keeps time.
+~ 16
+- You both look down at the yellow tape.
+~ 16
+> Would you bring it again?
+~ 9
+< What time?
+
+[The white label]
+- {tuer} The door swings shut.
+~ 8
+< Have you got a pen?
+~ 3
+> A pencil. Does that work?
+~ 9
+< I need to write down a name.
+~ 6
+- You pass the pencil across the bench.
+~ 12
+> Which one?
+~ 8
+< The one with the three little clicks.
+~ 15
+- {holz} The fire settles.
+~ 8
+> White label. No name.
+~ 11
+< Then what do I write?
+~ 10
+> Here, let me see.
+~ 12
+- You draw three small dots on the paper.
+~ 12
+< If I show you this next time, will you play it?
+~ 13
+> I will bring it.
+~ 17
+- You get the pencil back.

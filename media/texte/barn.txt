@@ -1,0 +1,439 @@
+raum: barn
+
+[ankommen]
+Hier geht es gleich draußen los.
+@durch Leiser wird es nicht, nur heller.
+Augen auf, langsam, das ist nur {hell:Licht}.
+Über dem Pult nur {himmel:Himmel}.
+@durch Dieselbe Gasse, nur mit {himmel:Himmel}.
+Die Lampen noch an.
+Der {wind:Wind} im Kragen.
+Luft durch den Stoff.
+Ach, du auch.
+@durch So früh hell.
+Nasses Gras.
+Karo tanzt barfuß.
+Jetzt seh ich die {regler:Regler} gut.
+Das riecht nach nasser Erde.
+Jetzt seh ich, wer da immer so {nicken:nickt}
+Von hier seh ich dich gut.
+@durch Ich seh dich zum ersten Mal im Hellen.
+
+[groove]
+Filter {dumpf:zu}, noch mal kurz dösen.
++ Fünf Minuten {dumpf:noch}.
++ Na gut, {hoehen_da:aufstehen}.
+Ein {strahl:Strahl} wandert von einem zum nächsten.
+Zwischen den Ästen hängt ein Stück {daemmerung:Himmel}.
+{hell:Licht} an. Nein, das war ich nicht.
+Nicht langsamer. Nur freundlicher.
+Kick, Bass, {voegel:Vögel}, fertig.
+Drei Töne. Den vierten bellt der Hund.
+Hört mal, wie sanft die schiebt.
+@durch Letzte {rille:Platte}. Das sage ich seit zwei Stunden.
+Sucht euch jemanden und {stampfen:tanzt} daneben.
+{augen_zu:Augen} zu. Kurz hören.
+@durch @55-100 {augen_zu:Augen} zu, Sonne drauf.
+{nicken:Nicken} zählt jetzt auch als Tanzen.
+@morgengrauen Zu Hause ist es jetzt sowieso zu hell.
+Mit euch hätte ich noch {rille:Platten} bis Mittwoch.
+Ihr {stampfen:tanzt} müde schöner als andere wach.
+Ich bin müde und will nicht weg.
+Der {regler:Mixer} ist heiß, der Kaffee nicht.
+@durch @50-100 {kleid:Sonnenbrillen} auf. Das ist jetzt Arbeitsschutz.
+Eine {bar:Flasche} Wasser geht durch fünf Hände.
+Gehen, wenn es am schönsten ist. Also noch nicht.
+Dreh dich mal um. Die sind alle {blick:noch da}.
+Hinten fegt schon einer. Genau im {nicken:Takt}.
+Bis zum Zaun Musik.
+Die {voegel:Vögel} sind da.
+@0-40 Kühles {blau:Blau}
+@55-100 Ich steh im Licht.
+Leiser am {regler:Fader}
+Das {klick:Klicken} noch.
+Lass den {bass:Bass} hier.
+Den Bass {bass_weg:raus}
++ Die {voegel:Vögel} rein.
++ Und beides {bass_da:zusammen}
+Die {rille:Seite} noch.
+Bisschen {wind:Wind} dazu
+Etwas mehr {hihat:Blech}
+Ein {echo:Echo} ins Freie.
+Nur {wind:Luft}
+Ich {nicken:nick} auch.
+@0-40 Kalte Finger.
+@55-100 Viel {himmel:Himmel} hier.
+@durch @55-100 {himmel:Sonne} hier vorn.
+{voegel:Vögel} auch.
+Die {rille:Rille} da
+{wind:Wind} am Pult
+Sachte {hoehen_da:auf}
+Der {bass:Bass} leise.
+Wie zu Hause.
+Den {regler:Knopf} da
+Genug {hall:Hall}
+Noch ein müdes {lachen:Lachen}
+Ich hör euch wieder {reden:reden}
+Die nächste {bahn:Bahn} fährt auch.
+@0-40 Ich lass das {blau:Blau} noch.
+@55-100 Warm auf der Hand.
+Das Vinyl lag ganz unten.
+Ich nehm den {regler:Fader} mit.
+Am Anfang der {rille:Rille} knackt es.
+Für die {hihat:Becken} bin ich wach.
+Ein {echo:Echo} bis zu den Bäumen.
+So leise kann die {rille:Platte} auch.
+Den {bass:Bass} lass ich euch da.
+@55-100 Die {hihat:Höhen} ins Freie.
+@durch @55-100 Die {hihat:Höhen} in die Sonne.
+Das Wasser neben den {regler:Reglern}
+Die Höhen ein Stück {hoehen_weg:runter}
+Den hier nehm ich noch mit.
+Der weiße Becher steht noch neben dem roten.
+Ich nehm einmal die {voegel:Vögel} mit auf die Platte.
+Der {wind:Wind} hebt die Hülle an.
++ Ich leg den Schlüssel drauf.
+@durch Durch den {wind:Wind} hier vorne kann ich riechen,
++ dass ich am Feuer zu nah dran saß.
+Die hier ist für die zwei da vorn.
+@durch Die hier ist für die zwei von vorhin.
+Mir fällt der Titel wieder ein. Dir auch?
+@0-40 Noch ein Streifen {himmel:Blau} über der Wiese.
+@55-100 Wenn jetzt das {himmel:Licht} aufs Pult fällt,
++ seh ich, wie viel Staub hier draufliegt.
+@75-100 Ich spiel jetzt auch den Rest der Seite.
+@durch Die {rille:Platte} spiel ich nur, wenn es hell wird.
+Auf dem Weg hierher hab ich mir überlegt,
++ was ich hier spielen würde, wenn du bleibst.
+Auf der Hülle ist noch ein Ring vom Glas.
+Für das bisschen {hall:Hall} brauch ich kein Dach.
+@55-100 Zum Lesen halt ich die Hand übers Etikett.
+Was hast du vor, wenn die {rille:Seite} zu Ende ist?
++ Gut, dann nehm ich die lange.
+Den {bass:Bass} auf der Platte hatte ich im Ohr,
++ noch bevor ich heute losgefahren bin.
+Ich leg die nächste noch mal in die Kiste
++ und die {rille:Nadel} auf die andere Seite.
+@0-40 Es ist mir noch zu kühl für die {hihat:Becken}
+Das erste Stück, das ich mir selbst gekauft hab,
++ passt erst jetzt zu euch und zu den {voegel:Vögeln}
+Schon wieder Sand unter dem {regler:Fader}
+Hier kann ich die {rille:Seite} bis zum Papier laufen lassen.
+
+[outfit]
+&muetze Die Mütze war gestern noch {laecheln:gerade}. Gestern.
+&blaumann Das Grau passt.
+&faecher Dein {faecher:Fächer} tut gut.
+&muetze Deine {muetze:Mütze} sitzt.
+&brille Schöne Brille.
+&zopf Ich hab den {haare:Zopf} vermisst.
+&grosser Ich kenn dein {nicken:Nicken} doch.
+&muetze Ich kenn dich schon von Weitem an der {muetze:Mütze}
+&brille Jetzt würd ich mir deine Brille leihen.
+
+[ausklang]
+Die {rille:Nadel} geht hoch, die Ohren summen weiter.
+Der {regler:Mixer} ist noch warm.
+Einmal noch umdrehen.
+Das {tor:Tor} geht auf, da steht ein ganz normaler Tag.
+Nächste Woche selbe {holz:Kiste}, andere Reihenfolge.
+In der {bahn:Bahn} nickt einer im Takt. Der war auch da.
+Schuhe aus. Der {boden:Boden} ist ungewohnt leise.
+Am Zaun ist Sonntag. Mit Kinderwagen.
+Montag fragt einer, wie dein Wochenende war. Ruhig.
+Ich warte hier.
+Zur {bahn:Bahn} da lang.
+Hast du alles?
++ Ja, alles.
+Gehst du?
++ Ich komm mit.
+Jacke mit?
++ Hab ich.
+Bis gleich.
+Nach dir.
+Schreib mir.
+Wo musst du eigentlich raus?
++ Gleich hier.
+Der Ärmel riecht nach Feuer.
+Kommt gut heim, alle.
+Schreibt euch, wenn ihr da seid.
+Ich lass die erste {bahn:Bahn} fahren.
+Die {holz:Kiste} ist auf dem Heimweg immer schwerer.
+Den Punkt auf der Kamera findest du am Dienstag.
+Ich drück zu Hause die Klinke ganz runter,
++ damit die Tür nicht ins Schloss fällt.
+Ist gar nicht meine Richtung. Ich komm mit.
+Ich leg die Schlüssel auf den Schal.
++ Dann hört man sie nicht.
+
+# hands: flowing
+[aufbau Bus]
+Ich hör die {bahn:Bahn} und nehm die Hand vom Teller.
+Du wolltest doch noch los.
+Mit der da?
+{jetzt:Später}
+[kurz]
+{bahn:Bahn}
+{jetzt:Später}
+
+# hands: flowing
+[aufbau Decke]
+Wenn wir den Filter {dumpf:zumachen}
+ist es noch mal genau wie unter dem Dach.
+Lass mal
+{jetzt:offen}
+[kurz]
+{dumpf:Dumpf}
+{jetzt:Offen}
+
+# hands: first
+[aufbau Du]
+Du auch?
+Na dann
+{jetzt:Zusammen}
+
+# hands: first
+[aufbau Gehen]
+Du gehst
+Ich {jetzt:bleib}
+
+# hands: flying
+[aufbau Gipfel Deine]
+Ich wollte dir die Platte nach dem Auflegen wiedergeben.
+Du hattest mir damals gesagt, du bleibst so lange.
+Ich hab sie immer weiter nach hinten gestellt.
+Jetzt ist sie dran.
+{jetzt:Deine}
+
+# hands: flying
+[aufbau Gipfel Seite]
+Ich hab mich immer gefragt, warum du die Hülle
+mit der offenen Seite nach oben in die Kiste stellst.
+Damit ich sie ohne Hinsehen finde.
+Die für den Morgen.
+Die für den
+{jetzt:Heimweg}
+
+# hands: first
+[aufbau Hör mal]
+Was für unterwegs?
+{jetzt:Diese}
+
+# hands: finding
+[aufbau Licht]
+@tag @55-100 Ich dreh mich kurz um.
+Ist das schon
+richtige {jetzt:Sonne}
+
+[aufbau Nachbarn]
+@morgengrauen Die Nachbarn frühstücken.
+Ganz {still:leise}.
+{jetzt:Guten Morgen}
+[kurz]
+{still:Leise}.
+{jetzt:Morgen}
+
+# hands: first
+[aufbau Noch]
+Ich hab noch
+{jetzt:Eine}
+
+# hands: finding
+[aufbau Rückseite]
+Drehen wir sie noch um?
+Da steht
+{jetzt:Morgen}
+
+# hands: finding
+[aufbau Schlaf]
+Wie laut brauchst du die hier?
+So ein bisschen
+{jetzt:lauter}
+
+# hands: flying
+[aufbau Sonntag]
+Für die erste Platte hier draußen
+hab ich gestern die halbe Wohnung umgeräumt.
+Die lag auf dem Teller.
+War schon richtig.
+{jetzt:Laufen}
+
+# hands: finding
+[aufbau Tschüss]
+Sagst du schon mal tschüss?
+Ich bin noch
+{jetzt:dran}
+
+# hands: finding
+[aufbau Uhr]
+Wie spät ist es denn?
+Viertel vor
+{jetzt:Schluss}
+
+# hands: finding
+[aufbau Vorletzte]
+War das die letzte?
+Ich schau mal nach.
+{jetzt:Vorletzte}
+
+# hands: flowing
+[aufbau Vögel]
+Den Bass {bass_weg:raus}
+Jetzt hab ich die {voegel:Vögel} mit auf der Platte.
+Ob die auf der anderen Seite auch sind?
+{jetzt:Umdrehen}
+[kurz]
+{bass_weg:Weg}
+{voegel:Vögel}
+{jetzt:Rein}
+
+# hands: first
+[aufbau Zeit]
+Hast du noch
+{jetzt:Zeit}
+
+# hands: flowing
+[aufbau Zettel]
+Die da hast du dir heute Nacht gewünscht.
+Ich hab den Zettel noch.
+Das war gestern.
+{jetzt:Heute}
+
+# hands: flying
+[break Früh]
+Das Geräusch von der {rille:Nadel} hör ich wieder.
+
+[break Himmel]
+Nur {himmel:Himmel}.
+Kein Bass.
+[kurz]
+{himmel:Himmel}.
+Ruhe.
+
+# hands: finding
+[break Himmel]
+Nur der {himmel:Himmel}
+
+# hands: flying
+[break Hören]
+Ich leg den Kopfhörer einfach neben mich.
+
+# hands: flowing
+[break Leise]
+Ich hab das gern so leise.
+
+# hands: first
+[break Luft]
+Kurz raus.
+
+# hands: flying
+[break Morgenlicht]
+@tag @55-100 Die Sonne ist schon da, ich hör noch zu.
+
+# hands: flowing
+[break Takt]
+Die {voegel:Vögel} sind zu früh dran.
+
+[break Tau]
+@40-100 Tau auf dem Geländer.
+
+[break Vögel]
+{voegel:Vögel}.
+Die machen das umsonst.
+[kurz]
+{voegel:Vögel}.
+Gratis
+
+# hands: flowing
+[break Wasser]
+Ein Schluck, bevor ich umdreh.
+
+# hands: first
+[break Wind]
+Ein {wind:Luftzug}
+
+# hands: finding
+[break Zwitschern]
+Die {voegel:Vögel} zuerst.
+
+[drop]
+Keine Kraft mehr, sagt ihr, und dann das hier.
+@weiter Lass die {rille:Seite} an.
+Da wippt was.
+Ich bleib auch.
+Oh, doch.
+Die hier.
+Noch Zeit.
+Morgen dann.
+@weiter Die {voegel:Vögel} dürfen dazu.
+Die Kiste lass ich offen.
+Das war noch von gestern.
+Ich hab mich verzählt.
+@weiter Ich lass mir Zeit mit der anderen Seite.
+Mein Schuh bleibt hier. Ich auch.
+Das hier ist die Stelle, an der ich sonst gehe.
+Ich glaub, ich hab die Jacke noch gar nicht an.
+
+# hands: finding
+[uebergang Allein]
+Die hier darf heim.
+Die andere {tausch:rein}
+
+[uebergang Eine noch]
+Das war die vorletzte.
+Das hier ist auch die {tausch:vorletzte}
+
+# hands: flowing
+[uebergang Halb]
+Wenn ich die jetzt nehme,
+kann ich die andere schon {tausch:einpacken}
+
+[uebergang Kein Ende]
+Das klang nach einem Ende.
+War aber {tausch:keins}
+
+[uebergang Kiste]
+Ganz unten in der Kiste lag noch eine.
+Die muss jetzt {tausch:raus}
+
+# hands: flowing
+[uebergang Kiste]
+Die da liegt seit gestern in der Kiste.
+Sie ist jetzt {tausch:dran}
+
+# hands: finding
+[uebergang Letzte]
+Das war die vorletzte.
+Und das ist die {tausch:vorletzte}
+
+# hands: finding
+[uebergang Ruhetag]
+Bist du noch lange dran?
+Ich {tausch:übernehme}
+
+# hands: flowing
+[uebergang Vogel]
+Die erste geht so leise raus,
+dass ich die zweite fast {tausch:verpasse}
+
+# hands: flying
+[uebergang Von dir]
+Die hier fahr ich ganz sachte runter.
+Du müsstest die andere jetzt schon hören.
+Ich geb sie dir {tausch:rüber}
+
+# hands: flowing
+[uebergang Wach]
+Eine lass ich noch mitlaufen.
+Bis der Bass {tausch:wechselt}
+
+# hands: flying
+[uebergang Weg]
+Die eine nehm ich nachher mit nach Hause.
+Die andere lass ich noch mal den langen Anfang {tausch:spielen}
+
+# hands: flying
+[uebergang Zurück]
+Die zwei hab ich gestern Abend eingepackt,
+weil du meintest, sie passen zusammen.
+Ich probier es {tausch:jetzt}

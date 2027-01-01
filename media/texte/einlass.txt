@@ -1,0 +1,143 @@
+raum: kstreet
+
+# hands: first
+[einlass 1]
+Alle {tor:da}
+
+# hands: first
+[einlass 2]
+Dann {tor:los}
+
+# hands: first
+[einlass 3]
+Mach {tor:auf}
+
+# hands: first
+[einlass 4]
+Nach {tor:dir}
+
+# hands: first
+[einlass 5]
+Komm {tor:durch}
+
+# hands: finding
+[einlass 6]
+Darf ich {tor:rein}
+
+# hands: finding
+[einlass 7]
+Lass uns {tor:rein}
+
+# hands: finding
+[einlass 8]
+Noch ein Stück {tor:auf}
+
+# hands: finding
+[einlass 9]
+Die da noch {tor:mit}
+
+# hands: flowing
+[einlass 10]
+Es können alle fünf {tor:rein}
+
+# hands: flowing
+[einlass 11]
+Alle da, kannst {tor:öffnen}
+
+# hands: flowing
+[einlass 12]
+Kann das mal einer {tor:öffnen}
+
+# hands: flowing
+[einlass 13]
+Lass mal, ich kann {tor:öffnen}
+
+# hands: flying
+[einlass 14]
+Alle Kisten da, wir können {tor:öffnen}
+
+# hands: flowing
+[einlass 15]
+Einmal quer und {tor:durch}
+
+# hands: flying
+[einlass 16]
+Es können alle auf einmal {tor:rein}
+
+# hands: flying
+[einlass 17]
+Du warst vor mir. Komm ruhig {tor:durch}
+
+# hands: flying
+[einlass 18]
+Die stehen schon so lange mit mir an.
+Jetzt gehen wir zusammen {tor:rein}
+
+# hands: flying
+[einlass 19]
+Den Punkt hab ich noch auf der Kamera.
+Ja, von gestern. Ich kann {tor:durch}
+
+# hands: flying
+[einlass 20]
+Beide Hände voll. Hältst du mir mal {tor:auf}
+
+# Ganze Wörter
+
+# Stufe 0 Tor
+raum: kstreet
+[einlass 21]
+# us Ja {tor:alle}
+Saal {tor:öffnen}
+[einlass 22]
+Lass se {tor:ran}
+
+# Stufe 1 Tor
+raum: kstreet
+[einlass 23]
+Einer darf {tor:rein}
+
+# Stufe 2 Tor
+raum: kstreet
+[einlass 24]
+Hier alle {tor:rein}
+
+# Stufe 3 Tor
+raum: kstreet
+[einlass 25]
+Ich lass dich {tor:rein}
+
+# hands: flying
+# Kurze Zurufe am Tor.
+[einlass 26]
+Komm {tor:rein}
+[einlass 27]
+Komm {tor:mit}
+[einlass 28]
+Hier {tor:lang}
+[einlass 29]
+Du {tor:zuerst}
+[einlass 30]
+# us Ihr {tor:zuerst}
+Fünf {tor:rein}
+[einlass 31]
+# us Geht {tor:rein}
+Ich {tor:öffne}
+[einlass 32]
+# us Kommt {tor:rein}
+Wir {tor:öffnen}
+[einlass 33]
+Alle {tor:durch}
+[einlass 34]
+Mach {tor:Platz}
+
+# Acht Finger und der Daumen auf beiden Tastaturen.
+[einlass 35]
+Spielt {tor:an}
+[einlass 36]
+Spiel {tor:laut}
+[einlass 37]
+Spielt {tor:auf}
+
+[einlass 38]
+Lass alle {tor:rein}

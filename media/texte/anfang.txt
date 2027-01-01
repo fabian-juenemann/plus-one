@@ -1,0 +1,2104 @@
+raum: ueberall
+
+# hands: first
+[ankommen]
+Ja, die.
+Lass an.
+Den da.
+Die {rille:Nadel} senken.
+Lass die Jacke an.
+Lass sie laufen.
+Da seid ihr.
+Dann ich.
+Ein {nicken:Nicken}
+So nah.
+Leise rein.
+Ich übernehme.
+
+# hands: finding
+[ankommen]
+Das erste {nicken:Nicken}
+Endlich drinnen.
+Den {regler:Fader} hab ich.
+
+raum: ueberall
+
+# hands: first
+[groove]
+{rille:Nadel} an
+Den {regler:Kanal} da
+Lass das an
+Den {bass:Bass} da
+{hall:Hall} an
+Dann {hall:Hall}
+Alle da drin
+An der {rille:Nadel}
+Fast leise
+{regler:Kanal} an
+Erst leise
+Den Schlag {loop:halten} bitte
+Ja, den da
+Kein Ende
+Kanal eins
+Einmal {dumpf:dumpf}
+Da ist er
+Ein {klick:Klick} nur
+Alle {nicken:nicken}
+Den {regler:Fader} sacht
+Das bleibt an
+Klingt nach dir
+Lass laufen
+Keller an Saal
+Das {rille:Knistern}
+Da {klick:knackt} es
+{rille:Nadel} drauf
+Eine {rille:Seite}
+Ein {regler:Dreh}
+Licht {dunkel:weg}
+Deck eins
+Die {kick:Kick} da
+Eine Runde
+Ich hab den
+Ich dreh das
+Will ich hören
+Den hier {loop:halten}
+Hör mal
+Alles {dunkel:aus}
+Licht {hell:an}
+Mehr {hihat:Höhen}
+Oben {hoehen_weg:leiser}
+Der {regler:Fader} da
+Eine {stimme:Stimme}
+Unten der {bass:Bass}
+Licht ganz {dunkel:runter}
+Etwas {hall:Hall}
+Ich dreh {hoehen_da:auf}
+Den Schlag {loop:klauen}
+Mit der {kick:Kick}
+Erst mal {still:Ruhe}
+Einmal {echo:zurück}
+Der Ton da
+Leise {klick:klicken}
+Das {echo:Echo} da
+Sie spielt
+Nimm den {bass:Bass}
+Den {loop:festhalten}
+Da hör ich hin
+Takt für Takt
+Hört ihr das
+Lass sie drin
+Nadel {klick:senken}
+An den {regler:Fader}
+Es {hall:hallt}
+Nur {kick:Trommeln}
+Einmal {still:Halt}
+Eine {rille:Runde} drehen
+Was für ein Ton
+Die erste {rille:Rille}
+Den Bass {bass_weg:weg}
+Langsam {hoehen_da:auf}
+Deine {rille:Seite}
+
+# hands: finding
+[groove]
+{regler:Kanal} eins leise
+Das Ende fällt aus
+Den {bass:Bass} da lassen
+Leise laufen lassen
+Dann alle rein
+Eine {rille:Nadel} allein
+Ich lass den da
+Kanal eins allein
+Den {hall:Hall} da lassen
+Da fehlt der {bass_weg:Bass}
+Die Höhen {hoehen_weg:abdrehen}
+Das kann dauern
+Der Saal {hall:hallt}
+Den Bass {bass_weg:senken}
+Nadel an den Rand
+Die {rille:Nadel} ist dran
+Den {regler:Kanal} auf
+Am {regler:Fader} bleiben
+Ein kleiner {klick:Klick}
+Eine Idee {dumpf:leiser}
+Den {hall:Hall} länger
+Den Bass {bass_weg:ausladen}
+Den Bass {bass_da:einladen}
+Der {regler:Kanal} ist frei
+Lass den {bass:Bass} ran
+Die Seite da bitte
+Ein feiner {hall:Hall}
+Klarer mit {hoehen_da:Höhen}
+Keine Eile hier
+Noch eine {rille:Seite}
+Ich hör es ja
+Einmal {rille:knistern}
+Die {kick:Kick} darf rein
+Hörst du die {kick:Kick}
+Sanft am {regler:Regler}
+Lass die {rille:Nadel} da
+Hinten ist noch {hall:Hall}
+Fast wie draußen
+Den Bass {bass_weg:wegdenken}
+Der {bass:Bass} darf ran
+Lass den Takt an
+Hör den an
+Hier klingt er gut
+Jetzt die {rille:Nadel}
+Ich halte {loop:fest}
+Ich hör da wen
+Eine Idee {dunkel:dunkler}
+Ich hör nur mal
+Ein Dreh am {regler:Regler}
+Etwas {hall:Hall} im Saal
+Licht {dunkel:aus} für dich
+@urteil Der {nicken:Takt} sitzt
+Jetzt der {bass:Bass}
+Den hier lass ich
+Hör auf die {kick:Kick}
+Nur einen {loop:Schlag}
+Noch ein {echo:Echo}
+Die {rille:Seite} kenn ich
+Bis zur {rille:Rille}
+Kann ich den haben
+Hör mal hier rein
+Und die Höhen {hoehen_weg:weg}
+Der hier für dich
+Jetzt wieder {bass_da:Bass}
+Wie klingt das da
+Den {regler:Knopf} hier
+Alles auf den {bass:Bass}
+Ich hör jetzt mit
+Die Höhen {hoehen_weg:senken}
+Ein Schlag {still:leise}
+Den Rest ins {echo:Echo}
+Bis an die {wand:Wand}
+Den lass ich drin
+Alles ein Stück {dumpf:zu}
+Ich hör die {kick:Kick}
+Ganz kurz {still:halten}
+Etwas {hihat:Blech} dazu
+Lange her die hier
+Die hier darf das
+Noch so ein {klick:Klick}
+Dieselbe {rille:Rille}
+Die {rille:Nadel} läuft
+Den Ton behalt ich
+Alles in der {rille:Rille}
+Ich hör dir zu
+Den leisen Teil
+Noch mal {dunkel:dunkel}
+Das ist die Stelle
+Hier ist die {kick:Kick}
+Die {hihat:Becken} näher
+Bass {bass_da:reindrehen}
+Die Seite ist lang
+Den {regler:Fader} halten
+Da ist noch Luft
+Der {hall:Hall} da hinten
+Einmal {nicken:nicken} nur
+Ein {echo:Echo} geht noch
+Die {rille:Seite} bleibt
+Alles in den {hall:Hall}
+
+# hands: flowing
+[groove]
+Den Bass {bass_weg:dazudenken}
+Das Ende kenn ich schon
+Da fehlen die {hoehen_weg:Höhen}
+Dann eben kein {bass_weg:Bass}
+Die {rille:Nadel} kennt den Rest
+Hand an den {regler:Fader}
+Lass die Kick {bass_weg:allein}
+Diesen {regler:Kanal} einzeln
+Keine Eile an den Decks
+Platz für die {kick:Kick} hier
+Lass den {bass:Bass} an der Stelle
+Den {regler:Fader} da kenn ich
+Hier klingt das anders
+Die {rille:Nadel} ist leider ehrlich
+Das {rille:Knistern} darf bleiben
+Den linken {regler:Fader} senken
+So viel Kabel für die {kick:Kick}
+Den {regler:Kanal} nehme ich
+Noch eine Runde {hall:Hall}
+Ich drehe die Höhen {hoehen_da:rein}
+Allein die {rille:Nadel} hören
+@urteil So kann man das lassen
+Den Bass {bass_weg:rausdrehen}
+Die Nadel an den Rand
+Ich denke an die andere
+Da ist sie ja die {kick:Kick}
+Der Saal klingt {hall:nach}
+An der {rille:Nadel} ist was
+Den {regler:Fader} find ich blind
+Ich kenne das Ende
+Die {kick:Kick} da drunter
+Die {rille:Platte} kann das allein
+Lass Licht an der {wand:Wand}
+Ich hol die {hihat:Höhen} vor
+Der Bass darf {bass_da:reinkommen}
+Kanal drei leise rein
+Die {rille:Nadel} findet die Rille
+Alles eine Idee {dumpf:leiser}
+Den Titel such ich dir
+So klingt der {bass:Bass} da drin
+Die {rille:Nadel} setzt an
+Diesen Schlag ins {echo:Echo}
+Darf ich den {bass:Bass} vorholen
+Das war mal deine {rille:Platte}
+Die lass ich noch laufen
+Ganz nah an die {kick:Kick} ran
+Lass das am Ende drin
+Der {bass:Bass} da ist deiner
+Ich hab noch eine Idee
+Die {kick:Kick} kann das allein
+Dreh den Filter langsam {dumpf:zu}
+Alles auf eine {rille:Seite}
+Den {hall:Hall} kenn ich hier
+Licht für die {rille:Nadel}
+Das lass ich dich hören
+Eine Idee mehr {hihat:Höhen}
+Endlich die {kick:Kick} allein
+Ich lass die {rille:Seite} laufen
+Den einen Takt nehm ich
+Das könnte die hier sein
+Ich hör dich bis hierher
+Ich weiß den Titel nicht
+Hör auf die {hihat:Becken} da
+Bitte kein Ende heute
+Die hier hört keiner allein
+Erst mal den {regler:Fader} finden
+Titel kann ich nachsehen
+Der ist für dich da hinten
+Das hier lass ich dir
+Stell dir das leise vor
+Wie der {bass:Bass} hier klingt
+Die kenn ich am ersten Ton
+Den ersten Schlag ins {echo:Echo}
+Die {kick:Kick} an die Wand
+Ich lass den Titel offen
+Dreh die Höhen {hoehen_weg:zurück}
+Ich bin noch an der {rille:Nadel}
+Nur den einen {regler:Regler} da
+Hört sich an wie draußen
+Einen {regler:Kanal} später
+Ich setz die {rille:Nadel} an
+Deine Seite der {rille:Platte}
+Ein kurzer {hall:Hall} reicht mir
+Hier sind die Höhen {hoehen_da:offen}
+Da krieg ich Lust auf {bass:Bass}
+Wer kennt die Seite noch
+Ich nehm den {bass:Bass} da unten
+Den {hall:Hall} hör ich im Gang
+Die kenn ich von daheim
+Ich lass die {kick:Kick} stehen
+Ich hör euch da hinten
+Die ganze Seite durch
+Lass sie erst mal spielen
+Erst die {rille:Nadel} sauber machen
+Lieber die da vorne
+Mein {regler:Fader} hat Spiel
+Den Ton muss ich {loop:halten}
+Wen hör ich da {reden:reden}
+Ich hör euch ohne {kick_weg:Kick}
+Seid ihr auch {rufe:da}
++ Da seid ihr ja
+Wenn die {hihat:Höhen} da sind
++ hör ich die {kick:Kick} anders
+Ich will nur mal kurz {loop:bleiben}
++ in den einen Schlag
++ und wieder {loop_los:raus}
+Den ganzen Bass {bass_weg:raus}
++ Immer noch {bass_weg:weg}
++ Jetzt hol ich ihn {bass_da:rein}
+Lass den Filter {dumpf:zugehen}
++ Wie weit {dumpf:zu}
++ So weit und wieder {hoehen_da:auf}
+Ich nehm nur die Höhen {hoehen_weg:weg}
++ Ich geb sie dir {hoehen_da:zurück}
+
+# hands: flying
+[groove]
+So klingt die {rille:Platte} also hier
+Das Etikett hab ich selbst beschriftet
+Ich kenne den Anfang von der {rille:Seite}
++ vom Ende weiß ich nur noch, wie du dazu tanzt
+Der {regler:Fader} fängt erst in der Mitte an
+Ich hab den Titel schon wieder vergessen
++ den Einsatz kenn ich noch
+Am anderen Ende vom Kabel seid ihr
+Die {kick:Kick} hier würde ich nie leiser drehen
+Noch ehe ich den {regler:Regler} richtig anfasse
++ hab ich den nächsten Schlag im {echo:Echo}
+Ich dreh die Höhen {hoehen_weg:raus} und hör mal hin
++ wie weit ich mit dem Rest allein komme
++ und jetzt mach ich die Höhen {hoehen_da:auf}
+Die {rille:Nadel} geht bis an den Rand vom Papier
+Der {bass:Bass} darf gern ein Stück weiter vor
+Ich hab den Anfang noch im Kopfhörer
+Da ist ein kleiner Knick in der Hülle
++ an dem finde ich die {rille:Platte} wieder
+Ich nehm die nächste schon mal in die Hand
+Wenn ich die {rille:Nadel} hier reinlege
++ weiß ich wieder, was davor lief
+Die erste Seite ist noch fast wie neu
++ nur diese hier hat eine helle {rille:Rille}
+Ich höre euch noch durch die {hihat:Becken}
+Den {regler:Fader} finde ich sofort im Dunkeln
++ der einzige, der so viel Spiel hat
+Ich dreh die {kick:Kick} zu euch nach vorne
+Vor der Tür hört man dieselbe Platte
++ nur mit dem Filter so weit {dumpf:zu}
+Hier ist genug Platz für den {hall:Hall}
+Die {rille:Nadel} an derselben Stelle wie damals
+Einen Finger hab ich noch am {regler:Regler}
+Ich war noch gar nicht fertig mit der hier
+Die {hihat:Becken} ein wenig heller als vorhin
+Ich hör erst hier, wie weit der {bass:Bass} geht
+Einen Schlag behalt ich noch im {loop:Kreis}
++ Die Platte läuft längst {loop_los:weiter}
+Von der {rille:Platte} kenn ich jede leise Stelle
+Den Rest der Seite lass ich einfach laufen
+Am Ende ist mehr drauf als auf dem Etikett
+Das {echo:Echo} klingt mit jedem Mal dunkler
+
+# hands: first
+[drop]
+Alles da
+Da ist sie
+Endlich da
+Das hält
+Alle drin
+Eben der
+Lass den
+Hier ist er
+Da läuft er
+Ganz leicht
+Schon da
+Ich lass los
+
+# hands: finding
+[drop]
+Den lass ich da
+Da sind sie ja
+Alles da danke
+Das kann bleiben
+Der ist gelandet
+Das klingt nach dir
+Da legt er los
+Ich fass nichts an
+Nichts mehr dran
+Da ist die Stelle
+
+# hands: flowing
+[drop]
+Alles andere fällt aus
+Den lass ich dir allein
+Die {kick:Kick} bleibt erst mal
+Ich leg die Hand daneben
+Ich wär jetzt gern da unten
+Ich mach hier gar nichts
+Die Platte kann das selbst
+Ich hör nur noch kurz mit
+
+# hands: flying
+[drop]
+Für den Takt hier bin ich noch da
+Den Rest von der Platte kann ich auswendig
+Bei der hier bleib ich, bis sie wirklich aufhört
+Ich glaub, ich tanz den Rest der Seite mit
+
+# hands: first
+[drop]
+@weiter {regler:Kanal} eins an.
+@weiter Den {hall:Hall} dazu.
+@weiter Die {rille:Nadel} an.
+@weiter Den {bass:Bass} lassen.
+@weiter Die {kick:Kick} bleibt.
+@weiter {hihat:Becken} rein.
+@weiter {kick:Kick} nach vorn.
+@weiter {hoehen_da:Höhen} wieder an.
+@weiter Ein {echo:Echo} dazu.
+@weiter Die {rille:Rille} läuft.
+@weiter Den {regler:Fader} hoch.
+@weiter {bass:Bass} nach vorn.
+
+# hands: flowing
+[drop]
+@weiter Der {regler:Fader} bleibt da.
+@weiter Die {kick:Kick} bleibt allein.
+@weiter Jetzt die {hihat:Becken} dazu.
+@weiter Den {bass:Bass} lass ich drin.
+@weiter Noch ein {echo:Echo} dahinter.
+@weiter Die {rille:Seite} läuft durch.
+@weiter Den {hall:Hall} nehme ich mit.
+@weiter Die {hoehen_da:Höhen} wieder rein.
+@weiter Den {regler:Regler} lass ich so.
+@weiter Die {kick:Kick} geht nach vorn.
+@weiter Ein wenig {hall:Hall} dazu.
+@weiter Ein {rille:Knistern} darf rein.
+
+# hands: first
+[danach drop]
+Von hier aus.
+Ja genau.
+Das ist er.
+Bleib mal da.
+
+# hands: finding
+[danach drop]
+Der war für euch.
+Das war die Stelle.
+Ja, den mein ich.
+Für die da vorn.
+Genau auf die Eins.
+
+# hands: flowing
+[danach drop]
+Oh ja, der Drop war gut.
+Ich liebe diese {haende:Crowd}.
+Ja, ich mag den auch.
+
+# hands: flying
+[danach drop]
+Ich hab für einen Moment die nächste vergessen.
+
+# hands: first
+[danach zeile]
+Ich lass an.
+Lass ihn da.
+Immer weiter.
+Alles drin.
+
+# hands: finding
+[danach zeile]
+Der läuft noch.
+Die bleibt dran.
+Ich hör schon vor.
+Die noch einmal.
+
+# hands: flowing
+[danach zeile]
+Die Seite ist noch lang.
+Ich lehn mich mal an.
+Schon an der nächsten.
+Ich hör mit einem Ohr vor.
+
+# hands: flying
+[danach zeile]
+Ich hab die Zeit vergessen.
+Ich seh den nächsten Titel von hier.
+Ein Ohr ist schon bei der nächsten Platte.
+Meine Hand bleibt am Fader.
+
+# hands: first
+[danach aufbau]
+Bis hierhin.
+Lange genug.
+Schön spät.
+
+# hands: finding
+[danach aufbau]
+Den noch halten.
+Einen Tick später.
+Das durfte dauern.
+
+# hands: flowing
+[danach aufbau]
+Den lass ich lange so.
+Kein Takt zu früh.
+Bis an die letzte Kante.
+Die Lücke lass ich drin.
+
+# hands: flying
+[danach aufbau]
+Ich hätte die Hand fast zu früh weggenommen.
+Einen Takt hätt ich euch noch gelassen.
+
+# hands: first
+[danach uebergang]
+Der andere.
+Eine weiter.
+Der ist dran.
+So nah dran.
+
+# hands: finding
+[danach uebergang]
+Das war Absicht.
+Die sind sich nah.
+Schon die andere.
+
+# hands: flowing
+[danach uebergang]
+Das klang wie eine Platte.
+Die zwei leg ich zusammen.
+Die erste kann jetzt raus.
+Die behalt ich nebeneinander.
+
+# hands: flying
+[danach uebergang]
+Die zwei kommen in der Kiste ins selbe Fach.
+Ich dachte, die gehen nie im Leben zusammen.
+
+# hands: first
+[danach gut]
+Läuft.
+Das lief.
+Lass so.
+Genau da.
+
+# hands: finding
+[danach gut]
+Das lass ich da.
+Ich hör noch zu.
+Ich bleib dabei.
+So darf das sein.
+
+# hands: flowing
+[danach gut]
+Daran ändere ich nichts.
+Da hör ich wieder hin.
+Ich hab ja noch Zeit.
+Ich lass die Seite auslaufen.
+
+# hands: flying
+[danach gut]
+Ich mag es, wenn ich hier gar nicht gebraucht werde.
+Ich wollt nur kurz was nachsehen und jetzt tanz ich.
+
+# hands: first
+[aufbau Ende]
+Das Ende
+{jetzt:Denkste}
+
+# hands: first
+[aufbau Alle]
+Einer allein
+Dann {jetzt:alle}
+
+# hands: first
+[aufbau Einmal]
+Fast leise
+Dann {jetzt:alle}
+
+# hands: first
+[aufbau Kante]
+Nadel an die Kante
+{jetzt:Fallen}
+
+# hands: first
+[aufbau Knapp]
+Eine Sekunde
+{jetzt:Loslassen}
+
+# hands: first
+[aufbau Alles]
+Alle leise
+{jetzt:Alles}
+
+# hands: first
+[aufbau Kanal]
+Kanal eins
+Alle {jetzt:Kanäle}
+
+# hands: first
+[aufbau Saal]
+Ein {regler:Kanal}
+Der ganze {jetzt:Saal}
+# hands: first
+[kurz]
+{regler:Kanal}
+{jetzt:Saal}
+
+# hands: first
+[aufbau Landen]
+Nadel am Rand
+{jetzt:Landen}
+
+# hands: first
+[aufbau Klappe]
+Den Anfang leise
+{jetzt:Knall}
+
+# hands: first
+[aufbau Leihgabe]
+Den Bass {bass_weg:senken}
+Dann {jetzt:alles}
+# hands: first
+[kurz]
+{bass_weg:Weg}
+{jetzt:Alles}
+
+# hands: first
+[aufbau Weite]
+Alles {dunkel:dunkel}
+Einen Moment
+{jetzt:Hell}
+# hands: first
+[kurz]
+{dunkel:Aus}
+{jetzt:Hell}
+
+# hands: first
+[aufbau Einlass]
+Fader senken
+{jetzt:Anheben}
+
+# hands: first
+[aufbau Es fehlt]
+Fehlt da was
+{jetzt:Alles}
+
+# hands: first
+[aufbau Feines Ende]
+Ein leises Ende
+{jetzt:Knall}
+
+# hands: first
+[aufbau Wo]
+Den Bass halten
+{jetzt:Fallen}
+
+# hands: first
+[aufbau Lass es]
+Lass es
+Einmal
+{jetzt:Knallen}
+
+# hands: first
+[aufbau Allein]
+Die Nadel allein
+{jetzt:Alle}
+
+# hands: first
+[aufbau Gehen]
+Den Bass {bass_weg:weg}
+{jetzt:Reinlassen}
+# hands: first
+[kurz]
+{bass_weg:Aus}
+{jetzt:Einlass}
+
+# hands: first
+[aufbau Eine]
+Ein {klick:Klick}
+Ein {jetzt:Knall}
+# hands: first
+[kurz]
+{klick:Klick}
+{jetzt:Knall}
+
+# hands: first
+[aufbau Andere Seite]
+Eine Seite
+Für {jetzt:alle}
+
+# hands: first
+[aufbau Kalt]
+Keine Eile
+{jetzt:Rein}
+
+# hands: first
+[aufbau Stille]
+Den Saal {dunkel:dunkel}
+Licht {jetzt+hell:rein}
+# hands: first
+[kurz]
+{dunkel:Dunkel}
+{jetzt+hell:Rein}
+
+# hands: first
+[aufbau Innen]
+Einer fehlt
+{jetzt:Rein}
+
+# hands: first
+[aufbau Frei]
+Eine {rille:Rille}
+Dann {jetzt:frei}
+# hands: first
+[kurz]
+{rille:Rille}
+{jetzt:Frei}
+
+# hands: first
+[aufbau Erst]
+Was fehlt hier
+{jetzt:Bass}
+
+# hands: first
+[aufbau Da]
+Den Bass {bass_weg:wegnehmen}
+{jetzt:Lauter}
+# hands: first
+[kurz]
+{bass_weg:Weg}
+{jetzt:Lauter}
+
+# hands: first
+[aufbau An der Kick]
+Die Kick {kick_weg:anhalten}
+{jetzt:Rein}
+# hands: first
+[kurz]
+{kick_weg:Halt}
+{jetzt:Rein}
+
+# hands: first
+[aufbau Leer]
+Kanal eins frei
+{jetzt:Rein}
+
+# hands: first
+[aufbau Drehen]
+Nur ganz sacht
+{jetzt:Reindrehen}
+
+# hands: first
+[aufbau Die Eins]
+Ich zähl die Lücke
+{jetzt:Eins}
+
+# hands: first
+[aufbau Schlag]
+Den {loop:Schlag} halten
+{jetzt:Weiter}
+# hands: first
+[kurz]
+{loop:Halt}
+{jetzt:Weiter}
+
+# hands: first
+[aufbau Takt]
+Einen Takt aussetzen
+{jetzt:Rein}
+
+# hands: first
+[aufbau Tiefe]
+Höhen {hoehen_weg:weg}
+{jetzt:Tiefer}
+# hands: first
+[kurz]
+{hoehen_weg:Weg}
+{jetzt:Tief}
+
+# hands: first
+[aufbau Licht]
+Licht {dunkel:aus}
+Hör mal
+{jetzt:Bass}
+# hands: first
+[kurz]
+{dunkel:Aus}
+{jetzt:Bass}
+
+# hands: first
+[aufbau Lücke]
+Eine {kick_weg:Lücke}
+Eine {jetzt:Kick}
+# hands: first
+[kurz]
+{kick_weg:Weg}
+{jetzt:Kick}
+
+# hands: first
+[aufbau Ganz]
+Die Kick {kick_weg:raus}
+{jetzt:Zurück}
+# hands: first
+[kurz]
+{kick_weg:Raus}
+{jetzt:Zurück}
+
+# hands: first
+[aufbau Darf]
+Noch nicht
+Noch nicht
+{jetzt:Jetzt}
+
+# hands: first
+[aufbau Hell]
+Ganz {dumpf:dumpf}
+Und {jetzt+hoehen_da:hell}
+# hands: first
+[kurz]
+{dumpf:Dumpf}
+{jetzt+hoehen_da:Hell}
+
+# hands: first
+[aufbau Dicht]
+Dicht am Takt
+{jetzt:Durch}
+
+# hands: first
+[aufbau Ran]
+Hörst du mich
+{jetzt:Näher}
+
+# hands: first
+[aufbau Halten]
+{loop:Halten}
+Halten
+{jetzt:Los}
+# hands: first
+[kurz]
+{loop:Halt}
+{jetzt:Los}
+
+# hands: first
+[aufbau Schluss]
+Wer ist noch da
+{jetzt:Alle}
+
+# hands: first
+[aufbau Einer]
+Einer geht noch
+{jetzt:Einer}
+
+# hands: first
+[aufbau Warten]
+Die Kick {kick_weg:weg}
+Bis hier
+{jetzt:Rein}
+# hands: first
+[kurz]
+{kick_weg:Weg}
+{jetzt:Rein}
+
+# hands: first
+[aufbau Weich]
+Die Kick {kick_weg:aus}
+{jetzt:Zurück}
+# hands: first
+[kurz]
+{kick_weg:Fehlt}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Aufpassen]
+Ich heb euch was auf
+Die nächste
+{jetzt:Eins}
+
+# hands: finding
+[aufbau Geht noch]
+Komm schon, ein bisschen geht noch.
+Der Filter bleibt noch {dumpf:zu}
+{jetzt:Offen}
+# hands: first
+[kurz]
+{dumpf:Leise}
+{jetzt:Offen}
+
+# hands: finding
+[aufbau Kabel]
+Das Kabel reicht bis hier
+Noch ein Stück
+{jetzt:Drin}
+
+# hands: finding
+[aufbau Borgen]
+Der Bass ist {bass_weg:weg}
+Ich hab ihn
+Hier
+{jetzt:Zurück}
+# hands: first
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Eine Frage]
+Kannst du bis hier hören
+Bis hier auch
+{jetzt:Lauter}
+
+# hands: finding
+[aufbau Klack]
+Genau hier an der Kante
+Der kleine {klick:Klick}
+{jetzt:Musik}
+# hands: first
+[kurz]
+{klick:Klick}
+{jetzt:Musik}
+
+# hands: finding
+[aufbau Ende offen]
+Klingt langsam nach Ende
+Ich hab noch eine
+{jetzt:Seite}
+
+# hands: finding
+[aufbau Fast]
+Ich mach es ganz {dunkel:dunkel}
+Wo ist die Box
+{jetzt:Hierher}
+# hands: first
+[kurz]
+{dunkel:Aus}
+{jetzt:Hierher}
+
+# hands: finding
+[aufbau Unter uns]
+Den Bass {bass_weg:raus}
+Unter uns
+Da fehlt was
+{jetzt:Unten}
+# hands: first
+[kurz]
+{bass_weg:Raus}
+{jetzt:Unten}
+
+# hands: finding
+[aufbau Bleiben]
+An dem einen Schlag {loop:hängen}
+Einen Moment
+{jetzt:Weiter}
+# hands: first
+[kurz]
+{loop:Fest}
+{jetzt:Weiter}
+
+# hands: finding
+[aufbau Darunter]
+Ein wenig {hall:Hall} an der Wand
+Ein Ton
+Darunter die
+{jetzt:Kick}
+# hands: first
+[kurz]
+{hall:Hall}
+{jetzt:Kick}
+
+# hands: finding
+[aufbau Frage]
+Noch mal von vorne
+Den Anfang nur
+{jetzt:Nochmal}
+
+# hands: finding
+[aufbau Teil]
+Nur einen Takt
+Und davon nur die
+{jetzt:Eins}
+
+# hands: finding
+[aufbau Tür]
+Ich mach den Filter {dumpf:zu}
+So klingt es nebenan
+Jetzt {jetzt:rein}
+# hands: first
+[kurz]
+{dumpf:Dumpf}
+{jetzt:Rein}
+
+# hands: finding
+[aufbau Leise Abfahrt]
+Ich zähl dich leise ein
+Du nimmst die
+{jetzt:Eins}
+
+# hands: finding
+[aufbau Rand]
+Wenn ich bis hier drehe
+fehlt genau die {kick_weg:Kick}
+{jetzt:Zurück}
+# hands: first
+[kurz]
+{kick_weg:Weg}
+{jetzt:Zurück}
+
+# hands: first
+[break Da]
+Na dann
+
+# hands: first
+[break Sekunde]
+Eine Sekunde
+
+# hands: first
+[break Anfang]
+Alles leise
+
+# hands: first
+[break Nadel]
+Nadel allein
+
+# hands: first
+[break Alle]
+An alle
+
+# hands: first
+[break Satz]
+Das Ende
+
+# hands: first
+[break Dunkel]
+Saal {dunkel:dunkel}
+
+# hands: first
+[break Bleibt]
+Das bleibt da
+
+# hands: first
+[break Hören]
+Den Saal hören
+
+# hands: first
+[break Ende]
+Das klang nach Ende
+
+# hands: first
+[break Leise]
+Leise danke
+
+# hands: first
+[break Klang]
+Ein Klang allein
+
+# hands: first
+[break Knapp]
+Eine lange Sekunde
+
+# hands: first
+[break Fast]
+Fast das Ende
+
+# hands: first
+[break Drehen]
+Den {regler:Fader} lassen
+
+# hands: first
+[break Knistern]
+Da {klick:knackt} was
+
+# hands: first
+[break Der da]
+Den lass ich
+
+# hands: first
+[break Hand]
+Lass die Hand da
+
+# hands: first
+[break Hinten]
+Einer {reden:redet} leise
+
+# hands: first
+[break Stehen]
+Alles stehen lassen
+
+# hands: first
+[break Platz]
+Ein kleiner {hall:Hall}
+
+# hands: first
+[break Seite]
+Hier am Rand
+
+# hands: first
+[break Rille]
+Nur eine {rille:Rille}
+
+# hands: first
+[break Luft]
+Kurz Luft
+
+# hands: first
+[break Dort]
+Ganz weit hinten
+
+# hands: first
+[break Jetzt]
+Erst mal hören
+
+# hands: first
+[break Klangrest]
+Ein {hall:Hall} bleibt
+
+# hands: first
+[break Lang]
+Lass dir Zeit
+
+# hands: first
+[break Dazwischen]
+Hier zwischen uns
+
+# hands: first
+[break Ton]
+Der Ton da hinten
+
+# hands: first
+[break Noch]
+Nur ein {klick:Klick}
+
+# hands: first
+[break Klick]
+Hör den {klick:Schalter}
+
+# hands: first
+[break Saal]
+Hörst du den Saal
+
+# hands: first
+[break Platz da]
+Hier wär ich gern
+
+# hands: first
+[break Raum]
+Eine Hand frei
+
+# hands: first
+[break Hört]
+Hört ihr euch
+
+# hands: first
+[break Offen]
+Ich lass euch kurz
+
+# hands: first
+[break Fast weg]
+Der Rest vom {echo:Echo}
+
+# hands: first
+[break Luft holen]
+Mal die {augen_zu:Augen} zu
+
+# hands: first
+[break Weit]
+Das trägt weit
+
+# hands: first
+[break Du]
+Dich hör ich noch
+
+# hands: first
+[break Bleib hier]
+Hier sind wir noch
+
+# hands: first
+[break Nebenan]
+So leise hier
+
+# hands: first
+[break Platzhalter]
+Ein Takt Platz
+
+# hands: first
+[break Eins]
+Zähl ich noch
+
+# hands: first
+[break Für mich]
+Ich hab Zeit
+
+# hands: first
+[uebergang Wechsel]
+Den alten Bass {tausch:senken}
+
+# hands: first
+[uebergang Fader]
+Am Fader {tausch:wechseln}
+
+# hands: first
+[uebergang Anderer]
+Den da {tausch:ausladen}
+
+# hands: first
+[uebergang Landung]
+Den Bass {tausch:ablösen}
+
+# hands: first
+[uebergang Stattdessen]
+Den {tausch:anderen}
+
+# hands: first
+[uebergang Nächster]
+Kanal {tausch:wechseln}
+
+# hands: first
+[uebergang Allein]
+Einen allein {tausch:lassen}
+
+# hands: first
+[uebergang Zwei]
+Kanal eins {tausch:senken}
+
+# hands: first
+[uebergang Der hier]
+Den Bass {tausch:tauschen}
+
+# hands: first
+[uebergang Erst]
+Erst den
+Dann den {tausch:da}
+
+# hands: first
+[uebergang Neu]
+Den Neuen {tausch:laden}
+
+# hands: first
+[uebergang Ende]
+Leise {tausch:enden}
+
+# hands: first
+[uebergang Leiser]
+Einen {tausch:einlassen}
+
+# hands: first
+[uebergang Öffnen]
+Einen Kanal {tausch:öffnen}
+
+# hands: first
+[uebergang Hand]
+Die Seiten {tausch:wechseln}
+
+# hands: first
+[uebergang Danke]
+Danke Kanal eins
+{tausch:Ende}
+
+# hands: first
+[uebergang Mit]
+Alles an den {tausch:anderen}
+
+# hands: first
+[uebergang Ruhig]
+Leise den {tausch:anderen}
+
+# hands: first
+[uebergang Gleich]
+Den einen {tausch:senken}
+
+# hands: first
+[uebergang Andere]
+Die {tausch:andere}
+
+# hands: first
+[uebergang Dran]
+Die da {tausch:rein}
+
+# hands: first
+[uebergang Senken]
+Alten Kanal {tausch:senken}
+
+# hands: first
+[uebergang Näher]
+Die andere {tausch:rein}
+
+# hands: first
+[uebergang Von hier]
+Hier {tausch:einsteigen}
+
+# hands: first
+[uebergang Einmal]
+Einmal {tausch:drehen}
+
+# hands: first
+[uebergang Neu rein]
+Den neuen Bass {tausch:rein}
+
+# hands: first
+[uebergang Eins]
+Neue {tausch:Seite}
+
+# hands: first
+[uebergang Eben]
+Und die hier {tausch:rein}
+
+# hands: first
+[uebergang Beide]
+Beide
+Jetzt {tausch:eine}
+
+# hands: first
+[uebergang Anfang]
+Der erste geht
+{tausch:Wechsel}
+
+# hands: first
+[uebergang Hinein]
+Kanal drei {tausch:rein}
+
+# hands: first
+[uebergang Schieben]
+Den Bass {tausch:rübernehmen}
+
+# hands: first
+[uebergang Klick]
+Der Bass {tausch:wechselt}
+
+# hands: first
+[uebergang Naht]
+Einen raus
+Einen {tausch:rein}
+
+# hands: first
+[uebergang Schnell]
+Auf die Eins {tausch:drehen}
+
+# hands: first
+[uebergang Frei]
+Mach den Kanal {tausch:frei}
+
+# hands: first
+[uebergang Hier]
+Den hier {tausch:reindrehen}
+
+# hands: first
+[uebergang Drüber]
+Der Bass {tausch:rüber}
+
+# hands: first
+[uebergang Kick]
+Bass raus
+Bass {tausch:rein}
+
+# hands: first
+[uebergang Weg]
+Die alte {tausch:raus}
+
+# hands: first
+[uebergang Los]
+Der Reihe nach
+Du {tausch:jetzt}
+
+# hands: first
+[uebergang Als Erste]
+Hier ist die {tausch:Nächste}
+
+# hands: first
+[uebergang Beide Seiten]
+Die Seite ist {tausch:aus}
+
+# hands: first
+[uebergang Übernehmen]
+Den Takt {tausch:übernehmen}
+
+# hands: first
+[uebergang Rausdrehen]
+Den alten Bass {tausch:raus}
+
+# hands: first
+[uebergang Wir]
+Jetzt bist du {tausch:dran}
+
+# hands: finding
+[groove]
+Die {rille:Nadel} aufsetzen
+Kanal an Kanal
+{regler:Fader} an Fader
+Kabel an den {regler:Kanal}
+Lass den da an
+Alle Kanäle an
+Kanal leise
+Lange {hall:hallen} lassen
+Ein Kanal je Hand
+Die {rille:Nadel} da lassen
+Den {regler:Fader} senken
+Das andere Deck
+Lass den {bass:Bass} da
+Ja, das {klick:Knacken}
+Der Laden {hall:hallt}
+Die {rille:Nadel} landet
+Einen Schlag {still:leise}
+Da {hall:hallt} ja alles
+Alles ohne {bass_weg:Bass}
+Es {klick:knackt} leise
+Lass das {rille:Knistern}
+Ein {regler:Kanal} bleibt an
+Denk an die {rille:Seite}
+Den Saal {dunkel:abdunkeln}
+Das Ende heb ich auf
+Den anderen {regler:Kanal}
+
+# hands: first
+[drop]
+Das knallt
+Ende offen
+Da sind alle
+Das hält die Anlage
+Da fehlt nichts
+Das Ende kann warten
+Der Saal kann das
+Es hält
+Einmal alles
+
+# hands: first
+[break Zu]
+Saal im {dunkel:Dunkeln}
+
+# hands: first
+[break Nah]
+Einmal {still:leise}
+
+
+# hands: first
+[break Einfach]
+Ein Ende hören
+
+
+# hands: first
+[break Kanal]
+Kanal eins ganz leise
+
+# hands: first
+[break Jetzt ich]
+Kann das anbleiben
+
+# hands: first
+[break Sagen]
+Ein leises Ja
+
+
+# hands: first
+[break Ab]
+Das lass ich aus
+
+# hands: first
+[aufbau Da fehlt eine]
+Die Seite ist fast aus
+{jetzt:Los}
+
+# hands: first
+[aufbau Jetzt alle]
+Die erste Reihe
+{jetzt:Alle}
+
+# hands: first
+[aufbau Leise Stelle]
+Leiser kann das Deck
+{jetzt:Lauter}
+
+# hands: first
+[aufbau Hört mal]
+Ein Kanal leise
+Dann {jetzt:alle}
+
+# hands: first
+[uebergang Wechsel mit mir]
+Den da {tausch:einladen}
+
+# hands: first
+[uebergang Wechsel im Saal]
+Die eine gehen {tausch:lassen}
+
+# hands: first
+[uebergang Schon wieder]
+Den alten {tausch:ausladen}
+
+# hands: first
+[groove]
+{rille:Nadel} ansetzen
+Ein {klick:Klack}
+Ja genau den
+Den Bass {bass_weg:anhalten}
+Eine {rille:Nadel} anfassen
+Den da {loop:festhalten}
+Das kann {hall:hallen}
+Deck an alle
+Den {bass:Bass} da bitte
+Den Saal {dunkel:dunkel}
+Da fehlt doch der {bass_weg:Bass}
+An den anderen {regler:Kanal}
+Einmal {hall:hallen} lassen
+Da {klick:knackt} die Nadel
+Einmal hier {loop:bleiben}
+Wie lange {hall:hallt} das
+Klingt nach {hall:Hall}
+Das {hall:hallt} nach
+Den {regler:Fader} da lassen
+Ich hör das {rille:Knistern}
+Jemand {reden:redet}
+Jede {rille:Nadel} klingt anders
+Dann lass den an
+Den Bass {bass_weg:auslassen}
+Kanal eins anlassen
+Ein {regler:Fader} je Hand
+Einmal den {bass:Bass} da
+Da {hall:hallt} es hinten
+Ganz leise {klick:klackt} es
+Eine {rille:Nadel} je Deck
+Ein leises Ende hören
+Lass den Saal {hall:hallen}
+Ein Deck je Seite
+Kein {bass_weg:Bass} an der Stelle
+Nadel an der Kante
+Ein {bass:Bass} für alle
+Ja, den lass ich
+Jeden {regler:Kanal} einzeln
+Lass die {rille:Nadel} fallen
+Den Kanal {still:anhalten}
+Das Ende {loop:halten}
+Darf das {hall:hallen}
+Leise am {regler:Kanal}
+
+# hands: first
+[groove]
+Eine {rille:Nadel} für alle
+Kann der {bass:Bass} das
+Es kann {hall:hallen}
+Ein Deck allein
+{regler:Kanal} eins laden
+An der {rille:Nadel} entlang
+Das alte Deck
+Leise an den {regler:Fader}
+Ein {klick:Klack} am Pult
+Alles {dunkel:dunkel} lassen
+Alle an den {bass:Bass}
+Einmal {dunkel:abdunkeln}
+Die {rille:Nadel} ist da
+Dann den anderen
+Mehr vom Saal im {hall:Hall}
+Den {regler:Fader} da nehmen
+Ein {klick:Knacks} am Ende
+Allein den {hall:Hall} an
+Fast alle da
+Einmal die {rille:Nadel} an
+
+# hands: first
+[aufbau Kanal offen]
+Den Kanal senken
+{jetzt:Alle}
+
+# hands: first
+[aufbau Ende weg]
+Kann da was fehlen
+{jetzt:Alles}
+
+# hands: first
+[aufbau Eine Seite]
+Eine Seite
+Ein {jetzt:Knall}
+
+# hands: first
+[aufbau Keine Eile]
+Keine Eile
+Dann {jetzt:alle}
+
+# hands: first
+[aufbau Wer]
+An wen denn
+An {jetzt:alle}
+
+# hands: first
+[drop]
+Das kann er
+Einen lass ich
+An allen Ecken
+Ja, das da
+Alles auf
+Das kann lange gehen
+Da ist das Ende
+
+# hands: first
+[aufbau Da noch]
+An den Rand
+{jetzt:Fallen}
+
+# hands: first
+[aufbau Alle Kanäle]
+Alle Kanäle
+{jetzt:Anlassen}
+
+# hands: first
+[aufbau Alle da]
+Der Kanal
+Der ganze {jetzt:Saal}
+
+# hands: flowing
+[groove]
+Der erste von den beiden
++ läuft bei mir noch im Ohr
+Ich hör dich durch den {hall:Hall}
++ jetzt kenn ich deine Stimme
+Den einen Schlag im {loop:Kreis}
++ noch enger im {loop:Kreis}
++ und ihr lauft {loop_los:weiter}
+Ich mach die Höhen {hoehen_weg:leise}
++ bis ich den Raum höre
++ und dreh sie wieder {hoehen_da:rein}
+Ich war schon an der Hülle
++ die {rille:Nadel} bleibt noch da
+Auf der Seite steht nichts
++ ich kenn sie an der {rille:Rille}
+
+# hands: flying
+[groove]
+Wenn ich die {hihat:Becken} ein Stück nach vorn hole
++ kann ich mit der anderen Hand in der Kiste
++ schon nach dem nächsten Stück suchen
++ und dich hör ich immer noch dazwischen
+Die hier lief vorhin im Kopfhörer
++ ich hab sie noch mal an den Anfang gesetzt
++ ich wollte die erste {rille:Rille} mit euch hören
+Beim Auflegen von der {rille:Platte} fällt mir ein
++ dass ich die vor Jahren mal geliehen hab
++ und ich bin fast sicher, von dir
+Ich kenn die {rille:Platte} von der anderen Seite
++ ich stand damals genau vor der Box
++ und da hab ich mir den Namen gemerkt
+Ich nehm bei der hier den Bass {bass_weg:raus}
++ und bis ich ihn wieder reindrehe
++ habt ihr den Takt längst allein
++ so, jetzt geb ich ihn euch {bass_da:zurück}
+Ich hab mich immer schon gefragt, ob man
++ mich hier oben eigentlich auch tanzen sieht
+Wenn ich die {rille:Nadel} an den Anfang setze
++ denk ich jedes Mal, da fehlt ein Stück
++ ich kenn sie nur aus deinem Mix
+
+# hands: finding
+[uebergang Nach dir]
+Ich bin noch dran
+Nach mir {tausch:du}
+
+# hands: finding
+[uebergang Liegen]
+Die erste leise
+Die zweite {tausch:rein}
+
+# hands: finding
+[uebergang Bass her]
+Ich höre beide
+Den Bass {tausch:rüber}
+
+# hands: finding
+[uebergang Allein neu]
+Noch beide da
+Eine darf {tausch:gehen}
+
+# hands: finding
+[uebergang Umlegen]
+Den einen leise
+Den anderen {tausch:laut}
+
+# hands: finding
+[uebergang Ein Stück]
+Noch ein Stück
+Dann {tausch:wechseln}
+
+# hands: finding
+[uebergang Deine]
+Das war meine
+Hier ist {tausch:deine}
+
+# hands: finding
+[uebergang Hier bleiben]
+Ein Takt zu zweit
+Jetzt {tausch:allein}
+
+# hands: finding
+[uebergang Ecke]
+Hier ist die Kante
+Da {tausch:rüber}
+
+# hands: finding
+[uebergang Ablösen]
+Die eine raus
+Die andere {tausch:rein}
+
+# hands: finding
+[uebergang Leise weiter]
+Das Ende leise
+Den Anfang {tausch:rein}
+
+# hands: finding
+[uebergang Noch drauf]
+Die hier noch
+Dann der neue {tausch:Bass}
+
+# Ganze Wörter
+
+# Stufe 0 Anfang
+raum: ueberall
+[geschichte Pult 1]
+Na alles da
+Da {regler:anfassen}
+# us Ja den {hoehen_da:an}
+Kanal {hoehen_da:öffnen}
+{rille:Nadel} landet
+Na {blick:kennst den}
+Ja lass se
+# us Alle {nicken:kennen das}
+Das {nicken:können se}
+# us Lass das da
+Nö lass an
+Kenn das Ende
+Lass es {loop:da}
+
+[geschichte Pult 2]
+Kaffee alle
+Hand am {regler:Kanal}
+# us Den da {hoehen_da:an}
+Den da {hoehen_da:öffnen}
+{rille:Nadel} ab
+Ja {blick:du da}
+Den kennen se
+# us Lass den da
+Nö den lassen
+Den {loop:lass} da
+Denk ans Ende
+Da landen se
+
+[groove]
+# us Den Kaffee da
+Den Löffel da
+An der {regler:Skala}
+# us {augen_zu:Doesen} lassen
+{augen_zu:Dösen} lassen
+An den {regler:Kanal}
+Den {regler:Send} an
+{regler:Fader} nass
+Ja kenn den
+{regler:Kanal} A
+Lad den da
+Den Lead an
+# us Nein den da
+Nö den da
+Kennt jeder
+Ja den {loop:lassen}
+Ja da am Rand
+Mal den {hall:Hall}
+Lass mal an
+Kanal am Rand
+Das {echo:Delay}
+Mal den {regler:Send}
+Das kann an
+Lass das Ende
+# us An die {rille:Nadel}
+{rille:Nadel} lösen
+Alle {regler:Fader}
+{hall:Hall} ans Ende
+Lass {bass:Bass} an
+{echo:Effekt} an
+Den {regler:Fader} an
+Da den {bass:Bass}
+Den {loop:Anfang}
+{hall:Hallen} lassen
+
+[drop]
+Alles {hell:an}
+Ja dann alle
+Na {blick:der da}
+Dann der Saal
+Den {regler:Kanal} an
+Mal so lassen
+Alle {nicken:landen}
+
+[break Dösen]
+# us Alles leise hier
+Da dösen alle
+[break Stimmen]
+# us Alle {reden:reden}
+Alle {reden:klönen}
+[break Frage]
+Das als Ende
+[break Lassen]
+Dann lass es
+[break Ränder]
+Da enden
+[break Satz]
+Na denn
+
+[aufbau Bestellung]
+Was denn
+Mal den {jetzt:Bass}
+[aufbau Aufschub]
+Wann dann
+Na {jetzt:alle}
+[aufbau Vorn]
+Ja der da
+Und {jetzt:alle}
+[aufbau Zweifel]
+Das lassen
+# us Noe {jetzt:alles}
+Nö {jetzt:alles}
+[aufbau Unten]
+Fader am Ende
+Und den {jetzt:Bass}
+[aufbau Rest]
+Das Ende da
+Lass {jetzt:knallen}
+[aufbau Kanäle]
+Kanal senken
+Den Saal {jetzt:an}
+[aufbau Eile]
+Na dann den
+Den {jetzt:Knall}
+[aufbau Publikum]
+Saal an alle
+Lass {jetzt:fallen}
+[aufbau Regler]
+Den da senken
+# us Dann {jetzt:knallen}
+Dann {jetzt:öffnen}
+[aufbau Landung]
+Lass se
+Dann {jetzt:landen}
+[aufbau Dreh]
+Den Break da
+Dann alles {jetzt:an}
+[aufbau Oben]
+Bass senken
+Saal {jetzt:anlassen}
+
+[uebergang Einsatz]
+Der kann {tausch:an}
+[uebergang Ziehen]
+Den Fader {tausch:da}
+[uebergang Leise Hand]
+# us Bass {tausch:loesen}
+Bass {tausch:lösen}
+[uebergang Weiter]
+Lass den {tausch:Bass}
+[uebergang Zuspiel]
+Dann der {tausch:da}
+[uebergang Schnitt]
+Am Ende {tausch:da}
+[uebergang Seiten]
+Den da {tausch:laden}
+[uebergang Rückkehr]
+Ja den {tausch:dann}
+[uebergang Einsetzen]
+Den {tausch:anlassen}
+[uebergang Unten]
+Den {tausch:senken}
+[uebergang Ziel]
+Den da {tausch:lassen}
+[uebergang Skala]
+Da {tausch:ans Ende}
+[uebergang Hand]
+Dann den {tausch:Bass}
+[uebergang Laden]
+Kanal {tausch:laden}
+[uebergang Einwurf]
+# us Ja dann {tausch:den}
+Nö dann {tausch:den}
+[uebergang Im Ohr]
+Dann {tausch:den}
+[uebergang Jetzt die]
+Enden {tausch:lassen}
+[uebergang Schluss]
+Den {tausch:lassen}
+
+# Stufe 0 Ort
+raum: barn
+[groove]
+Alles Sand
+Kaffee kalt
+
+# Stufe 1 Anfang
+raum: ueberall
+[geschichte Pult 3]
+Alle sind drin
+Links der {regler:Fader}
+Leiser rein
+Die {rille:Rille} innen
+Eine {blick:links}
+Ja die da
+Die {nicken:Knie} federn
+Die {reden:reden} leise
+Keiner in Eile
+Die lass an
+
+[groove]
+Kaffee links
+Der {regler:Fader} links
+Kenn die ja
+{rille:Rillen} lesen
+Die feine {rille:Nadel}
+{regler:Kanal} drei an
+Da in der {rille:Rille}
+Die andere leise
+Ein leises Nein
+Die eine {loop:Eins}
+Kleine {loop:Kreise}
+Eine Delle drin
+Die leere Kanne
+
+[drop]
+In die {nicken:Knie}
+Leiser als alle
+Die kann das
+
+[break Leise Ecke]
+Da {reden:reden} alle
+[break Rand]
+Ein kleiner Riss
+[break Auf der Hand]
+Ein feiner Kreis
+
+[aufbau Freier Kanal]
+Der freie Kanal
+Die Eins {jetzt:allein}
+[aufbau Reihe]
+Ein Fader frei
+Alle {jetzt:rein}
+[aufbau Am Rand]
+Eine Rille leer
+Dann die {jetzt:Eins}
+
+[uebergang Mitgebracht]
+Dann {tausch:deine}
+[uebergang Dritte]
+Dann die {tausch:drei}
+[uebergang Links]
+Links {tausch:rein}
+[uebergang Nächste]
+Eine darf {tausch:rein}
+[uebergang Lücke]
+An der Eins {tausch:rein}
+[uebergang Zweier]
+Die eine {tausch:lassen}
+[uebergang Leise]
+Den Linken {tausch:leise}
+
+# Stufe 2 Anfang
+raum: ueberall
+[geschichte Pult 4]
+Hier seid ihr
+Die Hand ist kalt
+Halt den {regler:hier}
+# us Hoer die {rille:Nadel}
+Hör die {rille:Nadel}
+Sie {blick:sieht her}
+Die kennt sie ja
+Hier {reden:redet} einer
+# us Hoer hinten hin
+Hör hinten hin
+Der {hall:Hall} steht
+Lass den stehen
+
+[groove]
+Der {regler:Fader} hakt
+Der Titel fehlt
+Ist das die {rille:Seite}
+# us Die hat {hihat:Hoehen}
+Die hat {hihat:Höhen}
+Links ist leiser
+Der Teller eiert
+# us Hoer dir die an
+Hör dir die an
+Die {hihat:Hats} rasseln
+Hat das hier {hall:Hall}
+Den Titel kennste
+Die {rille:Seite} knistert
+Halt die Hand da
+
+[drop]
+Die Hand ist frei
+# us Ihr hoert ja alles
+Ihr hört ja alles
+Der Takt ist drin
+
+[break Laut]
+# us Hoert ihr einander
+Hört ihr einander
+[break Frei]
+Hier ist es {still:still}
+[break Kälte]
+Der {hall:Hall} ist kalt
+[break Geräusch]
+Ein Eis {glas:klirrt}
+[break Titel]
+Kein Titel dran
+
+[aufbau Unterkante]
+An der Kante
+Die {jetzt:Tiefe}
+[aufbau Kleiner Rest]
+Ein kleiner Rest
+Hier der {jetzt:Knall}
+[aufbau Jetzt]
+Ein Takt fehlt
+Hier ist die {jetzt:Eins}
+[aufbau Einsatz]
+Die Seite ist dran
+# us Hoert {jetzt:hin}
+Hört {jetzt:hin}
+
+[uebergang Die Alte]
+Die ist {tausch:tiefer}
+[uebergang Feierabend]
+Die erste ist {tausch:deine}
+[uebergang Doppel]
+Die sind fast {tausch:eins}
+
+# Stufe 3 Anfang
+raum: ueberall
+[geschichte Pult 5]
+Die Jacke lass ich an
+# us Ich halt den Hoerer
+Ich halt den Hörer
+Ich such die Seite
+# us Ich hoer die {rille:Rille}
+Ich hör die {rille:Rille}
+Da {blick:schaut} einer her
+Du kennst die auch
+Dich seh ich
+Den {rille:Knacks} kenn ich
+Der {hall:Hall} reicht raus
+# us Ich hoer das auch
+Ich hör das auch
+
+[groove]
+Der {regler:Fader} ist rau
+Ich kenn die Schrift
+Der Deckel hakt
+Die {rille:Nadel} rauscht
+# us Den {klick:Klick} hoer ich
+Den {klick:Klick} hör ich
+Ein {rille:Knacks} darf rein
+Ich dreh nur hier
+Der {klick:Schalter} klickt
+Ich {loop:halte} den hier
+# us Ich hoer die {reden:Leute}
+Ich hör die {reden:Leute}
+# us Nur dich hoer ich
+Nur dich hör ich
+# us Ich dreh die Hoehen {hoehen_da:auf}
+Ich dreh die Höhen {hoehen_da:auf}
+Lass es {hall:nachhallen}
+
+[drop]
+Ich lass die Hand da
+Die {kick:Kick} unter dir
+Du hast sie erkannt
+
+[break Ganz vorn]
+# us Ich hoer eure {schritte:Schuhe}
+Ich hör eure {schritte:Schuhe}
+[break Stille]
+# us Ich hoer nur euch
+Ich hör nur euch
+[break Frage]
+# us Hoerst du die Leute
+Hörst du die Leute
+
+[aufbau Naht]
+Hier ist der Schnitt
+Auf die {jetzt:Eins}
+[aufbau Luft]
+Ich lass eine aus
+Dann die {jetzt:Kick}
+[aufbau Erst]
+Erst der Knacks
+Und da ist die {jetzt:Kick}
+
+[uebergang Die Letzte]
+Die erste ist {tausch:durch}
+[uebergang Überlappung]
+# us Ich hoer nur {tausch:eine}
+Ich hör nur {tausch:eine}
+[uebergang Unmerklich]
+Kein {tausch:Schnitt}
+[uebergang Meine]
+Dreh die neue {tausch:auf}
+
+# hands: flying
+# Keep this block last.
+[outfit]
+&grosser Uiuiui, der ist in ner anderen Welt.

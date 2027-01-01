@@ -1,0 +1,349 @@
+raum: globe
+
+[ankommen]
+Room for a little swing up here.
+Bring the {melodie:keys} back in.
+Can you hear the floor below?
+The climb was worth it for this bass line.
+Hello again, I can see your faces now.
+You caught the start of the piano solo.
+Leave your coat on the rail.
+Feel that spring in the {holz:boards}?
+Come round to the warm side of the stack.
+I saved the flip side for you.
+
+[groove]
+Lean back on two.
+The snare can wait a bit.
+Make it swing.
+Try a {klatschen:clap} on the offbeat.
+Catch that skip?
+I found a little funk on the flip side.
+Cut on the rest.
+That {bass:bass} has a spring in it.
+Give me a twirl.
+Mind the extra half beat.
+A touch of jazz.
+Slide the {regler:fader} up a fraction.
+
+Let it shuffle.
+I like that wooden {holz:creak}.
+On your toes.
+The floor has a little give.
+Knees loose.
+I want the clap just behind the beat.
+Heel first.
+Even my shoes have swing.
+Hear the {schritte:heels}?
+That shuffle is contagious.
+Go easy on four.
+Leave a little air between the {hihat:hats}.
+
+Cue the strings.
+I hear a whole orchestra.
+Go on, sing it.
+I will take the high part.
+Stretch that {stimme:word}.
+The chords get sweeter on the second pass.
+Just the piano.
+We got lucky with this mix.
+Hold that chord.
+Let the {melodie:keys} run loose.
+One more verse?
+The last note gets an {echo:echo} of its own.
+
+Pass me the dub.
+That sleeve looks familiar.
+Blue label?
+My copy has a torn corner.
+Check the {rille:groove}.
+I hide the best edits under the decks.
+Flip it over.
+The B side runs a bit fast.
+Cue from the rim.
+Give the pitch a nudge.
+A {klick:click} in my ear.
+The {regler:dial} sticks at the halfway mark.
+
+Look up for me.
+Those tubes never sit level.
+A wash of {gold:gold}.
+Let the brass come through.
+Grab the rail.
+I see you dancing up on the platform.
+Light the {bar:bar}.
+I know that face from work.
+A little {glas:clink}.
+Keep your glass off my deck.
+Any requests?
+I can read lips all the way to the bar.
+
+Just a whisper.
+Hear the {summen:hum} of the amp?
+Tease the hook.
+One hand on the low notes.
+Feed in the {bass:bass}.
+This is where the left hand takes over.
+Bend the note.
+That wobble is on the tape.
+Cut the treble.
+My mixer has a sweet spot.
+More {hall:reverb}.
+Let that last chord hang in the air.
+
+Kick on one.
+My shirt moves with the sub.
+A velvet {kick:kick}.
+Two floors in different keys.
+Trust your ear.
+I hear the basement through the boards.
+Turn the {regler:trim} up.
+The stack is taller than me.
+Widen the mix.
+One ear on the monitor.
+Hear the {holz:boards}?
+I can mix to the beat under my feet.
+
+Try the long mix.
+I want all twelve minutes.
+Let it ride.
+Save the horns for later.
+Keep that {loop:loop}.
+I could play this groove till Monday.
+Take a breath.
+Give the singer some room.
+Lift the {hihat:hats}.
+Open up the top end.
+Drop the needle.
+That {rille:crackle} is older than I am.
+
+Give us a {nicken:nod}.
+I know that grin by now.
+Catch the {pfiffe:whistle}.
+Somebody knows this tune.
+Get in close.
+I have a spare pair of headphones for you.
+{haende:Hands} up high.
+Who wants the disco edit?
+Just the drums.
+Meet me on the next four.
+Clap with me.
+One {klatschen:clap} here is worth two downstairs.
+
+Easy on the EQ.
+That shaker sits just right.
+Add a {melodie:riff}.
+Let the organ do the work.
+Fuzz on the keys.
+I left the studio chat in the mix.
+One quick spin.
+The record comes in hot.
+Add a tape {echo:echo}.
+Turn the last word around.
+Back to the hook.
+This {stimme:voice} could fill both floors.
+
+[aufbau Spin]
+One hand on the record.
+A little push.
+{jetzt:Spin}
+[kurz]
+Push.
+{jetzt:Spin}
+
+[aufbau Back row]
+Who wants a little light at the back?
+Try {jetzt+blau:blue}
+
+[aufbau Change]
+I saved my favourite chord for the very
+{jetzt:end}
+
+[aufbau Balcony]
+From the bar to the rail.
+Show me those
+{jetzt+haende:hands}
+[kurz]
+{jetzt+haende:Hands}
+
+[aufbau Skipping]
+One foot flat on the floor.
+Now lift the other one
+{jetzt:high}
+
+[aufbau Brake]
+I can slow this record with a finger.
+Let it {jetzt:fly}
+
+[aufbau Stairs]
+That {kick:kick} comes from downstairs.
+This one is
+{jetzt:ours}
+[kurz]
+{kick:Kick}.
+{jetzt:Ours}
+
+[aufbau Short cut]
+The long version runs for half an hour.
+Too {jetzt:short}
+
+[aufbau Weight]
+Put a little weight on the last beat.
+Let it
+{jetzt:bounce}
+
+[aufbau Half light]
+Give me a little {rot:red}.
+Then go for
+{jetzt+gold:gold}
+[kurz]
+{rot:Red}.
+{jetzt+gold:Gold}
+
+[aufbau Order]
+A request from the bar.
+They want more
+{jetzt:disco}
+
+[aufbau Call]
+I play the hook once.
+You sing it {jetzt:back}
+
+[aufbau Snap]
+You can hear the piano from the stairs.
+Wait for the
+{jetzt+klatschen:clap}
+
+[aufbau Moon]
+See that bare bulb over the bar?
+Our very own
+{jetzt:moon}
+[kurz]
+Our {jetzt:moon}
+
+[aufbau Gipfel Pencil]
+I made a pencil mark on this record.
+It tells me where the piano comes in.
+There was a time when I had to look for it.
+Now I can tell by the way you all take a breath.
+Right
+{jetzt:here}
+
+[aufbau Gipfel Table]
+You keep tapping two fingers on the edge of the booth.
+I thought you were trying to get my attention.
+Then I tried it on the drums.
+It fits right between the hats.
+That beat is
+{jetzt:yours}
+
+[break Swing]
+Let the {melodie:organ} breathe.
+
+[break Bulb]
+Who left that bulb on?
+
+[break Crack]
+One {holz:creak}.
+That was me.
+[kurz]
+A {holz:creak}.
+
+[break Sleeve]
+I can hear the paper sleeve.
+
+[break Request]
+Say that again.
+I can hear you now.
+[kurz]
+Again?
+
+[break Rest]
+A rest for the left hand.
+
+[break Long note]
+Just one {stimme:voice}.
+No hurry.
+[kurz]
+One {stimme:voice}.
+
+[break Ice]
+There goes a {glas:glass} at the bar.
+
+[break Step]
+Halfway up the stairs you get both bass lines.
+
+[drop]
+@weiter A little {klatschen:clap} on the two.
+@weiter Follow the {bass:bass} round the room.
+@weiter Ride that chord for eight.
+@weiter Bring the strings up.
+@weiter Open the filter all the way.
+@weiter Give the {melodie:organ} a solo.
+@weiter Put the shaker on top.
+@weiter Let the singer take the next part.
+@weiter Hold that {loop:loop} for me.
+@weiter I want the dub next.
+Straight into the pocket.
+That woke the floor up.
+Somebody knows the words.
+All the way to the bar.
+We have a horn section now.
+Even my {glas:glass} has rhythm.
+There goes my quiet set.
+Worth the climb.
+I paid good money for that chord.
+You can feel it through the {holz:wood}.
+
+[uebergang Upstairs]
+Leave the old piano ringing.
+New bass {tausch:in}
+[kurz]
+Bass {tausch:in}
+
+[uebergang Harmony]
+Two voices in the same key.
+Let them {tausch:meet}
+
+[uebergang Acetate]
+I only get a few plays out of this one.
+Make it {tausch:count}
+
+[uebergang Bridge]
+Let the violins from the old tune ring.
+Carry them {tausch:across}
+
+[uebergang Mirror]
+The new one starts where the other ends.
+On the {tausch:clap}
+[kurz]
+On the {tausch:clap}
+
+[uebergang Borrowed]
+I borrowed this one for a night.
+That was last {tausch:June}
+
+[uebergang Split]
+Piano on the left.
+Horns on the right.
+Meet in the {tausch:middle}
+
+[uebergang Front]
+The bass has had its turn.
+Let the drums go {tausch:first}
+
+[uebergang One take]
+No time to cue this one.
+Here we {tausch:go}
+[kurz]
+Here we {tausch:go}
+
+[uebergang Lining]
+Two white sleeves with no writing.
+Pick a {tausch:side}
+
+[ausklang]
+Last one upstairs.
+I can hear them stacking glasses.
+I hope the train has a seat for me.
+Save that step for the walk home.

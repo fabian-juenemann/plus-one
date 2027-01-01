@@ -1,0 +1,398 @@
+/* Die drei Fotografien sind ein einziger Abzug. Satzspiegel und Spalten
+   folgen seinen Kanten. Bei großer Schrift scrollt die ganze Seite. */
+#einlass .comic {
+  --blatt: #0e0e10;
+  --papier: #f6f0e9;
+  --warm: #f0bf96;
+  --leise: #c3bdb9;
+  --falz: rgb(245 224 202 / .18);
+  --antiqua: Georgia, Cambria, "Liberation Serif", serif;
+  --grotesk: "Segoe UI Variable Text", "Segoe UI", Arial, "Liberation Sans", system-ui, sans-serif;
+  --mono: "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  --titel: clamp(29px, 4.25vh, 72px);
+  --stimme: clamp(12px, 1.51vh, 25px);
+  --rede: clamp(16px, min(1.54vw, 2.2vh), 37px);
+  --erzaehlung: clamp(18px, min(1.83vw, 2.6vh), 43px);
+  --navigation: clamp(13px, 1.67vh, 28px);
+  --breite: min(94vw, 153vh, 2700px);
+  --abstand: clamp(11px, 1.85vh, 34px);
+  --rand: 2vh;
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  isolation: isolate;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #72645b var(--blatt);
+  scrollbar-width: thin;
+  background: var(--blatt);
+  color: var(--papier);
+  cursor: auto;
+  font: 400 var(--rede)/1.39 var(--grotesk);
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+#einlass .comic[data-frage="ja"] {
+  --breite: min(94vw, 137vh, 2490px);
+  --abstand: clamp(9px, 1.38vh, 28px);
+  --rand: 1.5vh;
+}
+#einlass .comic .comic-seite {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: var(--breite);
+  min-height: 100%;
+  margin-inline: auto;
+  padding-block: var(--rand);
+  gap: var(--abstand);
+}
+#einlass .comic .comic-seite > * { flex: none; min-width: 0 }
+#einlass .comic [hidden] { display: none !important }
+#einlass .comic h1,
+#einlass .comic p { margin: 0; overflow-wrap: anywhere; text-wrap: pretty }
+#einlass .comic button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75em;
+  min-height: max(36px, 4.65vh);
+  margin: 0;
+  padding: .3em .16em;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font: 550 var(--navigation)/1.22 var(--grotesk);
+  color: var(--papier);
+  text-align: start;
+  touch-action: manipulation;
+}
+#einlass .comic button:enabled:hover { color: #ffdab7 }
+#einlass .comic button:disabled { cursor: default; color: #94908c; opacity: 1 }
+#einlass .comic button:focus-visible {
+  outline: 2px solid var(--papier);
+  outline-offset: 3px;
+}
+#einlass .comic kbd {
+  font: 500 .9em/1.1 var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .015em;
+  color: var(--leise);
+  white-space: nowrap;
+}
+
+/* Der Abzug bleibt im Platz des Raumbildes. Er zeigt alle drei Felder,
+   auch bei englischer Sprache oder amerikanischer Tastatur. */
+#einlass[data-seite="comic"] .plakat-buehne:has(.archivblatt)
+  :is(.plakat-foto-alt, .plakat-foto, .plakat-orttafel-slot) { display: none }
+#einlass .archivblatt {
+  position: absolute;
+  width: var(--bild);
+  left: var(--bildmitte);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  pointer-events: none;
+  color: #f6f0e9;
+  font: 400 clamp(24px, 3.9vh, 68px)/1.08 var(--innen-zitat);
+}
+#einlass .archivblatt small {
+  display: block;
+  margin-bottom: .4em;
+  color: #f0bf96;
+  font: 600 var(--plakat-groesse-meta)/1.25 var(--plakat-mono);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+#einlass .archivblatt img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1962 / 801;
+  object-fit: contain;
+  margin-top: .42em;
+}
+@media (max-width: 820px) {
+  #einlass .archivblatt {
+    width: var(--kleinbild);
+    max-width: 100%;
+    top: calc(var(--kleinbild) * .3125);
+    left: 50%;
+    font-size: clamp(17px, 4vw, 23px);
+  }
+  #einlass .archivblatt small { font-size: 11px; letter-spacing: .02em }
+}
+
+/* Kopf und Sprache */
+#einlass .comic .comic-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1.3em;
+}
+#einlass .comic .comic-beschriftung { min-width: 0 }
+#einlass .comic .comic-ort,
+#einlass .comic .comic-stimme,
+#einlass .comic .comic-nr {
+  font: 600 var(--stimme)/1.22 var(--mono);
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+  letter-spacing: .115em;
+  color: var(--warm);
+}
+#einlass .comic .comic-ort {
+  margin-bottom: .38em;
+  font: 650 clamp(14px, 1.91vh, 30px)/1.24 var(--grotesk);
+  text-transform: none;
+  word-spacing: .05em;
+  letter-spacing: .027em;
+  text-wrap: balance;
+}
+#einlass .comic .comic-titel {
+  font: 400 var(--titel)/1.07 var(--antiqua);
+  letter-spacing: -.021em;
+  text-wrap: balance;
+}
+#einlass .comic .comic-sprache {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: .24em;
+  font: 500 var(--stimme)/1.22 var(--mono);
+  color: var(--leise);
+}
+#einlass .comic .comic-sprache::before {
+  content: "F2";
+  letter-spacing: .04em;
+  margin-right: .55em;
+}
+#einlass .comic .comic-sprache-wahl {
+  min-width: max(38px, 3.12em);
+  font: 600 var(--navigation)/1.15 var(--mono);
+  letter-spacing: .07em;
+}
+#einlass .comic .comic-sprache-wahl[aria-pressed="true"] {
+  color: var(--warm);
+  text-decoration: underline;
+  text-underline-offset: .49em;
+  text-decoration-thickness: .12em;
+}
+
+/* Reale Bildproportionen, auch während des Ladens oder beim Ersatzfoto */
+#einlass .comic .comic-foto {
+  width: 100%;
+  aspect-ratio: 1962 / 801;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+#einlass .comic .comic-streifen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  object-position: center;
+  pointer-events: none;
+}
+#einlass .comic .comic-bilder {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  min-height: 12.55vh;
+}
+#einlass .comic .comic-feld {
+  min-width: 0;
+  padding-inline: 5.85%;
+}
+#einlass .comic .comic-feld + .comic-feld { border-inline-start: 1px solid var(--falz) }
+#einlass .comic .comic-feld:first-child { padding-left: 0 }
+#einlass .comic .comic-feld:last-child { padding-right: 0 }
+#einlass .comic .comic-stimme { display: block; margin-bottom: .48em }
+#einlass .comic .comic-zeile {
+  max-width: 45ch;
+  text-wrap: balance;
+}
+#einlass .comic [data-form="stimme"] .comic-zeile {
+  font: italic 400 var(--erzaehlung)/1.32 var(--antiqua);
+  max-width: 41ch;
+}
+
+/* Auf den drei Wahlseiten erzählt das Bild bereits die Folge der Auswahl.
+   Darum liest man nach der Überschrift zuerst die Frage und die Optionen. */
+#einlass .comic[data-frage="ja"] .comic-kopf,
+#einlass .comic[data-frage="ja"] .comic-frage { order: -1 }
+#einlass .comic .comic-frage {
+  display: grid;
+  grid-template-columns: 1.56fr 1fr 1fr;
+  align-items: center;
+  column-gap: 1.4em;
+  border-top: 1px solid var(--falz);
+  padding-top: var(--abstand);
+}
+#einlass .comic .comic-fragetext {
+  font-size: .96em;
+  line-height: 1.32;
+  color: var(--papier);
+  text-wrap: balance;
+}
+#einlass .comic .comic-antwort {
+  justify-content: flex-start;
+  min-width: 0;
+  padding: .26em 0;
+  font-size: var(--rede);
+  font-weight: 500;
+  color: var(--leise);
+  overflow-wrap: anywhere;
+}
+#einlass .comic .comic-antwort kbd {
+  display: grid;
+  place-items: center;
+  flex: 0 0 1.96em;
+  height: 1.96em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-weight: 600;
+  color: inherit;
+}
+#einlass .comic .comic-antwort[aria-pressed="true"] { color: var(--warm) }
+#einlass .comic .comic-antwort[aria-pressed="true"] kbd {
+  background: var(--warm);
+  border-color: var(--warm);
+  color: var(--blatt);
+}
+#einlass .comic .comic-antwort[aria-pressed="true"] span {
+  text-decoration: underline;
+  text-underline-offset: .3em;
+  text-decoration-thickness: .08em;
+}
+
+/* Der Zähler bleibt in der Mitte, auch wenn Überspringen entfällt. */
+#einlass .comic .comic-fuss {
+  display: grid;
+  grid-template-areas: "weg vorher nr sprung weiter";
+  grid-template-columns: 1fr 1.4fr auto 1.4fr 1fr;
+  align-items: center;
+  column-gap: 1em;
+  border-top: 1px solid var(--falz);
+  padding-top: max(7px, 1.08vh);
+}
+#einlass .comic .comic-fuss button { white-space: nowrap }
+#einlass .comic .comic-weg { grid-area: weg; justify-self: start }
+#einlass .comic .comic-vorher { grid-area: vorher; justify-self: start }
+#einlass .comic .comic-vorher kbd {
+  font: 500 1.28em/1 var(--grotesk);
+  color: inherit;
+}
+#einlass .comic .comic-nr {
+  grid-area: nr;
+  justify-self: center;
+  color: var(--leise);
+  font-weight: 500;
+  white-space: nowrap;
+}
+#einlass .comic .comic-sprung { grid-area: sprung; justify-self: end }
+#einlass .comic .comic-weiter {
+  grid-area: weiter;
+  justify-self: end;
+  font-weight: 650;
+  font-size: max(var(--navigation), .96em);
+  color: var(--warm);
+  padding-inline: .5em;
+}
+#einlass .comic .comic-weiter kbd { color: inherit; font-size: .82em }
+#einlass .comic .comic-weiter:focus-visible { outline-color: var(--warm) }
+
+/* Im höheren Fenster gewinnt der Satz die freie Höhe unter dem Bild. */
+@media (max-aspect-ratio: 3/2) and (min-width: 760px) {
+  #einlass .comic {
+    --titel: clamp(29px, 4.65vh, 68px);
+    --rede: clamp(16px, 1.72vw, 36px);
+    --erzaehlung: clamp(18px, 2.03vw, 42px);
+    --abstand: clamp(14px, 2.5vh, 38px);
+  }
+  #einlass .comic[data-frage="ja"] { --abstand: clamp(10px, 1.52vh, 25px) }
+  #einlass .comic .comic-feld { padding-inline: 5.25% }
+}
+@media (max-height: 690px) and (min-width: 671px) and (orientation: landscape) {
+  #einlass .comic {
+    --titel: 26px;
+    --rede: 15px;
+    --erzaehlung: 17px;
+    --breite: min(94vw, 146vh);
+    --abstand: 10px;
+    --rand: 1.5vh;
+  }
+  #einlass .comic[data-frage="ja"] { --breite: min(94vw, max(42em, 121vh)); --abstand: 8px }
+  #einlass .comic .comic-frage { column-gap: .9em }
+  #einlass .comic .comic-fuss button { gap: .55em }
+  #einlass .comic .comic-weiter { font-size: var(--navigation) }
+}
+@media (width < 671px), (max-width: 759px) and (height > 690px), (max-aspect-ratio: 1/1) {
+  #einlass .comic, #einlass .comic[data-frage="ja"] {
+    --breite: 91vw;
+    --abstand: clamp(16px, 2.2vh, 25px);
+    --rand: max(18px, 2.6vh);
+    --rede: clamp(16px, 2.25vw, 22px);
+    --erzaehlung: clamp(18px, 2.65vw, 26px);
+    --titel: clamp(25px, 4.6vw, 42px);
+    --stimme: clamp(12px, 1.7vw, 16px);
+    --navigation: clamp(14px, 1.9vw, 18px);
+  }
+  #einlass .comic .comic-bilder {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--abstand);
+    min-height: 0;
+  }
+  #einlass .comic .comic-feld,
+  #einlass .comic .comic-feld + .comic-feld { padding: 0; border: 0 }
+  #einlass .comic .comic-zeile,
+  #einlass .comic [data-form="stimme"] .comic-zeile { max-width: 62ch }
+  #einlass .comic .comic-frage {
+    grid-template-columns: 1fr 1fr;
+    column-gap: .85em;
+    row-gap: .55em;
+  }
+  #einlass .comic .comic-fragetext { grid-column: 1 / -1 }
+  #einlass .comic .comic-fuss { column-gap: .75em; grid-template-columns: 1fr 1fr auto 1fr 1fr }
+  #einlass .comic .comic-fuss button { gap: .45em }
+}
+@media (max-width: 670px) {
+  #einlass .comic .comic-sprache { gap: 0 }
+  #einlass .comic .comic-kopf { column-gap: .75em }
+  #einlass .comic .comic-fuss {
+    grid-template-areas:
+      "vorher nr weiter"
+      "weg . sprung";
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    row-gap: .4em;
+  }
+  #einlass .comic .comic-frage { grid-template-columns: 1fr; row-gap: .36em }
+  #einlass .comic .comic-weiter { font-size: var(--navigation) }
+  #einlass .comic .comic-weiter kbd { font-size: .79em }
+  #einlass .comic .comic-fuss button { padding-inline: 0 }
+  #einlass .comic .comic-sprache::before { display: none }
+}
+@media (pointer: coarse) {
+  #einlass .comic button { min-height: 44px }
+}
+@media (forced-colors: active) {
+  #einlass .comic {
+    --papier: CanvasText;
+    --blatt: Canvas;
+    --warm: LinkText;
+    --leise: CanvasText;
+    --falz: ButtonBorder;
+  }
+  #einlass .comic button:focus-visible { outline: 3px solid Highlight }
+  #einlass .comic .comic-antwort[aria-pressed="true"] kbd {
+    color: HighlightText;
+    border-color: Highlight;
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+}
+
+@media (width < 360px) {
+  #einlass .comic .comic-sprache { flex-direction: column }
+}

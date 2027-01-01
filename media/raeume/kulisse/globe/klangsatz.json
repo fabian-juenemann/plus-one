@@ -1,0 +1,14 @@
+{"raum":"globe","name":"globe","wirkungen":{"holz":[0,1,2,3,4,5,6,7,8],"glaeser":[9,10,11,12]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":9.801,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"holz":{"rolle":"wirkung","klaenge":[0,1,2,3,4,5,6,7,8]},"glaeser":{"rolle":"wirkung","klaenge":[9,10,11,12]}},"klaenge":[
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_a_1","start":0.101,"dauer":0.85,"pegel":-3.15},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_b_2","start":1.001,"dauer":1.05,"pegel":-1.47},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_c_3","start":2.101,"dauer":0.75,"pegel":-4.87},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_d_4","start":2.901,"dauer":0.35,"pegel":-0.56},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_a_5","start":3.301,"dauer":0.95,"pegel":-3.17},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_b_6","start":4.301,"dauer":0.85,"pegel":-8.38},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_c_7","start":5.201,"dauer":1.250021,"pegel":-7.94},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_d_8","start":6.501,"dauer":0.95,"pegel":-8.1},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"wood-creak_1","start":7.501,"dauer":0.379521,"pegel":0.68},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-rattle-01_1","start":7.941,"dauer":0.41,"pegel":-6.57},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-rattle-02_1","start":8.401,"dauer":0.419312,"pegel":-6.71},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-chink_1","start":8.881,"dauer":0.38,"pegel":-9.22},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-tap_1","start":9.321,"dauer":0.34,"pegel":-6.11}]}

@@ -1,0 +1,593 @@
+raum: kstreet
+
+# hands: flying
+[owner]
+Komplett schwarz angezogen im Fantastiphos.
++ Der ist bestimmt nicht ins Berghall {blick:reingekommen}.
+
+# hands: finding
+[ankommen]
+Ist das warm hier.
+Noch die Jacke an.
+Wie ihr schon {stampfen:tanzt}
+Du auch hier.
+Schon voll.
+Tor hinter mir.
+Schon so nah.
+Das {holz:Holz} ist noch warm.
+So klingt das hier oben.
+@0-40 Hinten in der Gasse ist noch {himmel:Tag}
+Da, wo du jetzt stehst, steh ich sonst.
+Ich hab euch schon vorm Tor gehört.
+
+# hands: finding
+[groove]
+Neben dir frei?
+Die für euch zwei.
+Die Jacke zu mir.
+Dein {glas:Glas} ist da.
+Du bist noch da.
+Mal die {kugel:Kugel} an.
+Am {schild:Schild} warten.
+@55-80 {himmel:Blau} da hinten.
+@65-100 Jetzt die {laternen_an:Laternen}
+Ich seh dich {blick:gucken}
+Den Bass {bass_weg:raus}
++ Behalt den Takt.
++ Hier, {bass_da:zurück}
+Die Kick {kick_weg:weg}
++ Hab sie vermisst.
++ Noch mehr {kick:Kick}
+Etwas mehr {hall:Hall}
+Das {holz:Holz} spielt mit.
+Die {kick:Kick} nach vorn.
+Ein {echo:Echo} für euch.
+Bass wieder {bass_da:rein}
+Am Rand der {rille:Rille}
+Mehr {hihat:Becken}
+Ein Schlag {still:Luft}
+Die {rille:Platte} bleibt.
+Den nehm ich mit.
+Einmal {nicken:nicken}
+Schlag {loop:festhalten}
+{nicken:Nicken} reicht mir.
+Einmal {trinken:trinken}
+Die {boden:Dielen} hier.
+Ja, bei dem {schild:Schild}
+Ein {blick:Blick} zu euch.
+Ich seh dich ja.
+Die zwei da.
+Warte, ich rück.
+Nimm meins.
+Hier, {trinken:trink}
+Erst du.
+{schild:Schild} an.
+Unterm {mond:Mond}
+{holz:Holz} knackt.
+Mal {dunkel:dunkler}
+Ein {strahl:Strahl}
+@0-45 Noch {himmel:Sonne}
+@85-100 Mit rüber?
+Eine {rille:Nadel}
+Der {bass:Bass} hier.
+Ein {echo:Echo}
+Das da {loop:halten}
+{hall:Hall} dazu.
+Nur die {kick:Kick}
+Höhen {hoehen_weg:raus}
+Kurz {dumpf:zu}
++ Und {hoehen_da:auf}
+Am {regler:Fader}
+Eine {rille:Rille}
+Leiser {klick:Klick}
+Ganz {dunkel:dunkel}
++ {laternen_an:Laternen} an.
+Erst das {holz:Holz}
+Hör mal rein.
+Noch {loop:mal}
+Für zwei.
+Komm ruhig.
+Ich {nicken:nick} mit.
+Die {kugel:Kugel}
+Am {schild:Schild}
+Ihr zwei da, nebeneinander.
+Die nächste für euch zwei.
+Musst du gleich wieder los?
+Das Geländer brummt mit.
+Die {kick:Kick} ganz nach vorn.
++ Jetzt hör ich die {holz:Dielen}
+Die {kugel:Kugel} dreh ich dazu.
+Licht längs der {wand:Wand}
+Ich kenn das {lachen:Lachen} doch.
+Vorne gehen die Schultern mit.
++ Hinten {nicken:nicken} sie jetzt auch.
+{haende:Hände} hoch bis ins Licht.
+@60-100 Ich lass den {mond:Mond} noch an.
+@85-100 Die nächste liegt zuoberst.
+Ich hör euch dazwischen.
+Unten mehr vom {bass:Bass}
+Das Ende vom Takt ins {echo:Echo}
+Das lass ich jetzt so.
+Die {rille:Nadel} bleibt drauf.
+Nur ein {strahl:Strahl} in den {nebel:Nebel}
+Ich leg die {kick:Kick} ins {dunkel:Dunkel}
+Das {holz:Holz} knackt. Noch {hall:Hall}
+Ich mag den ohne {kick_weg:Kick}
+Zwei Finger am {regler:Regler}
+Wie vor der Tür, Filter {dumpf:zu}
+Eine Runde mehr {hihat:Becken}
+Fach 4, die mit dem Knick.
+Die hat zwei gute Seiten.
+Die {kick:Kick} direkt aufs Holz.
+Den Titel schreib ich auf.
+Ich mach die Höhen {hoehen_da:auf}
+Der {bass:Bass} bis unters {schild:Schild}
+Kennt den {rufe:jemand}
++ Also alle.
+Die {kugel:Kugel} seh ich im Glas.
+Hier vorne zieht es.
+Ein Schluck aus dem {glas:Glas}
+Die Dielen {holz:knacken} noch.
+Ich hör euch {reden:reden}
+Ich mag das {lachen:Lachen} da hinten.
+Ein paar {haende:Hände} überm Pult.
+@85-100 Ich pack die {holz:Kiste} gleich.
+Der {regler:Regler} geht schwer.
+Bei dem Schritt weiß ich, was ich auflege.
+Meins ist das {glas:Glas} mit dem roten Halm.
+Ich kenn dich eigentlich nur vom Tanzen.
+Wir treffen uns nachher unter dem {schild:Schild}
++ Da, wo ich jetzt den {mond:Mond} anmache.
+Ich stell mein {glas:Glas} ein Stück weiter rein.
+Hast du in der Schlange auch so gefroren?
+Ich hab im Bus schon so mit dem Fuß gewippt
++ und jetzt mach ich einfach weiter.
+Mit euch würde ich auch montags auflegen.
+Ich schieb den {bass:Bass} bis zu euch nach vorn.
+Ich hör kurz auf, im Koffer zu suchen.
++ Da ist er wieder, euer Schritt.
+@0-45 Ich leg noch eine auf, solange es hell ist.
+@55-80 Da draußen wird es blau. Ich zieh Licht
++ durch die Gasse bis zu euch an die {wand:Wand}
+@65-100 Lass uns die Laternen wieder {laternen_an:anmachen}
+@85-100 Die leg ich für drüben oben in die {holz:Kiste}
+Das läuft noch, ich such nur die Hülle.
+Für die feinen {hihat:Becken} nehm ich die {kugel:Kugel}
+Die {kick:Kick} einmal an der {wand:Wand} entlang.
+Die kommt mir immer zu früh, die letzte {rille:Rille}
+Ein Ohr bei euch, eins bei der nächsten {rille:Platte}
+Mit dem Filter {dumpf:zu} klingt es nach nebenan.
++ Da würde ich jetzt gern mal vorbeigehen.
+Im Kopfhörer läuft schon was, das passt.
+Der letzte Schlag läuft als {echo:Echo} die Gasse runter.
+Für den {hall:Hall} mach ich die Gasse länger.
+Mit dem {regler:Fader} kenn ich mich im Dunkeln aus.
+So klingt die {kick:Kick} auf eurer Seite.
+Ich setz die {rille:Nadel} an und auf den ersten
++ kleinen Knacks geht über dir der {mond:Mond} an.
+Den {bass:Bass} hab ich vorhin in der Schlange
++ schon durch die geschlossene Tür erkannt.
+Ich schau nur kurz, ob du da hinten
++ das {echo:Echo} von hier vorn noch hörst.
+Kannst du die {rille:Platte} morgen mitbringen?
++ Oder bleibst du so lange?
+@55-80 Das Blau da hinten ist der {himmel:Himmel}
+Ich nehm den Bass {bass_weg:raus} und hör vom Pult
++ wie die {kick:Kick} allein auf Holz klingt.
+Ich zieh den Filter {dumpf:zu} und die Laternen gehen {laternen_aus:aus}
++ So hab ich den hier zum ersten Mal gehört
++ vor der Tür, mit dem Geld noch in der Hand
++ und dann ging sie {hoehen_da:auf}
+Von oben seh ich bis ans Ende der Gasse.
+Ich mach mal die Laternen {laternen_aus:aus}
+
+# hands: finding
+[outfit]
+&zopf Schöner {haare:Zopf}
+&brille Die Brille steht dir.
+&muetze Gute {muetze:Mütze}
+&faecher Dein {faecher:Fächer}
+&muetze Die {muetze:Mütze} steht dir gut.
+&grosser Du {nicken:nickst} so schön langsam.
+&zopf Von dem {kleid:Hemd} hätt ich gern auch eins.
+&faecher Den Wind vom {faecher:Fächer} merk ich bis hier.
+
+# hands: finding
+[aufbau Allein]
+Die Kick einmal {kick_weg:raus}
+Ich zähl die Lücke mit.
+{jetzt:Rein}
+[kurz]
+{kick_weg:Raus}
+{jetzt:Rein}
+
+# hands: first
+[aufbau Anfang Fehlt]
+Bass {bass_weg:raus}
+Fehlt.
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Fehlt}
+{jetzt:Zurück}
+
+# hands: flowing
+[aufbau Anfang Hand]
+Ich zieh den Bass langsam {bass_weg:raus}
+Die Hand nehm ich noch nicht vom Regler.
+Ihr kriegt ihn ja
+{jetzt:zurück}
+[kurz]
+{bass_weg:Borgen}
+{jetzt:Zurück}
+
+# hands: flying
+[aufbau Anfang Hülle]
+Auf der Hülle hab ich mir damals mit Bleistift notiert,
+wo ich den Bass {bass_weg:rausnehme}
+Ein Strich für raus.
+Der zweite fehlt.
+Wann denn?
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Leise}
+{jetzt:Zurück}
+
+# hands: first
+[aufbau Anfang Kurz]
+Bass {bass_weg:raus}
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Raus}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Anfang Leihe]
+Den Bass {bass_weg:raus}
+Nur kurz.
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Anfang Pfand]
+Ich nehme den Bass {bass_weg:raus}
+Die Hand bleibt am Fader.
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Raus}
+{jetzt:Zurück}
+
+# hands: first
+[aufbau Anfang Saal]
+Alle da
+Dann
+{jetzt:Alles}
+
+# hands: first
+[aufbau Bei mir]
+Kick {kick_weg:weg}
+Ich war das.
+{jetzt:Kick}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Kick}
+
+# hands: first
+[aufbau Brett]
+Leise.
+Aufs {holz:Holz}
+{jetzt:Kick}
+[kurz]
+{holz:Holz}
+{jetzt:Kick}
+
+# hands: first
+[aufbau Dicht]
+Licht {dunkel:aus}
+Noch da?
+{jetzt:Alle}
+[kurz]
+{dunkel:Dunkel}
+{jetzt:Alle}
+
+# hands: finding
+[aufbau Fenster]
+So klingt es vor der {dumpf:Tür}
+Ein Stück näher.
+{jetzt:Drinnen}
+[kurz]
+{dumpf:Dumpf}
+{jetzt:Rein}
+
+# hands: flowing
+[aufbau Fingerbreit]
+Ich hab den {regler:Fader} noch zwischen zwei Fingern.
+So viel Weg ist das gar nicht.
+Ein Stück noch.
+{jetzt:Offen}
+[kurz]
+{regler:Fader}
+{jetzt:Offen}
+
+# hands: first
+[aufbau Geliehen]
+Die hier.
+Für {jetzt:alle}
+
+# hands: flying
+[aufbau Gipfel Gasse]
+Am liebsten würde ich für eine halbe Platte
+da hinten unter den Laternen stehen
+und hören, wie es bei euch klingt,
+wenn ich hier den Bass {bass_weg:rausnehme}
+So, ich bin wieder da.
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Raus}
+{jetzt:Zurück}
+
+# hands: flying
+[aufbau Gipfel Handschrift]
+Den Titel auf der alten Hülle kann ich kaum noch lesen.
+Nur das Wort darunter, groß und schief.
+Das hast du mir damals hingeschrieben,
+als ich sie schon wegpacken wollte.
+{jetzt:Nochmal}
+
+# hands: finding
+[aufbau Holz]
+Ich spür ihn hier im Holz.
+Du auch?
+Den {jetzt:Bass}
+
+# hands: finding
+[aufbau Hände]
+Haltet mir kurz den Takt.
+Die Hände
+{jetzt+haende:hoch}
+
+# hands: finding
+[aufbau Lampen]
+Zum Lesen ist es hier zu {dunkel:dunkel}
+Eine Idee
+{jetzt+laternen_an:heller}
+[kurz]
+{dunkel:Aus}
+{jetzt+laternen_an:Hell}
+
+# hands: flowing
+[aufbau Leihfrist]
+Ich hab die {rille:Platte} von dir.
+Die Ecke an der Hülle fehlt immer noch.
+Ich geb sie dir ja wieder.
+Heute?
+{jetzt:Morgen}
+[kurz]
+{rille:Nadel}
+{jetzt:Morgen}
+
+# hands: finding
+[aufbau Namen]
+Wie hieß das Stück?
+Warte, ich spiel es
+{jetzt:nochmal}
+
+# hands: finding
+[aufbau Noch warm]
+Die Kick vom Holz {kick_weg:nehmen}
+Und wieder
+{jetzt:drauf}
+[kurz]
+{kick_weg:Runter}
+{jetzt:Drauf}
+
+# hands: finding
+[aufbau Oberlicht]
+Alle Laternen {laternen_aus:aus}
+Bis ich euch wiedersehe.
+{jetzt+laternen_an:Licht}
+[kurz]
+{laternen_aus:Aus}
+{jetzt+laternen_an:Licht}
+
+# hands: finding
+[aufbau Rufen]
+Noch mal den {rufe:Anfang}
+Ist ja gut.
+Von {jetzt:vorn}
+[kurz]
+{rufe:Ruft}
+Von {jetzt:vorn}
+
+# hands: flying
+[aufbau Schlag]
+Ich schick den letzten Schlag ins {echo:Echo}
+und wenn ich jetzt den nächsten spielen wollte,
+käme mir der erste in die Quere.
+Hörst du?
+Der kommt
+{jetzt:zurück}
+[kurz]
+{echo:Echo}
+{jetzt:Zurück}
+
+# hands: finding
+[aufbau Stück]
+Ich lass euch eine {kick_weg:Lücke}
+Genau so groß wie die
+{jetzt:Kick}
+[kurz]
+{kick_weg:Lücke}
+{jetzt:Kick}
+
+# hands: flowing
+[aufbau Tür]
+Ich mach den Filter {dumpf:zu} und steh
+für einen Moment vor der Tür.
+Da war doch noch jemand.
+Komm {jetzt:rein}
+[kurz]
+{dumpf:Dumpf}
+{jetzt:rein}
+
+# hands: finding
+[aufbau Verliehen]
+Den Bass {bass_weg:weg}
+Bis ganz hinten was fehlt.
+{jetzt:Nachschub}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Nachschub}
+
+# hands: finding
+[aufbau Von vorn]
+Das da, ganz hinten.
+Einmal ins {echo:Echo}
+Und {jetzt:weiter}
+[kurz]
+{echo:Echo}
+{jetzt:Weiter}
+
+# hands: finding
+[aufbau Zugabe]
+Beim selben Schlag {loop:bleiben}
+Noch mal.
+{jetzt:Weiter}
+[kurz]
+{loop:Halt}
+{jetzt:Weiter}
+
+# hands: flying
+[break Anlehnen]
+Die Hände bleiben, wo sie gerade sind.
+Ich hör bis an die Bar.
+
+# hands: first
+[break Dielen]
+Das {holz:Holz}
+
+# hands: finding
+[break Gasse]
+Bis ganz hinten.
+Ein {echo:Echo}
+
+# hands: flying
+[break Gehör]
+Ich hab den Kopfhörer abgenommen.
+Euch hör ich auch so.
+
+# hands: first
+[break Hören]
+Ich hör euch.
+
+# hands: first
+[break Lampen]
+{laternen_an:Laternen}
+
+# hands: finding
+[break Luft]
+Kurz die {augen_zu:Augen} zu.
+
+# hands: flowing
+[break Rest]
+Der Rest vom Schlag.
+Ein bisschen {hall:Hall}
+
+# hands: first
+[break Saal]
+Na, fehlt er?
+
+# hands: first
+[break Viel]
+Hört mal.
+
+# hands: flowing
+[break Viele]
+Hört mal, wie viele wir sind.
+
+# hands: finding
+[drop]
+Da ist er ja.
+Das war für dich.
+Genau die Stelle.
+Läuft schon.
+Einfach weiter.
+Ich lass das so.
+Ach, du.
+Der bleibt.
+@weiter Den {bass:Bass} so lassen.
+@weiter Die {kick:Kick} läuft mit.
+Ach, da.
+Ja, genau da.
+Das war er.
+So lassen.
+Das Glas kann warten.
+@weiter Ein wenig {hall:Hall} an die Wand.
+Von hier klingt das gut.
+Die geht noch eine Weile.
+@weiter Ich lass die {rille:Nadel} drauf.
+Ich hör euch da mit drin.
+Ich wollte was sagen, ist mir entfallen.
+Jetzt hab ich selber den Einsatz mitgetanzt.
+Den Rest der Seite lass ich euch in Ruhe.
+Ach, die nächste kann noch in der Hülle bleiben.
+Hinterm Pult ist heute auch ein guter Platz.
+@weiter Ich schieb den {regler:Fader} auf den alten Strich.
+@weiter Das erste {echo:Echo} lass ich bis hinten laufen.
+
+# hands: flowing
+[uebergang Du]
+Spielst du noch?
+Nur bis du den Bass {tausch:übernimmst}
+
+# hands: finding
+[uebergang Eins]
+Die hier noch.
+Und jetzt die {tausch:andere}
+
+# hands: flowing
+[uebergang Kante]
+Eine Hand am alten Bass, eine am neuen.
+Und {tausch:drehen}
+
+# hands: finding
+[uebergang Leise]
+Beide sind drin.
+Nur der Bass muss {tausch:rüber}
+
+# hands: flowing
+[uebergang Mitfahren]
+Die beiden haben genau hier Platz.
+Nur unten muss eine {tausch:raus}
+
+# hands: flowing
+[uebergang Nachbar]
+Ich wollte die hier schon rausnehmen.
+So, jetzt darf sie {tausch:gehen}
+
+# hands: finding
+[uebergang Rand]
+Die zwei lass ich mal zusammen.
+Dann den Bass {tausch:rüber}
+
+# hands: flying
+[uebergang Tasche]
+Die eine Hülle lass ich auf der anderen liegen.
+Dann weiß ich morgen noch, welche nach ihr {tausch:kommt}
+
+# hands: finding
+[uebergang Titel]
+Die hier? Die da?
+Warte, ich {tausch:wechsle}
+
+# hands: flying
+[uebergang Vorspielen]
+Als ich die hier gekauft hab, lief die andere noch.
+So, genau so ging die eine in die {tausch:andere}
+
+# hands: flying
+[uebergang Zwei]
+Vom einen Teller nehm ich noch ein Stück mit
+und auf den anderen leg ich schon mal die Hand.
+Bass {tausch:rüber}

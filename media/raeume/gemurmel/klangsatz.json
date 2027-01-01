@@ -1,0 +1,62 @@
+{
+ "raum": "gemurmel",
+ "name": "Gemurmel",
+ "datei": "klangsatz.webm",
+ "rate": 48000,
+ "kanaele": 1,
+ "sekunden": 153.361,
+ "marke": 0.05,
+ "bezug_lufs80": -20.0,
+ "instrumente": {
+  "murmeln": {
+   "rolle": "wirkung",
+   "klaenge": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "wirkungen": {
+  "murmeln": [
+   0,
+   1,
+   2
+  ]
+ },
+ "klaenge": [
+  {
+   "instrument": "murmeln",
+   "rolle": "wirkung",
+   "wirkung": "murmeln",
+   "name": "links",
+   "variante": 0,
+   "schleife": true,
+   "start": 0.101,
+   "dauer": 59.0,
+   "pegel": -9.68
+  },
+  {
+   "instrument": "murmeln",
+   "rolle": "wirkung",
+   "wirkung": "murmeln",
+   "name": "rechts",
+   "variante": 1,
+   "schleife": true,
+   "start": 59.161,
+   "dauer": 53.0,
+   "pegel": -4.87
+  },
+  {
+   "instrument": "murmeln",
+   "rolle": "wirkung",
+   "wirkung": "murmeln",
+   "name": "fern",
+   "variante": 2,
+   "schleife": true,
+   "start": 112.221,
+   "dauer": 41.0,
+   "pegel": -15.12
+  }
+ ]
+}

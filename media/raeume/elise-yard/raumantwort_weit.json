@@ -1,0 +1,236 @@
+{
+ "raum": "elise-yard_weit",
+ "name": "Elise Yard",
+ "datei": "raumantwort_weit.wav",
+ "abtastrate": 48000,
+ "kanaele": [
+  "L zu links",
+  "L zu rechts",
+  "R zu links",
+  "R zu rechts"
+ ],
+ "laenge_s": 0.101,
+ "trennung_hz": 110.0,
+ "bass_verzoegerung_ms": 2.5,
+ "bass_db": 0.0,
+ "pegel_db": -0.08,
+ "lautheit_ziel_lu": 0,
+ "raum_ab_ms": 6.5,
+ "crowd": {
+  "datei": "crowd.wav",
+  "laenge_s": 0.168,
+  "links_rechts_grad": [
+   -55,
+   55
+  ]
+ },
+ "fassung": "weit",
+ "engine": {
+  "name": "Elise Yard",
+  "impulse": "raumantwort_weit.wav",
+  "level": -0.08,
+  "bass": 0.0,
+  "split": 0.0065,
+  "crowd": {
+   "impulse": "crowd.wav",
+   "level": 0
+  }
+ },
+ "kennwerte": {
+  "nachhall_geschaetzt_s": {
+   "125": 0.5,
+   "250": 0.48,
+   "500": 0.44,
+   "1000": 0.41,
+   "2000": 0.39,
+   "4000": 0.36,
+   "8000": 0.31
+  },
+  "nachhall_s": {
+   "250": 0.04,
+   "500": 0.13,
+   "1000": 0.15,
+   "2000": 0.1,
+   "4000": 0.14
+  },
+  "direkt_zu_raum_db": 0.3,
+  "c50_db": 31.4,
+  "c80_db": 51.5,
+  "frueh_5_80ms_zu_direkt_db": -1.4,
+  "iacc_mitte_frueh": 0.62,
+  "iacc_seite_frueh": 0.28,
+  "iacc_spaet": null,
+  "bass": {
+   "tiefster_einbruch_db": -0.0,
+   "hoechste_spitze_db": 0.3,
+   "nachklang_ab_60ms_db": -51.4
+  },
+  "musik": {
+   "lautheit_aenderung_lu": 0.08,
+   "lautheit_streuung_lu": 0.06,
+   "verfaerbung_groesste_db": 0.8,
+   "verfaerbung_bei_hz": 500,
+   "verfaerbung_mittel_db": 0.3,
+   "verfaerbung_je_terz": {
+    "31": -0.1,
+    "39": -0.0,
+    "50": 0.0,
+    "62": 0.1,
+    "79": 0.1,
+    "99": 0.1,
+    "125": 0.2,
+    "157": 0.3,
+    "198": -0.2,
+    "250": 0.2,
+    "315": -0.6,
+    "397": -0.4,
+    "500": -0.8,
+    "630": 0.3,
+    "794": 0.5,
+    "1000": -0.4,
+    "1260": 0.2,
+    "1587": 0.6,
+    "2000": 0.2,
+    "2520": -0.2,
+    "3175": 0.3,
+    "4000": 0.7,
+    "5040": 0.3,
+    "6350": 0.5,
+    "8000": -0.3,
+    "10079": 0.2,
+    "12699": 0.4
+   },
+   "seite_vorher": {
+    "bass": 0.1,
+    "tiefmitten": 8.0,
+    "mitten": 25.0,
+    "hoehen": 29.6
+   },
+   "seite_nachher": {
+    "bass": 0.0,
+    "tiefmitten": 4.6,
+    "mitten": 35.3,
+    "hoehen": 33.6
+   },
+   "iacc_vorher": 0.49,
+   "iacc_nachher": 0.34,
+   "kick_crest_vorher_db": 13.8,
+   "kick_crest_nachher_db": 17.1,
+   "kick_bass_crest_aenderung_db": -0.1
+  }
+ },
+ "annahmen": {
+  "masse": [
+   12.4,
+   33.5,
+   7
+  ],
+  "ohr": [
+   6.9,
+   2,
+   2.05
+  ],
+  "flaechen": {
+   "links": {
+    "betontraeger": 0.4,
+    "fassade": 0.32,
+    "offen": 0.28
+   },
+   "rechts": {
+    "betontraeger": 0.4,
+    "fassade": 0.32,
+    "offen": 0.28
+   },
+   "vorn": {
+    "offen": 0.75,
+    "holz": 0.25
+   },
+   "hinten": {
+    "holz": 0.7,
+    "offen": 0.3
+   },
+   "boden": {
+    "crowd": 0.7,
+    "holz": 0.3
+   },
+   "decke": {
+    "glas": 0.55,
+    "offen": 0.45
+   }
+  },
+  "boxen": [
+   {
+    "ort": [
+     1.95,
+     13.6,
+     4.65
+    ],
+    "ziel": [
+     6.2,
+     2,
+     2.05
+    ],
+    "kanal": "L"
+   },
+   {
+    "ort": [
+     11.85,
+     13.6,
+     4.65
+    ],
+    "ziel": [
+     6.2,
+     2,
+     2.05
+    ],
+    "kanal": "R"
+   },
+   {
+    "ort": [
+     1.5499999999999998,
+     22.2,
+     3.72
+    ],
+    "ziel": [
+     6.2,
+     2,
+     2.05
+    ],
+    "kanal": "L",
+    "stuetze": true,
+    "pegel_db": -4
+   },
+   {
+    "ort": [
+     12.25,
+     22.2,
+     3.72
+    ],
+    "ziel": [
+     6.2,
+     2,
+     2.05
+    ],
+    "kanal": "R",
+    "stuetze": true,
+    "pegel_db": -4
+   }
+  ],
+  "raum_db": 5.7,
+  "seite_db": 4,
+  "streuung": 1.0,
+  "spaet_db": 1,
+  "raum_hoch_db": -2.5,
+  "raum_ab_hz": 300,
+  "nachhall": 0.3,
+  "versatz": 0.7,
+  "ziel_db": {
+   "125": 0,
+   "250": -0.6,
+   "1000": 0,
+   "4000": 0.5,
+   "8000": 0,
+   "16000": -1.5
+  }
+ }
+}

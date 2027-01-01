@@ -1,0 +1,21 @@
+# „Wie hieß die Platte vorhin?“, einmal je Nacht (Punkt 78). Die Antwort ist der Titel, den der Spieler tippt.
+# <wort>: das Wort der Platte aus plattenwahl.txt, das bei der Wahl dabeistand. Daran erkennt er, welche gemeint ist. Kennt die Platte keins, nur frage-ohne nehmen.
+# <titel>: der Titel, wie er auf der Tafel stand. Höchstens 62 Zeichen ohne die Platzhalter.
+# Weiß er den Titel nicht, erscheint er einfach. Dazu ein Satz aus zeigen, nie ein Wort über einen Fehler. Tippt er gar nichts, geht die Frage still weg.
+# Kein Satz sagt, wo die Person steht oder was sie tut, das sieht man im Bild nicht.
+
+frage: „Vorhin lief eine, Stichwort: <wort>. Wie hieß die?“
+frage: „Die Platte vorhin, Stichwort <wort>. Wie hieß die?“
+frage: „Ich suche eine von vorhin, Stichwort <wort>. Name?“
+
+frage-ohne: „Wie hieß die Platte vorhin?“
+frage-ohne: „Die vorhin, die du ausgesucht hast. Wie hieß die?“
+
+richtig: „Genau die.“
+richtig: „Die war es. Danke.“
+richtig: Stimmt. Wieder einer glücklich.
+richtig: Stimmt. Wer sie auflegt, kennt sie auch.
+
+zeigen: <titel>. Es ist aber auch laut hier.
+zeigen: <titel>. Namen sind nachts schwer.
+zeigen: <titel>. Steht am Schluss auch auf der Tafel.

@@ -1,0 +1,22 @@
+{
+ "neutral": { "name": "Ohne Korrektur", "preamp": 0, "filter": [] },
+ "denon-perl-pro": {
+  "name": "Denon PerL Pro",
+  "preamp": -3,
+  "filter": [
+   { "type": "lowshelf", "frequency": 90, "gain": 1.5 },
+   { "type": "peaking", "frequency": 600, "q": 0.8, "gain": -1.2 },
+   { "type": "peaking", "frequency": 2700, "q": 1.0, "gain": 3 },
+   { "type": "peaking", "frequency": 8000, "q": 1.2, "gain": -1.5 }
+  ],
+  "bassprofil": { "koerper": 0.3 },
+  "grund": [
+   "Quellen nur angesehen: SoundGuys (B&K 5128) und die Messung von DHRME ueber AutoEq (ANC an, EQ flach). Halbe Staerke, weil Sitz im Ohr und persoenliches Hoerprofil der App mehr ausmachen als die Kurve.",
+   "90 Hz: beide Messungen liegen bei 30 bis 80 Hz rund 2 dB unter der ueblichen Zielkurve.",
+   "600 Hz: DHRME zeigt 315 bis 800 Hz rund 3 dB zu viel, SoundGuys bestaetigt das nur ab 500 Hz. Darum schwach.",
+   "2700 Hz: beide zeigen ein Loch bei 2 bis 3 kHz, DHRME 4,5 bis 6,4 dB. Dort sitzen Anschlag der Kick und Verstaendlichkeit.",
+   "8000 Hz: DHRME 2 bis 3 dB zu viel, zwei Stunden Hi-Hats sollen nicht ermueden."
+  ],
+  "ungeprueft": "Die Wirkung unterschiedlicher Firmwareversionen und individueller Hoerprofile."
+ }
+}

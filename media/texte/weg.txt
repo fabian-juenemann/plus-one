@@ -1,0 +1,241 @@
+raum: weg
+
+# hands: first
+[groove]
+Kalte {wand:Wand}
+Stahl.
+Mal halten?
+Die {holz:Kiste}
+Ich halt auf.
+Es {tropfen:tropft} noch.
+Die {schritte:Sohlen}
+Die Fuge.
+Kurz anlehnen.
+Wer geht vor?
+
+# hands: finding
+[groove]
+Licht in der Fuge.
+Die Röhre {summen:summt}
+Unsere {schritte:Schritte}
+Beide Hände voll.
+Kurz umgreifen.
+Das Schloss {klick:klickt}
+Nach dir bitte.
+Bass durch Stahl.
+Hier versteh ich dich.
+
+# hands: flowing
+[groove]
+Die {schritte:Schritte} sind meine.
+Ich muss die {holz:Kiste} drehen.
+Die Kante drückt schon.
+Ich hätte sie ausspielen sollen.
+Da fällt ein {tropfen:Tropfen}
+Die Klinke ist schon warm.
+Ein Ohr noch unterm Hörer.
+Ich hab den Titel wieder.
+Einmal quer mit der {holz:Kiste}
+
+# hands: flying
+[groove]
+Jetzt hör ich zum ersten Mal meine {schritte:Schritte}
+Die Hände drehen immer noch an etwas.
+Mein Ärmel bleibt kurz an der Klinke hängen.
+Auf der Treppe fällt mir dein Name ein.
+Du hast eine viel tiefere Stimme als da drin.
+Die Hand, die eben noch am Fader war,
++ leg ich flach an die kalten {wand:Kacheln}
+Das {summen:Summen} kommt aus der Röhre über mir.
+Die obere Ecke von der {holz:Kiste} zuerst.
+Ich hör den {bass:Bass} schon durch den Griff.
+Ich dreh die {holz:Kiste} mit dem Vinyl quer.
+Ich geh noch im Rhythmus der anderen Platte.
+Ach, das hast du mir vorhin sagen wollen.
+
+# hands: first
+[aufbau Spalt]
+Licht im Spalt
+{jetzt+tuer:Offen}
+
+# hands: first
+[aufbau Griff]
+Den Griff ganz runter
+{jetzt+tuer:Rein}
+
+# hands: first
+[aufbau Wir]
+Gehen wir?
+{jetzt+tuer:Zusammen}
+[kurz]
+Mit?
+{jetzt+tuer:Klar}
+
+# hands: first
+[aufbau Drin]
+Stahl dazwischen
+{jetzt+tuer:Drinnen}
+
+# hands: finding
+[aufbau Durch]
+Die {holz:Kiste} ein Stück kippen.
+Quer geht es.
+{jetzt+tuer:Durch}
+
+# hands: first
+[kurz]
+{holz:Kiste}
+{jetzt+tuer:Durch}
+
+# hands: finding
+[aufbau Klopfen]
+Ich hab beide Hände voll.
+Mit dem Ellbogen.
+{jetzt+tuer:Offen}
+
+# hands: finding
+[aufbau Lücke]
+Jetzt seh ich den Spalt.
+Ich greif noch einmal um.
+{jetzt+tuer:Rein}
+
+# hands: finding
+[aufbau Schloss]
+Den Griff bis ganz runter.
+Es macht einmal {klick:klick}
+{jetzt+tuer:Offen}
+
+# hands: first
+[kurz]
+{klick:Klick}
+{jetzt+tuer:Offen}
+
+# hands: flowing
+[aufbau Gespräch]
+Hier kann ich dich verstehen.
+Erzähl ruhig zu Ende.
+Ich warte noch.
+{jetzt+tuer:Weiter}
+
+# hands: flowing
+[aufbau Im Griff]
+Die Hand an den Griff.
+Da ist schon der Takt.
+Ich drück ihn ganz langsam runter.
+{jetzt+tuer:Drinnen}
+
+# hands: flowing
+[aufbau Sohlen]
+Deine {schritte:Schritte} hinter mir.
+Ich bleib kurz stehen.
+Du bist schon da.
+{jetzt+tuer:Zusammen}
+
+# hands: first
+[kurz]
+{schritte:Schritt}
+{jetzt+tuer:Rein}
+
+# hands: flying
+[aufbau Einmal drehen]
+Die Kiste bleibt immer an derselben Ecke hängen.
+Ich kenn das schon.
+Einmal drehen.
+{jetzt+tuer:Durch}
+
+# hands: flying
+[aufbau Noch die Hand]
+Seit Mitte der letzten Platte freu ich mich
+auf den kurzen Moment hier im Gang,
+mit dem Rücken an der kalten {wand:Wand}
+{jetzt+tuer:Weiter}
+
+# hands: first
+[kurz]
+{wand:Wand}
+{jetzt+tuer:Weiter}
+
+# hands: flying
+[aufbau Am Scharnier]
+Du nimmst mir kurz die Kiste ab.
+Ich hab die Tür.
+Geh du schon.
+Jetzt komm ich auch.
+{jetzt+tuer:Drinnen}
+
+# hands: flying
+[aufbau Nebenan]
+Ich hör durch den Stahl nur den halben Takt.
+Den Rest weiß ich noch.
+Oder war der anders?
+{jetzt+tuer:Herein}
+[kurz]
+Wohin?
+{jetzt+tuer:Rein}
+
+# Ganze Wörter
+
+# Stufe 0 Tür
+raum: weg
+[groove]
+Fass da an
+# us Den Faden da
+Faden lösen
+Da {schritte:lang}
+Nasse {wand:Wand}
+
+[aufbau Schnalle]
+Alles nass
+Na dann {jetzt+tuer:alle}
+[aufbau Durchgang]
+# us Fass den an
+An den Ösen
+{jetzt+tuer:Anfassen}
+[aufbau Öffnen]
+# us Den da fassen
+Falle lösen
+# us Fass {jetzt+tuer:an}
+Laden {jetzt+tuer:öffnen}
+
+# Stufe 1 Tür
+raum: weg
+[groove]
+Nasse Klinke
+An der Klinke
+Links die Klinke
+
+[aufbau Gang]
+Alle in den Saal
+Rein {jetzt+tuer:da}
+[aufbau Seiteneingang]
+Die Klinke leise
+Lass die {jetzt+tuer:rein}
+
+# Stufe 2 Tür
+raum: weg
+[groove]
+Nasse {schritte:Stiefel}
+Der Stahl ist kalt
+Kiste an die Knie
+
+[aufbau Klemmt]
+Hier hakt es
+Halt die Kiste {jetzt+tuer:fest}
+[aufbau Kante]
+Erst die Kiste
+Halte sie {jetzt+tuer:fest}
+
+# Stufe 3 Tür
+raum: weg
+[groove]
+Die Jacke hakt
+Ich kenn den Flur
+Die Klinke rutscht
+{schritte:Schritte} auf Stein
+Die {wand:Kachel} ist kalt
+# us Ich hoer euch {schritte:laufen}
+Ich hör euch {schritte:laufen}
+
+[aufbau Schulter]
+Erst die Schulter
+Ich halt dir {jetzt+tuer:auf}

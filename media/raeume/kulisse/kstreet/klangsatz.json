@@ -1,0 +1,10 @@
+{"raum":"kstreet","name":"kstreet","wirkungen":{"zug":[0],"tropfen":[1,2,3,4,5],"oben":[6],"rieseln":[7,8]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":31.18,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"zug":{"rolle":"wirkung","klaenge":[0]},"tropfen":{"rolle":"wirkung","klaenge":[1,2,3,4,5]},"oben":{"rolle":"wirkung","klaenge":[6]},"rieseln":{"rolle":"wirkung","klaenge":[7,8]}},"klaenge":[
+{"instrument":"zug","rolle":"wirkung","wirkung":"zug","name":"k_zug_kstreet_1","start":0.101,"dauer":10.999646,"pegel":-6.7},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_a_1","start":11.161,"dauer":1.75,"pegel":-8.54},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_b_2","start":12.961,"dauer":0.85,"pegel":-5.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_c_3","start":13.861,"dauer":0.95,"pegel":-4.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_d_4","start":14.861,"dauer":1.35,"pegel":-5.28},
+{"instrument":"tropfen","rolle":"wirkung","wirkung":"tropfen","name":"a_tropfen_e_5","start":16.261,"dauer":0.849979,"pegel":-4.7},
+{"instrument":"oben","rolle":"wirkung","wirkung":"oben","name":"k_zug_oben_1","start":17.161,"dauer":12.999646,"pegel":-4.49},
+{"instrument":"rieseln","rolle":"wirkung","wirkung":"rieseln","name":"pebble-scatter-01_1","start":30.221,"dauer":0.393396,"pegel":2.26},
+{"instrument":"rieseln","rolle":"wirkung","wirkung":"rieseln","name":"pebble-scatter-02_1","start":30.661,"dauer":0.3785,"pegel":-2.22}]}

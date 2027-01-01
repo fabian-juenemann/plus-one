@@ -1,0 +1,515 @@
+raum: kisskat
+
+[ankommen]
+Rein im Wintermantel, raus aus der Garderobe in {gold:Gold}.
+Unter dem Parka war die ganze Zeit {kugel:Glitzer}.
+Samt im Licht.
+Ganz nah am Pult.
+Bis an die {bar:Bar}
+Schon heiß.
+Noch im Mantel.
+{rot:Rot} macht warm.
+Hier steht {rot:Rot} einfach jedem.
+Ich riech noch Haarspray.
+Das Tuch reicht bis zur {decke:Decke}
+Vorhin sah ich von euch nur die Mäntel.
+Die erste ist für die Stunde vorm Spiegel.
+
+[groove]
+{loop:Moment}.
++ Den {nicken:Takt} will ich noch mal {loop:hören}.
++ Gut. {loop_los:Weiter}.
+Mehr {gold:Gold}. Weniger wäre hier unhöflich.
+Die {melodie:Melodie} lässt sich Zeit, die Kick nicht.
+Eine Kick wie {schritte:Absätze} auf Marmor.
+Der {melodie:Akkord} ist unverschämt. Ich lasse ihn.
+Die {rille:Platte} flirtet nur, die nächste meint es ernst.
+Ihr seht aus, als hätte das gedauert. Es hat sich gelohnt.
+So schön habt ihr euch nicht fürs Sofa gemacht.
+Wenn der {kleid:Lack} quietscht, mache ich lauter.
+{augen_zu:Augen} zu, ich passe auf.
+Wer zuerst {blick:wegschaut}, holt Wasser.
+Ich bin heute zu schlicht angezogen. Dafür laut.
+Wer in den Schuhen {stampfen:tanzt}, hat meinen Respekt.
+@urteil Ihr habt euch Mühe gegeben. Ich mir auch.
+Heute heiße ich anders.
+In {kleid:Lack} in der U8, und keiner hat hochgeschaut.
+Seit sechs vor dem Spiegel. Um eins fertig. Pünktlich.
+Wer {faecher:fächelt}, hat sofort Freunde.
+Den {kugel:Glitzer} findet ihr noch im März. Überall.
+Schild an der Garderobe: Ja, auch die Boa bekommt eine Nummer.
+Geht es so für dich?
+Ein {faecher:Fächer} geht auf.
+Den {wind:Wind} spür ich.
+{kugel:Kugel} mit dazu.
+Es glitzert noch.
+{schwarzlicht:Schwarzlicht} an.
+Licht an der {bar:Bar}
+{nebel:Nebel} vor die Bar.
+Bis an die {decke:Decke}
+Da, zwei {haende:Hände}
+Bis in den {boden:Boden}
+Ich {nicken:nick} zurück.
+Ich nehm {trinken:Wasser}
+Ich bleib so.
+Höhen {hoehen_da:auf} bitte
+Mach die {kugel:Kugel} an
+Mit etwas {hall:Hall}
+Licht auf die {bild:Bilder}
+Das {rot:Rot} zur {kick:Kick}
+Mehr von der {kick:Kick}
+Die Trommeln {kick_weg:weg}
+Bitte mit {hihat:Becken}
+Den Schlag {loop:behalten}
+Die {rille:Seite} auch
+Den {bass:Bass} nach vorn
+Einen {still:aussetzen}
+Das {blau:Blau} dazu.
+{bild:Bild} an.
+Mehr {gold:Gold}
+Da, ein {faecher:Fächer}
+Bleibst du?
+Darf ich?
+Ist gut.
+Bei dir.
+Ist Platz?
+Nur neben dir.
+Lass es ruhig an.
+Hält die Naht?
+Es wird heiß.
+{haende:Hände} hoch.
+Tieferes {rot:Rot}
+{rot:Rot} bitte
+Nur {gold:Gold}
+{loop:Bleib} mal
+Die {kick:Kick} vor
+Noch {hall:Raum}
+Ohne {bass_weg:Bass}
++ Mit {bass_da:Bass}
+Das {klick:Klicken}
+So {dumpf:dumpf}
+Und {hoehen_da:offen}
+Für den {kick:Takt}
+Einmal {blau:Blau} auf den Stoff.
+Noch ein Stich im Futter.
+Ich hab eine Nadel dabei.
+Die {haende:Hände} mit den Ringen.
+Der {faecher:Fächer} reicht für zwei.
+Wir {reden:reden} nach der hier.
+Das sag ich dir ins {ohr:Ohr}
+Die Naht hab ich selbst gemacht.
+Wie lang dauert ein Ärmel?
+Die Hand da auf dem {bild:Bild}
+Für die Federn etwas {wind:Wind}
+Ich mag das Tuch in {rot:Rot}
+Komm, ein Schluck {trinken:Wasser}
+Das Weiß im {schwarzlicht:Schwarzlicht}
+Zwischenrein ein {klatschen:Klatschen}
+Einmal {schwarzlicht:Schwarzlicht} zum {bass:Bass}
+Die Höhen mal {hoehen_weg:rausnehmen}
+Da darf noch {hall:Hall} dran.
+Das mach ich mit dem {regler:Fader}
+Die schnelle Stelle {loop:halten}
++ Ja, da. Und {loop_los:weiter}
+Den ersten Ton in {rot:Rot}
+Für den {bass:Bass} ein wenig Platz.
+Die {kick:Kick} darf ruhig vor.
+Die {kugel:Kugel} für den hellen Teil.
+Das {bild:Bild} nehm ich dazu.
+Kein bisschen dezent.
+Ich hör {schritte:Absätze} im Takt.
+So viel {gold:Gold} für einen Takt.
+Auf dem {regler:Fader} liegt noch Glitzer.
+Für die {hihat:Becken} hab ich Platz.
+Den ganzen Weg die Federn unterm Mantel.
+Ich hab die beim Anziehen auch gehört.
+Beim Nähen lief dieselbe {rille:Platte} wie jetzt.
+Ich hab erst einen Ärmel fertig gekriegt.
+Ich such den losen Faden im {schwarzlicht:Schwarzlicht}
+Nur ein bisschen {gold:Gold} für den nächsten Takt.
+Von mir aus die ganze Platte in {blau:Blau}
+Drehst du den {faecher:Fächer} noch mal zu mir?
+Die eine Naht hab ich im Bus noch gemacht.
+Wir könnten hier noch ewig {reden:weiterreden}
++ bloß irgendwann will ich mittanzen.
+Ich lass die Ohrringe nachher drin,
++ wenn ich im Mantel an der Straße steh.
+@85-100 Ich geh nachher genau so auf die Straße.
+Ich wollte mich heute mal zurückhalten
++ und dann hab ich die {rille:Platte} wiedergefunden.
+Die {kick:Kick} mach ich hier ein Stück größer.
+Mir fehlt noch der kleine {klick:Klick} vor dem Takt.
+Von mir aus können die {hihat:Becken} mit rein.
+Das {rot:Rot} nehm ich auch für die nächste {rille:Seite}
+Einmal den ganzen Lack ins {schwarzlicht:Schwarzlicht}
+Ich wollt eigentlich nur die {rille:Nadel} absetzen
++ und jetzt spiel ich die ganze Seite.
+Den {hall:Hall} nur so weit, dass noch Platz ist
++ für den einen {klick:Klick} von dem Verschluss.
+Ich kann das {gold:Gold} auch auf die {hihat:Becken} legen.
+Ich lass die {kugel:Kugel} für die hintere Reihe an.
+Nur für den kleinen Rest da hinten ein {echo:Echo}
+Das hier ist mir fast ein bisschen zu brav.
+Für den Eintritt hätt ich die {rille:Platte} hergegeben.
+Das {rot:Rot} kann ich auch mit geschlossenen Augen.
+Zum selben Stück erst {blau:Blau} und später {gold:Gold}
+
+[outfit]
+&bogen13a Badekappe mit Blumen. Becken habe ich nur aus {hihat:Blech}.
+&bogen9b Rote Haare, rotes Licht. Das Licht {laecheln:verliert}.
+&bogen15b Pinke Haare. Die findet man auch im {dunkel:Dunkeln}.
+&bogen9a Dir steht {kleid:Silber}
+&bogen15a Ich mag die Boa.
+&bogen8a Der {kleid:Lack} glänzt.
+&bogen9b Das Türkis.
+&bogen13a Ich mag die Kappe.
+&bogen14a Mehr Licht auf den {kleid:Anzug}
+&bogen10b Woher sind die Handschuhe?
+&bogen9b Auf den Federn seh ich das {blau:Blau} zuerst.
+&bogen13a Sind die Blumen an der Kappe aufgenäht?
+&bogen15a Für das Rosa mach ich die {kugel:Kugel} an.
+
+# hands: finding
+[aufbau Absätze]
+Ich nehm die Kick {kick_weg:raus}
+Jetzt eure
+{jetzt+schritte:Absätze}
+[kurz]
+{kick_weg:Weg}
+{jetzt+schritte:Absätze}
+
+# hands: first
+[aufbau Ansage]
+Darf ich?
+{jetzt:Bitte}
+
+# hands: flowing
+[aufbau Bild]
+Ich nehm den {regler:Regler} für die Höhen.
+Bis es fast so hell klingt
+wie das Licht da oben.
+{jetzt:Offen}
+[kurz]
+{regler:Dreh}
+{jetzt:Offen}
+
+# hands: finding
+[aufbau Bitte]
+Darf ich die hier spielen?
+Die ganze?
+{jetzt:Bitte}
+
+# hands: flowing
+[aufbau Damals]
+Du hast gesagt, den Bass darf ich behalten.
+Ich hab ihn {bass_weg:rausgenommen}
+Und jetzt?
+Jetzt willst du ihn
+{jetzt:zurück}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+# hands: flowing
+[aufbau Eben]
+Hast du eben bitte gesagt?
+Jetzt wo ich die Kick {kick_weg:rausnehme}
+hör ich dich.
+Noch mal.
+{jetzt:Bitte}
+[kurz]
+{kick_weg:Raus}
+{jetzt:Bitte}
+
+# hands: finding
+[aufbau Eilig]
+Wolltest du nicht schon los?
+Den Tanz noch.
+{jetzt:Bleib}
+
+# hands: finding
+[aufbau Einzelstück]
+Wie oft willst du die hören?
+Einmal?
+{jetzt:Öfter}
+
+# hands: flying
+[aufbau Gipfel Garderobe]
+Ich hab heute an der Garderobe lange gebraucht.
+Nicht für die Jacke.
+Für die Entscheidung, ob ich die hier spielen kann.
+Ich seh euch jetzt von hier oben.
+War eine blöde
+{jetzt:Frage}
+
+# hands: flying
+[aufbau Gipfel Mitgebracht]
+Ich hab einen ganzen Koffer mitgebracht
+und ihr wollt ausgerechnet die noch einmal,
+die ich vorhin fast zu Hause gelassen hätte.
+Ich leg sie euch von vorne auf.
+Ab der ersten
+{jetzt:Rille}
+
+# hands: finding
+[aufbau Haltung zwei]
+Haltung.
+So, und wer zuerst tanzt,
+{jetzt:gewinnt}
+
+# hands: first
+[aufbau Haltung]
+Wer zuerst
+{jetzt:Tanzt}
+
+[aufbau Klack]
+Fächer {faecher:zu}.
+Ich will nichts hören.
+Gar nichts.
+{jetzt:Klack}
+[kurz]
+{faecher:Fächer}.
+{jetzt:Klack}
+
+# hands: finding
+[aufbau Lack]
+Der Lack da vorn verträgt noch was.
+Mehr
+{jetzt+rot:Rot}
+
+# hands: finding
+[aufbau Langsam]
+Zu schnell für die Platte?
+Für die hier?
+{jetzt:Niemals}
+
+# hands: finding
+[aufbau Mittenrein]
+Darf ich kurz dazwischen?
+Nur einen
+{jetzt:Schlag}
+
+# hands: finding
+[aufbau Noch ein wenig]
+Darf es ein bisschen mehr sein?
+Gut.
+{jetzt:Alles}
+
+# hands: first
+[aufbau Nur kurz]
+Du zuerst.
+{jetzt:Komm}
+
+# hands: finding
+[aufbau Rückseite]
+Auf der anderen Seite steht
+in großen Lettern
+{jetzt:Tanzen}
+
+# hands: flowing
+[aufbau Schwarz]
+Einen Moment bitte ganz {dunkel:dunkel}
+Dafür hab ich extra was Weißes an.
+Licht aus dem Ärmel.
+{jetzt+schwarzlicht:Schwarzlicht}
+[kurz]
+{dunkel:Aus}
+{jetzt+schwarzlicht:Licht}
+
+# hands: flying
+[aufbau Spät]
+Da ist noch eine zweite Seite drauf,
+die ist so unverschämt, die spiel ich nur,
+wenn mich jemand ausdrücklich darum bittet.
+Du?
+{jetzt:Bitte}
+
+# hands: first
+[aufbau Stellprobe]
+Ein {klick:Klick}
+{jetzt:Auftritt}
+[kurz]
+{klick:Klick}
+{jetzt:Los}
+
+# hands: flowing
+[aufbau Tanz]
+Du kannst den nächsten haben.
+Und den danach.
+Und von dem hier
+noch den letzten
+{jetzt:Takt}
+
+# hands: flying
+[aufbau Tragen]
+Den Titel von der hier sag ich dir nachher.
+Er steht auf der Innenseite der Hülle.
+Da steht auch, wie man sie spielen soll.
+{jetzt:Laut}
+
+# hands: finding
+[aufbau Unhöflich]
+Noch eine Farbe für die erste Reihe.
+Darf ich?
+{jetzt+gold:Gold}
+
+# hands: finding
+[aufbau Verboten]
+Das macht man nicht.
+Wirklich nicht.
+{jetzt:Nochmal}
+
+# hands: finding
+[aufbau Vorhang]
+Kurz hinter dem Vorhang.
+Schon dran?
+{jetzt:Auftritt}
+
+# hands: finding
+[aufbau Zu leise]
+Zu leise für so viel Lack.
+Viel zu leise.
+{jetzt:Lauter}
+
+# hands: first
+[aufbau Zug]
+Licht ganz {dunkel:aus}
+{jetzt+rot:Rot}
+[kurz]
+{dunkel:Aus}
+{jetzt+rot:Rot}
+
+# hands: flying
+[break Erlaubnis]
+Bis du ja sagst, lass ich die nächste da, wo sie ist.
+
+# hands: flowing
+[break Flüstern]
+Fast hätt ich was gesagt.
+
+# hands: flowing
+[break Fächer]
+Jetzt hör ich den {faecher:Fächer}
+
+# hands: finding
+[break Geste]
+Haltung ablegen.
+
+# hands: first
+[break Jetzt]
+Da {klick:klickt} was.
+
+# hands: flying
+[break Kette]
+Den kleinen {klick:Klick} hab ich mitgezählt.
+
+[break Nachschminken]
+Trinken.
+Nachschminken.
+Ich warte.
+
+# hands: finding
+[break Noch da]
+Ganz nah ans Pult.
+
+# hands: first
+[break Psst]
+Sagt mal.
+
+# hands: flying
+[break Raum]
+Ich nehm mein Glas ein Stück zur Seite.
+Für den nächsten Tanz.
+
+# hands: first
+[break Rot]
+Noch {rot:Rot}
+
+# hands: flowing
+[break Wand]
+Nur die {bild:Bilder} bitte.
+
+[drop]
+Das ist so schnell, dass es sich wieder langsam anfühlt.
+Die also auch.
+Mit Vergnügen.
+Ja, von mir aus.
+War abgesprochen.
+Bleibt unter uns.
+Sehr wohl.
+Oh ja.
+Oh, bitte.
+Noch mal so.
+Das darf sie.
+Die hier geht auf mich.
+Die bleibt noch ein wenig.
+Ich hätte noch {gold:Gold}
+Genau mein Stichwort.
+Das ist die Stelle, für die man sich umzieht.
+Ich hab vergessen, was ich dagegen hatte.
+Der nächste Tanz war dir versprochen.
+Jetzt lass ich sie das mal allein machen.
+Ich schau mir das von hier noch mal an.
+Das hätt ich mich vorhin noch nicht getraut.
+Die leg ich nachher oben auf den Stapel.
+
+# hands: finding
+[uebergang Antritt]
+Darf ich bitten?
+Die nächste {tausch:übernimmt}
+
+# hands: finding
+[uebergang Auftritt]
+Wir zwei noch da.
+Dann bist du {tausch:dran}
+
+# hands: flowing
+[uebergang Bass]
+Gibst du mir den Bass?
+Ja. Ich lass ihn {tausch:los}
+
+# hands: flowing
+[uebergang Einladung]
+Ich hab der zweiten den letzten Takt
+von der ersten {tausch:versprochen}
+
+# hands: flowing
+[uebergang Erster Tanz]
+Darf ich den nächsten haben?
+Du darfst ihn {tausch:haben}
+
+[uebergang Garderobe]
+Die alte Platte holt sich ihren Mantel, ganz in Ruhe.
+Die neue steht schon im {tausch:Licht}
+
+# hands: flying
+[uebergang Kragen]
+Die eine ist noch nicht mit ihrem Auftritt fertig.
+Die andere steht schon da.
+Lass sie {tausch:rein}
+
+# hands: flowing
+[uebergang Ohne Eile]
+Ich komm dir noch ein Stück entgegen.
+Du kannst {tausch:loslassen}
+
+# hands: flying
+[uebergang Verspätung]
+Meinen Namen wollte sie gar nicht wissen.
+Nur den von der Platte gleich danach.
+Von {tausch:der}
+
+# hands: flying
+[uebergang Vorhang]
+Solange die hier noch spielt, hört man die nächste
+nur von der anderen Seite vom Vorhang.
+Vorhang {tausch:auf}
+
+# hands: finding
+[uebergang Wandel]
+Die eine tritt ab.
+Die andere kommt {tausch:rein}
+
+[uebergang Zwei Flächen]
+Zwei Flächen, und keiner hört die Naht.
+Jetzt nur noch {tausch:eine}

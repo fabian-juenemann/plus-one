@@ -1,0 +1,5 @@
+# Your own DJ lines go here, one per line. Reload the game to hear them.
+# Example without the hash sign
+# Let me hear the {kick:kick}.
+raum: ueberall
+[groove]

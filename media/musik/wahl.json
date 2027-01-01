@@ -1,0 +1,186 @@
+{
+ "ag": {
+  "druck": 1,
+  "waerme": 9.7
+ },
+ "ai-chous": {
+  "druck": 8,
+  "waerme": 4
+ },
+ "angular": {
+  "druck": 5.2,
+  "waerme": 4
+ },
+ "arcturus": {
+  "druck": 1.8,
+  "waerme": 1
+ },
+ "blossom": {
+  "druck": 1,
+  "waerme": 9.7
+ },
+ "bot-10243": {
+  "druck": 7.3,
+  "waerme": 2.7
+ },
+ "carousel-probe": {
+  "druck": 2.8,
+  "waerme": 8.5
+ },
+ "cheese-burger": {
+  "druck": 4.2,
+  "waerme": 1.5
+ },
+ "envy": {
+  "druck": 3.7,
+  "waerme": 7.3
+ },
+ "estate": {
+  "druck": 2.5,
+  "waerme": 8.5
+ },
+ "heads-earth": {
+  "druck": 8.7,
+  "waerme": 0.7
+ },
+ "hervor": {
+  "druck": 5,
+  "waerme": 6.3
+ },
+ "hotfixx": {
+  "druck": 10,
+  "waerme": 0
+ },
+ "ich-bin-dur": {
+  "druck": 0,
+  "waerme": 8.2
+ },
+ "infinite": {
+  "druck": 4,
+  "waerme": 8
+ },
+ "iris": {
+  "druck": 4.7,
+  "waerme": 6.3
+ },
+ "kairo": {
+  "druck": 4.7,
+  "waerme": 10
+ },
+ "kerfuffle-gil": {
+  "druck": 5.3,
+  "waerme": 3.3
+ },
+ "last-warning": {
+  "druck": 9.3,
+  "waerme": 1
+ },
+ "mode-two": {
+  "druck": 5.2,
+  "waerme": 0
+ },
+ "morovvat": {
+  "druck": 4.7,
+  "waerme": 3.3
+ },
+ "mothership": {
+  "druck": 3.8,
+  "waerme": 6.5
+ },
+ "neogafric": {
+  "druck": 6,
+  "waerme": 3.3
+ },
+ "neunziger": {
+  "druck": 5.8,
+  "waerme": 5.2
+ },
+ "nightshift": {
+  "druck": 4.7,
+  "waerme": 5
+ },
+ "nu-jazz": {
+  "druck": 5.3,
+  "waerme": 10
+ },
+ "obsidian-halted": {
+  "druck": 7.4,
+  "waerme": 0.6
+ },
+ "overfeeding": {
+  "druck": 9,
+  "waerme": 1
+ },
+ "paramo2-brendon": {
+  "druck": 7.2,
+  "waerme": 2.8
+ },
+ "paramo2-magdalena": {
+  "druck": 8.7,
+  "waerme": 1.3
+ },
+ "prav": {
+  "druck": 10,
+  "waerme": 4
+ },
+ "purgatory": {
+  "druck": 9.2,
+  "waerme": 0
+ },
+ "qayllakuy": {
+  "druck": 1.5,
+  "waerme": 8.2
+ },
+ "quantum": {
+  "druck": 7.7,
+  "waerme": 2.3
+ },
+ "reborn-b": {
+  "druck": 9.3,
+  "waerme": 2.7
+ },
+ "ryko-patry": {
+  "druck": 5,
+  "waerme": 7.7
+ },
+ "see-the-abyss": {
+  "druck": 9.7,
+  "waerme": 1.7
+ },
+ "solitary-enzyme": {
+  "druck": 8.7,
+  "waerme": 2.7
+ },
+ "stand-your-ground": {
+  "druck": 7.5,
+  "waerme": 4.2
+ },
+ "sweet-dreams": {
+  "druck": 2.7,
+  "waerme": 10
+ },
+ "todo-sigue": {
+  "druck": 0,
+  "waerme": 10
+ },
+ "torture-chamber": {
+  "druck": 6.2,
+  "waerme": 0.8
+ },
+ "up-there": {
+  "druck": 9.7,
+  "waerme": 3
+ },
+ "white": {
+  "druck": 5,
+  "waerme": 7.7
+ },
+ "wishes": {
+  "druck": 0.7,
+  "waerme": 9
+ },
+ "world-rev-kurz": {
+  "druck": 6.8,
+  "waerme": 0.8
+ }
+}

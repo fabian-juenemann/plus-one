@@ -1,0 +1,14 @@
+{"raum":"elise-indoor","name":"elise-indoor","wirkungen":{"dielen":[0,1,2,3,4,5,6,7],"hochbahn":[8],"bretter":[9,10,11,12]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":21.176,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"dielen":{"rolle":"wirkung","klaenge":[0,1,2,3,4,5,6,7]},"hochbahn":{"rolle":"wirkung","klaenge":[8]},"bretter":{"rolle":"wirkung","klaenge":[9,10,11,12]}},"klaenge":[
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_a_1","start":0.101,"dauer":0.85,"pegel":-3.15},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_b_2","start":1.001,"dauer":1.05,"pegel":-1.47},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_c_3","start":2.101,"dauer":0.75,"pegel":-4.87},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_1_d_4","start":2.901,"dauer":0.35,"pegel":-0.56},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_a_5","start":3.301,"dauer":0.95,"pegel":-3.17},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_b_6","start":4.301,"dauer":0.85,"pegel":-8.38},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_c_7","start":5.201,"dauer":1.250021,"pegel":-7.94},
+{"instrument":"dielen","rolle":"wirkung","wirkung":"dielen","name":"a_diele_2_d_8","start":6.501,"dauer":0.95,"pegel":-8.1},
+{"instrument":"hochbahn","rolle":"wirkung","wirkung":"hochbahn","name":"k_hochbahn_1","start":7.501,"dauer":11.999646,"pegel":-4.07},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-rattle_1","start":19.561,"dauer":0.57,"pegel":-2.78},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-thump_1","start":20.181,"dauer":0.24975,"pegel":-4.68},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-knock-02_1","start":20.481,"dauer":0.294729,"pegel":-1.44},
+{"instrument":"bretter","rolle":"wirkung","wirkung":"bretter","name":"wood-knock-03_1","start":20.821,"dauer":0.215125,"pegel":-0.72}]}

@@ -1,0 +1,435 @@
+raum: globe
+
+[ankommen]
+Eine Treppe höher, und auf einmal gibt es {rot:Farbe}.
+Guten Abend. Der {bass:Bass} ist schon da.
+Eine Lampe reicht. Den {bass:Bass} hört ihr ja.
+Hier oben sieht man, wen man {laecheln:anlächelt}.
+Die {bar:Theke} leuchtet.
+Ah, das {rot:Rot}
+Wieder Holz.
+Heller hier.
+Die {holz:Dielen} kenn ich noch.
+Ich hab noch Keller im Ohr.
+Der letzte Absatz ging schon im Takt.
+Am Gitter kann ich eure {schritte:Schritte} hören.
+Ich seh euch wieder einzeln von hier.
+
+[groove]
+{hall_clap:Hall auf die} Clap, nur ein bisschen.
+{kick_weg:Kick} raus. Der Boden läuft allein weiter.
++ Und {kick_da:wieder} rein.
+{dumpf:Filter} zu, bis es klingt wie von unten.
++ Und langsam {hoehen_da:auf}.
+{loop:Loop} an. Die Stelle ist zu gut.
++ Noch {loop:einmal}.
++ Und {loop_los:loslassen}.
+Der {bass:Bass} läuft, als hätte er den ganzen Abend Zeit.
+Der {bass:Bass} sagt seit fünf Minuten dasselbe. Er hat recht.
+Die {stimme:Stimme} sagt es noch einmal. Diesmal glaube ich ihr.
+Die {hihat:Hi-Hat} schleift genau so viel, wie sie soll.
+Runde {kick:Kick}, kurze Clap. Mehr will ich gar nicht.
+Der zweite {melodie:Ton} ist der schöne.
+Das ist die lange {rille:Fassung}. Natürlich ist es die lange.
+Das {rille:Stück} kann nur drei Dinge, und die richtig.
+Fast nichts passiert, und keiner will hier {boden:weg}.
+Die nächste liegt schon im {ohr:Kopfhörer}. Die kann warten.
+{dunkel:Dunkler}. Die Theke findet ihr auch so.
+Die {decke:Röhren} hängen, als hätte sie einer geworfen.
+Nackte {bar:Glühbirnen}. Schöner muss Licht nicht sein.
+Das {klappern:Gitter} klappert. Das bleibt so.
+Die {bass:Boxen} sehen aus wie Schränke. Da ist nur Bass drin.
+Die {glas:Gläser} an der Theke zählen mit.
+Rechts am {klappern:Geländer} schaut einer nur zu. Noch.
+Einer kommt hoch und {blick:staunt}, dass es Gesichter gibt.
+Da {klatschen:klatscht} einer auf die Zwei. Gleich sind es zehn.
+Eine {lachen:lacht} so laut, dass ich es hier höre.
+Zwei {reden:reden} noch. Gleich nicht mehr.
+Geht noch nicht. Die gute {rille:Platte} kommt erst.
+Wer es härter will: {schritte:Treppe} runter, Kopf einziehen.
+Nicht schneller. {regler:Weicher}.
+Noch zwei Stücke. Das sage ich seit {rille:zehn}.
+Hier hängt keine {klick:Uhr}. Fragt mich nicht.
+@70-100 An der Theke {glas:spülen} sie schon. Ihr tanzt noch.
+Das {klappern:Gitter} klirrt.
+Die {decke:Röhren} glühen.
+Ich bleib bei {blau:Blau}
+Heller am {bar:Tresen}
+Auf {holz:Holz} geht das.
+Jemand {klatschen:klatscht} mit.
+Was für ein {pfiffe:Pfiff}
+Da {winken:winkt} mir wer.
+Ich {nicken:nick} dazu.
+Einmal aufs {holz:Holz}
+Das geht in {rot:Rot}
+Ein Ton in {gold:Gold}
+Staub vom {rille:Vinyl}
+Zwischen den {hihat:Becken}
+Den {regler:Fader} da hoch.
+Bis zur {bar:Bar}
+Noch mehr {blau:Blau}
+{rot:Rot} dazu.
+Mein {glas:Glas} wackelt.
+Es {holz:knarrt}
+Gib mal her.
+Passt das?
+Ein {nicken:Nicken} nur.
+{bass:Bass} auf Holz
+Etwas {gold:Gold}
+So {blau:blau} hier
+Das {holz:Holz} hier.
+Schlag {echo:zurück}
+Das {klick:Klack} da.
+Ich tanz mit auf dem {holz:Holz}
+Ganz hinten an der {bar:Theke}
+Licht über die {decke:Stäbe}
+Die Farbe halt ich noch.
+Mach es einen Tick {hell:heller}
+Am Tresen ein eigener Rhythmus.
+Ich seh die Schultern drehen.
+Unten hab ich das vermisst.
+Den {bass:Bass} nehm ich mit rauf.
+{haende:Hände} weit hinterm Gitter.
+Wir können dabei {reden:reden}
+Du {nicken:nickst} den Auftakt mit.
+Vom {hall:Hall} nur den kurzen Teil.
+So klingt der {bass:Bass} auf Holz.
+Eine Runde Licht an die {bar:Bar}
+Den Filter einen Tick {dumpf:zu}
+Das {holz:Holz} klingt ein wenig hohl.
+Der {bass:Bass} hört sich oben gut an.
+Ein Takt aus dem alten {loop:Loop}
+Den {rille:Knacks} im Vinyl lass ich.
+Wenn die Höhen {hoehen_weg:weg} sind
++ hör ich die {holz:Dielen} mit.
+Der Synthie darf so schief sein.
+Die Lüftung {summen:summt} ein bisschen mit der Platte.
+Ich leg für den auf, der mir den Rücken zeigt.
+Die da hinten unter der Lampe an der {bar:Bar}
++ hab ich den ganzen Abend schon im Blick.
+Ich spiel die {decke:Röhren} mit der anderen Hand.
+Ich will mal sehen, wie das {rot:Rot} von hier
++ bis ganz hinten an die {wand:Wand} geht.
+Ich schieb die {kick:Kick} ein Stück nach vorn
++ und von da hinten hör ich euch {klatschen:klatschen}
+Ich mag das, wenn ihr {reden:redet} und euch dabei
++ im gleichen Tempo weiterdreht.
+Aus zwei Platten wird für einen Takt
++ eine dritte, die ich gerne hätte.
+Ich schieb dir mein {glas:Glas} ein Stück rüber.
+@abend2 Ich hab mich wieder hier oben festgetanzt.
+@85-100 Ich geh noch ein Stück mit nach unten.
+Einmal mit dem {bass:Bass} an der Theke lang
++ bis man ganz am Ende das {glas:Glas} hört.
+Wenn ich die {rille:Nadel} auf die andere Seite setze,
++ fängt die Platte an, die ich eigentlich wollte.
+Die {kick:Kick} hab ich von der Treppe aus erkannt.
+Am liebsten hör ich die {rille:Rille} nach dem letzten Takt.
+Den Bass nehm ich {bass_weg:raus} für den Satz,
++ den du mir vorhin noch sagen wolltest,
++ und erst beim Punkt kommt er {bass_da:zurück}
+Für die hab ich 7 Mark bezahlt, noch mit Hülle.
+
+# hands: finding
+[outfit]
+&gold Kreolen in Gold.
+&muetze Die {muetze:Mütze} sitzt.
+&tuerkis Ich mag das Türkis an dir.
+&muetze Deine {muetze:Mütze} kenn ich vom Treppenabsatz.
+
+# hands: flying
+[aufbau Ausflug]
+Wenn ich die Kick {kick_weg:wegnehme} und du nach unten gehst,
+hörst du immer noch eine.
+Die hab ich aber nicht mehr in der Hand.
+Die ist
+{jetzt:deine}
+[kurz]
+{kick_weg:Weg}
+{jetzt:Deine}
+
+# hands: first
+[aufbau Da]
+Den Bass von
+{jetzt:unten}
+
+# hands: finding
+[aufbau Darunter]
+Wer spielt denn unter uns?
+Wir spielen
+{jetzt:oben}
+
+# hands: flowing
+[aufbau Drehen]
+Für eine der schrägen Röhren oben
+nehm ich die Hand vom Teller.
+Ein Stück daneben.
+Und wieder
+{jetzt:gerade}
+
+# hands: finding
+[aufbau Drumherum]
+Erst mal eine Runde um die Theke.
+Dann
+{jetzt:mittendrin}
+
+# hands: finding
+[aufbau Einmal]
+Einmal gegen den Strich.
+Hier oben läuft
+{jetzt:House}
+
+# hands: finding
+[aufbau Fenster]
+Wo geht denn hier die Sonne auf?
+An der
+{jetzt+bar:Theke}
+
+# hands: finding
+[aufbau Geliehen]
+Der Bass hier ist von unten {bass_weg:geliehen}
+Also
+{jetzt:zurück}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+[aufbau Gipfel Das ganze Haus]
+Die Röhren gehen {dunkel:aus}, eine nach der anderen.
+Nur an der Theke brennt noch Licht.
+Keiner bestellt. Keiner redet.
+Man hört den Keller brummen.
+Meine Hand liegt am Bass.
+Und jetzt das ganze {jetzt:Haus}
+[kurz]
+{dunkel:Aus}.
+Das {jetzt:Haus}
+
+# hands: flying
+[aufbau Gipfel Hülsen]
+Ich hab zwei Hüllen mit der gleichen Nummer.
+Eine ist leer, in der anderen liegen beide Platten.
+Seit Jahren will ich sie ordentlich einsortieren.
+Aber so bleiben die beiden
+{jetzt:zusammen}
+
+# hands: flying
+[aufbau Gipfel Theke]
+Ich wollte mir an der Theke nur ein Glas Wasser holen.
+Dann hat jemand die Platte aufgelegt,
+die ich seit Wochen in jedem Laden suche.
+Und auf einmal war ich wieder ganz
+{jetzt:vorn}
+
+# hands: first
+[aufbau Glanz]
+Ein wenig mehr
+{jetzt+gold:Gold}
+
+[aufbau Hand am Bass]
+Ich hab die Hand am {regler:Bass}.
+Noch nicht.
+Noch nicht.
+{jetzt:Jetzt}
+[kurz]
+{regler:Halt}.
+{jetzt:Jetzt}
+
+# hands: flowing
+[aufbau Knacken]
+Du hörst von unten noch die Kick.
+Die hier klingt ein bisschen anders.
+Die kommt von hier.
+Vom {jetzt+holz:Holz}
+
+# hands: first
+[aufbau Lauf]
+Stab für Stab
+{jetzt+decke:Licht}
+
+[aufbau Letzter Schluck]
+Noch ein {trinken:Schluck}.
+Glas weg.
+{jetzt:Hände frei}
+[kurz]
+{trinken:Prost}!
+{jetzt:Hände}
+
+# hands: flying
+[aufbau Tanz]
+Den Takt von unten hab ich mitgebracht
+und hier auf dem Holz liegt der jetzt anders,
+sobald ich die Hand vom Fader nehme.
+Ein wenig
+{jetzt:quer}
+
+# hands: first
+[aufbau Treppe]
+Von unten
+nach {jetzt:oben}
+
+# hands: flowing
+[aufbau Wer]
+Du kannst den Titel von hier aus lesen.
+Eine Hand über die andere.
+Ich dreh die Hülle mal
+{jetzt:rüber}
+
+# hands: flowing
+[aufbau Zeigen]
+Ich zeig dir die Stelle, die ich meine.
+Das Stück hat hier einen ganz kleinen
+und dahinter einen großen
+{jetzt:Sprung}
+
+# hands: flowing
+[aufbau Zu zweit]
+Das was du von unten noch im Ohr hast,
+kannst du hier ruhig weiterzählen.
+Ich fang an.
+Zähl {jetzt:weiter}
+
+# hands: flying
+[break Ausholen]
+So leise könnt ich es noch eine Weile lassen.
+
+# hands: first
+[break Bar]
+Das {glas:Glas} da.
+
+# hands: flowing
+[break Grün]
+Der {regler:Fader} hat noch Licht.
+
+# hands: finding
+[break Hoch]
+Ich hör den Raum.
+
+# hands: finding
+[break Holz]
+Es {holz:knackt} hier oben.
+
+[break Keller]
+Von unten kommt ein {summen:Bass}.
+Unserer ist es nicht.
+[kurz]
+{summen:Bass}?
+Von wem
+
+[break Stimme]
+Die {stimme:Stimme} ist allein.
+Die schafft das.
+[kurz]
+{stimme:Solo}.
+Reicht.
+
+# hands: flying
+[break Teller]
+Ich hör den {rille:Teller} im Kopfhörer weiterlaufen.
+
+# hands: flowing
+[break Treppe]
+Den Rest hört man unten.
+
+# hands: flowing
+[break Von hier]
+Ein {hall:Hall} bis zur Theke.
+
+# hands: first
+[break Von unten]
+Hörst du unten?
+
+# hands: flying
+[break Wechsel]
+An dem Absatz zwischen beiden Räumen bleib ich oft stehen.
+
+[drop]
+Unten bebt die Decke, das sind wir.
+Das Podest springt, das Geländer hält.
+Und jetzt setzt sich acht Minuten lang keiner hin.
+Wer eben gehen wollte, zieht die Jacke wieder aus.
+Das da meinte ich.
+Überall Holz.
+Ich hol noch eine.
+Das lass ich euch.
+Lange her.
+Passt oben.
+Das tut gut.
+Der geht.
+Eine noch.
+@weiter Die {hihat:Becken} oben halten.
+Jetzt sitz ich wieder hier.
+Das kommt bis zur Treppe.
+Ich bin noch bei der hier.
+Die nächste kann ich noch ein Stück verschieben.
+Die von unten hätte ich auch hier gespielt.
+Wegen der Stelle hab ich die überhaupt dabei.
+Der {bass:Bass} kommt von der anderen Seite wieder.
+Ich hab die {decke:Stäbe} einen Takt zu lang angesehen.
+Da hab ich noch mal Glück gehabt mit der {rille:Seite}
+Die ganze Platte klingt hier oben ein Stück jünger.
+
+# hands: flowing
+[uebergang Alter]
+Von der hier hab ich nur die eine Seite.
+Die andere fängt gerade {tausch:an}
+
+# hands: flying
+[uebergang Antwort]
+Die alte hab ich mit runtergebracht, die neue lag schon hier.
+Geben wir ihr den {tausch:Vortritt}
+
+[uebergang Clap]
+Die Clap ist schon von drüben.
+Jetzt fehlt nur noch der {tausch:Rest}
+
+# hands: finding
+[uebergang Einmal]
+Die ist noch warm.
+Die nächste {tausch:rein}
+
+# hands: flowing
+[uebergang Gegengewicht]
+Deine ist schon eine Weile dabei.
+Jetzt kriegt sie den {tausch:Bass}
+
+[uebergang Im Kopfhörer]
+Seit zehn Minuten läuft sie im Kopfhörer mit.
+Ein Ohr war die ganze Zeit bei ihr.
+Jetzt {tausch:hört ihr sie auch}
+
+# hands: flowing
+[uebergang Oben]
+Die eine nehm ich mit nach unten.
+Die andere lass ich {tausch:oben}
+
+# hands: flowing
+[uebergang Reste]
+So viel lass ich von der alten übrig.
+Platz für die {tausch:neue}
+
+# hands: flowing
+[uebergang Tresen]
+Den letzten Takt noch zur Theke.
+Dann den Fader {tausch:rüber}
+
+# hands: flying
+[uebergang Tür]
+Ich lass die eine an der anderen vorbei.
+Der eine Fader bleibt noch da.
+Den zweiten ganz {tausch:auf}
+
+# hands: flying
+[uebergang Unterbrechung]
+Ich leg dir die neue so spät dazu, dass sie den letzten Ton
+von der anderen noch {tausch:mitkriegt}
+
+[uebergang Verwandt]
+Die beiden sind verwandt.
+Man hört es am {tausch:Bass}
+
+# hands: flying
+[uebergang Warten]
+Bis hier hätte ich beide bis zum Ende spielen können.
+Jetzt hat eine genug.
+Welche {tausch:bleibt}

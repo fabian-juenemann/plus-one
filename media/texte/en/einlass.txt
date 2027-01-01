@@ -1,0 +1,55 @@
+raum: kstreet
+[einlass 1]
+Feel {tor:safe}
+[einlass 2]
+Let us {tor:in}
+[einlass 3]
+The door is {tor:open}
+[einlass 4]
+I saved you a {tor:spot}
+[einlass 5]
+Leave the gate {tor:open}
+[einlass 6]
+One at a time, come {tor:in}
+[einlass 7]
+All hands on deck. Step {tor:inside}
+[einlass 8]
+Pass the case in {tor:first}
+[einlass 9]
+One stamp and we are {tor:in}
+[einlass 10]
+The next set starts {tor:here}
+[einlass 11]
+Let the last few dancers {tor:through}
+[einlass 12]
+I have the key. Push the door {tor:open}
+
+[einlass 13]
+Here we {tor:go}
+[einlass 14]
+Come on {tor:in}
+[einlass 15]
+After {tor:you}
+[einlass 16]
+You {tor:first}
+[einlass 17]
+This {tor:way}
+[einlass 18]
+Case {tor:first}
+[einlass 19]
+One by {tor:one}
+[einlass 20]
+Door {tor:opens}
+[einlass 21]
+In you {tor:go}
+
+# Acht Finger und der Daumen auf beiden Tastaturen.
+[einlass 22]
+Final {tor:step}
+[einlass 23]
+Claps {tor:hit}
+[einlass 24]
+Spin {tor:late}
+
+[einlass 25]
+Needle {tor:lands}

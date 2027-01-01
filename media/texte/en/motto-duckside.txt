@@ -1,0 +1,92 @@
+raum: kstreet
+[ankommen]
+Meet me by the {mond:moon}.
+Mind the cable on the landing pad.
+Deck two calling Earth.
+The window is round tonight.
+No air out there. Plenty in here.
+I think our pilot is a duck.
+First night in orbit.
+That little blue dot is home.
+
+[groove]
+The {mond:moon} is swinging on its wire.
+Did you hear a quack in the left monitor?
+Check the pressure in the {bass:bass} bin.
+The {rille:needle} leaves a trail in the dust.
+I can see the river from up here.
+Radio {dumpf:silence}.
++ A voice under a blanket.
++ We have {hoehen_da:contact}.
+One small step to the left.
+No gravity and I still have sore feet.
+Your drink is floating out of the cup.
+I caught a drop of water in my hand.
+A {hall:tail} as long as a comet.
+Eight minutes for an {echo:answer}.
+The {ente:duck} is in charge of the landing.
+All that sky and one tiny lamp.
+Our street is a thread of gold.
+Blue light in the cabin.
+Hold the wheel steady.
+A slow turn past the window.
+The wings are level now.
+Hands on the rail.
+The {hihat:hats} tick like a gauge.
+The floor has a tide of its own.
+Half a tank left.
+Is that a leak or the {hihat:hi-hat}?
+Wait for my {nicken:nod}.
+Somebody left a map in the sleeve.
+The ground is a very long way down.
+There is a crack in the silence.
+Let the signal {echo:repeat}.
+I can hear my breath inside the helmet.
+The stars turn when I touch the {regler:dial}.
+Nobody brought a flag.
+The smallest light is coming closer.
+One more lap round the block.
+One beat behind the signal.
+Our landing gear is a pair of trainers.
+I see the edge of the city.
+The return ticket says Sunday.
+Leave the cabin light on.
+Two green lights and a yellow beak.
+Even the dust moves in circles.
+
+[drop]
+We have landed.
+That was the {kick:touchdown}.
+Look at the {mond:moon} now.
+Gravity is back.
+All feet on the {boden:ground}.
+
+[aufbau Signal]
+Can you hear me?
+Give me a sign.
+One clear {jetzt:beat}
+[kurz]
+Do you {jetzt:copy}
+[aufbau Dust]
+I can see the tracks from our last trip.
+Raise a little {jetzt:dust}
+[aufbau Orbit]
+The window is filling with light.
+Another turn and we are facing the {jetzt:sun}
+[aufbau Gipfel Landing]
+From up here the whole city fits on a record.
+I can cover my street with my thumb.
+I take my hand away.
+There is a light in the old window.
+Take us {jetzt:home}
+[break Signal]
+Let the {echo:signal} fade out.
+We can drift a little.
+[break Flight]
+All the lights are off.
+The only sound is the fan in the suit.
+[uebergang Switch]
+Deck one, stand by.
+Deck two, take {tausch:over}
+[uebergang Earth]
+Change course for {tausch:Earth}

@@ -1,0 +1,58 @@
+raum: ueberall
+
+# hands: first
+[ansage]
+Jetzt <titel>.
+Dann <name>.
+Noch <takte> Takte.
+Die da noch.
+Eine hab ich.
+Danach die.
+
+# hands: finding
+[ansage]
+Ich nehm <titel>.
+Gleich <titel>.
+<titel> danach.
+Weiter mit <name>.
+Die nächste liegt.
+Die zweite liegt da.
+Dann auf <bpm>.
+Die von <name>.
+<takte> Takte Platz.
+
+# hands: flowing
+[ansage]
+Danach kommt <titel>.
+Vom anderen Teller gleich <titel>.
+Die von <name> als Nächstes.
+Dann die Seite von <name>.
+Als Nächstes <titel>.
+Die da ist von <name>.
+Ich hör schon <titel>.
+<titel> hab ich noch.
+Erst mal reinhören.
+Die nächste hab ich schon.
+Die nächste läuft mit <bpm>.
+Noch <takte> Takte von der hier.
+Die andere leg ich dazu.
+
+# hands: flying
+[ansage]
+Ich hab <titel> im Kopfhörer.
+Für die da hinten spiel ich gleich <titel>.
+Eigentlich wollte ich <titel> erst später spielen.
+Auf dem anderen Teller ist <titel> dran.
+<titel> von <name> passt mir hier rein.
+Ich such schon den Anfang von <titel>.
+Die von <name> hab ich mir bis jetzt aufgehoben.
+Mit <titel> wollte ich eigentlich anfangen.
+Du hast vorhin nach <name> gefragt.
+Die nächste steht noch in der falschen Hülle.
+Beim nächsten Wechsel geh ich auf <bpm>.
+Einen Moment hör ich für euch schon mal vor.
+Ich hab die nächste am ersten Ton erkannt.
+Die hier lass ich noch ein Stück allein.
+Da ist noch eine, die ich dir vorspielen wollte.
+Die hörst du sonst immer nur bei mir zu Hause.
+Die Seite nachher hatte ich schon wieder eingepackt.

@@ -1,0 +1,255 @@
+raum: barn
+[ankommen]
+Who ran the power out here?
+I can hear the generator.
+Mind the cable in the grass.
+Give me a second with this {regler:fader}.
+I see eight good reasons to start.
+The grass is still wet.
+One dry sleeve left.
+Help me lift this end.
+Keep that lead off the ground.
+Pass me a spare plug.
+[groove]
+The left speaker is sinking into the mud.
+A little bass for the back row.
+The {rille:needle} picks up every single step.
+Someone hold this table still.
+My shoes are keeping half the field.
+Easy on the {bass:bass}. The tape is peeling.
+Pick a dry patch and call it a dance floor.
+There is grass in the spare cable bag.
+One deck, two plugs and a very long lead.
+That low hum is in the key of the generator.
+The {kick:kick} sounds better a few steps back.
+My whole set fits in one shopping bag.
+Let me play the B side before we pack up.
+No walls out here to catch the {echo:echo}.
+On three, give me a {klatschen:clap}.
+The little box is doing all the work.
+One long lead in the grass.
+A leaf on the {rille:needle}.
+The little dog has found a dry seat.
+The left side of the table is level now.
+Lean on this end.
+Let that {kick:kick} hit the field.
+A little sand in the case.
+Can you reach that end?
+The wind is on our side.
+I just caught a sleeve with my elbow.
+Give the {regler:fader} a little tap.
+That hiss is the wet grass under your feet.
+An empty case makes a good seat.
+The grass has a little dance floor stamped into it.
+The last row is a man on a bike.
+My hands are cold. The little amp is warm.
+I used to test these records in my kitchen.
+Listen to that patch of tin on the table.
+The kick makes a ripple in the puddle.
+The yellow tape is holding.
+Eight hands and a spare lead.
+The man with the bike has put the stand down.
+One hand on the table while I change sides.
+Can you hear the {hihat:hats} over the wind?
+The box leans left when we all step right.
+The handle on the case is coming off.
+Hang your jacket on the back of the chair.
+The first light on the mixer is green.
+If you hold that corner I can let go.
+The power cable runs past the last tree.
+We could fit the whole front row on this blanket.
+Somebody brought the good extension lead.
+I know that voice in the grass.
+The first {echo:echo} came from the other side of the road.
+There is a little line of boots by the case.
+The {bass:bass} travels further than we thought.
+The end of the field is starting to move.
+Did you hear the spoon against the cup?
+One more seat on this side.
+The kettle takes more power than the whole set.
+Three dry steps to the other deck.
+Keep the paper sleeves under the case.
+That was a duck, not the hi-hat.
+The smallest speaker gets the biggest cheer.
+[aufbau Mud]
+Keep both feet in the grass.
+One {nicken:nod} will do.
+{jetzt:Now}
+[aufbau Lead]
+one lead
+one {jetzt:beat}
+[aufbau Grass]
+hands in the grass
+{jetzt:stand}
+[aufbau Hands]
+Hold the table still.
+Give me one free {jetzt:hand}
+[aufbau Balance]
+The box leans left.
+Everybody lean {jetzt:right}
+[aufbau Tape]
+Wrap it once.
+Wrap it twice.
+Will it {jetzt:hold}
+[aufbau Field]
+From the first patch of grass
+to the very last {jetzt:tree}
+[aufbau Power]
+The little light goes red.
+Pull it {jetzt:back}
+[aufbau Lift]
+We can do this with eight people.
+Lift on {jetzt:three}
+[aufbau Step]
+One small step to the side.
+Miss the {jetzt:puddle}
+[aufbau Case]
+Put the lid down.
+Feel it start to {jetzt:shake}
+[aufbau Sleeve]
+Hold that sleeve against the wind.
+Let it {jetzt:go}
+[aufbau Heel]
+What do you feel in the heel of your shoe?
+{jetzt:Bass}
+[aufbau Hum]
+Listen to the motor.
+Find the {jetzt:note}
+[aufbau Wire]
+A hand on the plug.
+A hand on the {jetzt:switch}
+[aufbau Lamp]
+That little green light.
+Let it {jetzt:glow}
+[break Cable]
+Listen to that hum.
+[break Feet]
+rest a hand
+[break Ease]
+feel the air
+[break Field]
+Here comes the wind.
+[break Steam]
+Let the cup cool down.
+[break Sky]
+I can hear a bird.
+[break Dust]
+Brush the sleeve off.
+[break Wind]
+Hold the paper down.
+[break Mud]
+There is mud on my heel.
+[drop]
+@weiter Let the next {kick:kick} find a dry spot.
+@weiter Keep the {bass:bass} out here a little longer.
+@weiter A second {kick:kick} for the back row.
+@weiter Keep that little {loop:loop} alive.
+@weiter Send a {klatschen:clap} across the grass.
+@weiter Let the {hihat:hats} catch the wind.
+@weiter Give that loose {regler:dial} another turn.
+@weiter One more {nicken:nod} from the back.
+@weiter Leave the {bass:bass} on the grass.
+@weiter Follow the {melodie:piano} through the field.
+[uebergang Field]
+Keep the cable clear of my feet.
+Time to {tausch:switch}
+[uebergang Land]
+a lead {tausch:fades}
+[uebergang Step]
+side to {tausch:side}
+[uebergang Left]
+lean {tausch:left}
+[uebergang Hand]
+the other {tausch:hand}
+[uebergang Cable]
+Pass the loose {tausch:end}
+[uebergang Book]
+Save my place.
+Turn the {tausch:page}
+[uebergang Grass]
+Pass the sleeve across the {tausch:grass}
+[uebergang Corner]
+Hold the table.
+Change {tausch:ends}
+[uebergang First]
+Time for the other {tausch:side}
+[ausklang]
+Stay for one more side.
+We can pack the little speaker last.
+Who has the roll of yellow tape?
+I have mud on the cue sheet.
+Leave me one cable for the ride home.
+The sun can take the next shift.
+We made a floor out of wet grass.
+That last {echo:echo} belongs to you.
+Put the record back in the blue sleeve.
+I can hear the road again.
+Take a corner of the table.
+Same place next time?
+[groove]
+a leaf falls
+a {regler:fader} slides
+a lead snakes in
+a knee sinks
+sand lands on a deck
+I kneel in the sand.
+A dog sits down.
+The tea is hot.
+I lift the lid.
+The desk is level.
+The {rille:needle} slips.
+A kite drifts in.
+The rain holds off.
+I feel a drop.
+A tin lid rattles.
+The field is soft.
+I hear the kettle.
+The lid fits.
+I fold a napkin.
+The tent leans.
+Mina nods twice.
+That knot holds.
+I test the switch.
+The plug fits.
+The fuse is fine.
+A zip gets stuck.
+The amp starts to buzz.
+I find a dry sock.
+We tie a loose end.
+The lead runs east.
+I feel the kick here.
+One duck waddles off.
+The {regler:dial} sticks at six.
+The case is a seat now.
+A light breeze lifts the map.
+The spare {rille:record} stays dry.
+The jack slides right in.
+We need a longer lead.
+The {bass:bass} ripples in my tea.
+I can hear a quiet hiss.
+The next bus goes by empty.
+We borrowed two milk crates.
+My thumb fits in that dent.
+Karo dances barefoot.
+The dogs have the best spot by the box.
+A bit of tape keeps the lid from buzzing.
+That crackle is the handle on the kettle.
+On the left, three boots and one wet sock.
+Mina counts to four, then lets the lead go.
+The last peg in the grass is a bent spoon.
+Who packed a whole loaf but no knife?
+Did somebody bring a second pair of socks?
+The sun hits the kettle, then the decks.
+My spare shirt is keeping the speaker dry.
+I still have a receipt for that tiny amp.
+The mud squelches in time with the {kick:kick}.
+
+[outfit]
+&muetze Your hat just caught a drop of rain.
+&muetze Keep that hat on in this wind.
+&brille I can see the field in your glasses.
+&brille My whole set fits in those lenses.
+&zopf Your braid swings on the offbeat.
+&zopf There is a blade of grass in your braid.
+&faecher Can you fan the steam off my glasses?
+&faecher That fan is beating the wind.

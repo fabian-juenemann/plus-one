@@ -1,0 +1,14 @@
+.letzter-griff {
+  position:fixed; z-index:58; display:flex; align-items:center; gap:1em; top:10.1vh; left:50%;
+  transform:translateX(-50%); padding:.55em .9em; border:1px solid #e8c27860; background:#1b1714ee;
+  color:#fff6e6; box-shadow:0 6px 21px #0e09073b; font:500 clamp(13px,1.18vw,21px)/1.2 system-ui,sans-serif;
+  white-space:nowrap; pointer-events:auto
+}
+.letzter-griff strong { font-size:.8em; letter-spacing:.09em; text-transform:uppercase }
+.letzter-griff button { border:1px solid #e8c27862; background:#352a20; color:#ffe09f; cursor:pointer;
+  font:inherit; padding:.48em .8em; white-space:pre }
+.letzter-griff button:focus-visible, .letzter-griff button:hover { color:#120c00; background:#ffe09f }
+@media(max-width:640px) {
+  .letzter-griff { font-size:clamp(10px,2.4vw,14px); gap:.5em; padding:.4em }
+  .letzter-griff strong { display:none }
+}

@@ -1,0 +1,2858 @@
+/* TAKTIL | Der erste Blick vom Pult
+   Das Menü bleibt auf Höhe der Plattenspieler. In allen Räumen hat die
+   schwarze Tafel bei 1920 × 1200 dieselbe Mitte bei (960, 430). */
+
+#einlass {
+  --plakat-russ: #090a0d;
+  --plakat-kante: #1a1b22;
+  --plakat-linie: rgb(255 249 235 / .24);
+  --plakat-linie-stark: #535661;
+  --plakat-papier: #f7f5ef;
+  --plakat-leise: #dedce0;
+  --plakat-gelb: #ffda53;
+  --plakat-grotesk: "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  --plakat-mono: "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  --plakat-groesse-meta: clamp(12px, min(1vw, 1.8vh), 24px);
+  --plakat-groesse-klein: clamp(14px, min(1.14vw, 2.03vh), 28px);
+  --plakat-groesse-zeile: clamp(18px, min(1.64vw, 2.96vh), 42px);
+  --plakat-groesse-haupt: clamp(23px, min(2.1vw, 3.8vh), 54px);
+  --plakat-zeit: 165ms;
+  --plakat-rand: clamp(20px, min(2.15vw, 3.7vh), 64px);
+  --pult: clamp(305px, 30vw, 830px);
+  --bild: min(100vw, 160vh);
+  --saum: clamp(20px, min(4vw, 6.4vh), 118px);
+  --kopf: clamp(48px, 7.5vh, 124px);
+  --zeile: clamp(32px, 5.06vh, 86px);
+  --ton: 255 181 126;
+  --akzent: rgb(var(--ton));
+
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--plakat-russ);
+  color: var(--plakat-papier);
+  cursor: auto;
+  user-select: none;
+  font: 500 var(--plakat-groesse-klein)/1.28 var(--plakat-grotesk);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#einlass *,
+#einlass *::before,
+#einlass *::after {
+  box-sizing: border-box;
+}
+
+#einlass [hidden] {
+  display: none !important;
+}
+
+#einlass :where(.plakat-druck) button {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+#einlass button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+#einlass button:focus-visible {
+  outline: 2px solid var(--akzent);
+  outline-offset: -3px;
+}
+
+
+#einlass:is([data-raum="kstreet"], [data-raum="trezor"]) { --ton: 119 207 255 }
+#einlass:is([data-raum="rombus"], [data-raum="globe"]) { --ton: 255 184 102 }
+#einlass:is([data-raum="kisskat"], [data-raum="sunrise"]) { --ton: 255 140 187 }
+#einlass:is([data-raum="housegarden"], [data-raum="elise-yard"]) { --ton: 145 225 185 }
+#einlass:is([data-raum="waterbridge"], [data-raum="elise-indoor"]) { --ton: 115 225 218 }
+#einlass[data-raum="berghall"] { --ton: 187 171 255 }
+
+/* 1. Bühnen-Übergangsebene hinter dem Plakat (für wechsel.js) */
+#einlass .plakat-hinten {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#einlass .plakat-licht {
+  position: relative;
+  width: min(100vw, 160vh);
+  height: min(100vh, 62.5vw);
+}
+
+#einlass .plakat-vorn,
+#einlass .plakat-strom {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+#einlass .plakat-vorn {
+  background: #080508;
+}
+
+#einlass .plakat-strom {
+  background: #050306;
+}
+
+/* Raumwechsel. Das Foto bleibt bis zum ersten echten Bühnenbild sichtbar. */
+#einlass .plakat-aufbau {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: end;
+  align-items: center;
+  column-gap: 1em;
+  padding: 0 max(6vw, 50vw - clamp(210px, 17vw, 390px)) max(4vh, env(safe-area-inset-bottom));
+  background: linear-gradient(0deg, #050609fa, #050609d9 max(17vh, 105px), transparent max(42vh, 215px));
+  outline: none;
+}
+#einlass .plakat-aufbau[data-foto="wartet"] { background-color: rgb(9 10 13 / .9) }
+@media (prefers-reduced-motion: no-preference) {
+  #einlass .plakat-aufbau { transition: background-color 180ms ease-out }
+}
+#einlass .plakat-aufbau h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 .45em;
+  font: 600 clamp(26px, min(3vw, 5vh), 62px)/1.08 var(--plakat-grotesk);
+  letter-spacing: -.035em;
+  text-shadow: 0 2px 14px #000;
+}
+#einlass .plakat-aufbau progress {
+  grid-column: 1 / -1;
+  appearance: none;
+  border: 0;
+  min-width: 0;
+  width: 100%;
+  height: clamp(3px, .34vh, 6px);
+  color: var(--akzent);
+  background: rgb(255 255 255 / .26);
+}
+#einlass .plakat-aufbau progress::-webkit-progress-bar { background: transparent }
+#einlass .plakat-aufbau progress::-webkit-progress-value { background: var(--akzent) }
+#einlass .plakat-aufbau progress::-moz-progress-bar { background: var(--akzent) }
+#einlass .plakat-aufbau p { margin: 0; color: var(--plakat-leise) }
+#einlass .plakat-aufbau button {
+  min-height: 44px;
+  white-space: nowrap;
+  margin-right: -.55em;
+  padding: .8em .55em;
+  border: 0;
+  background: transparent;
+  color: var(--plakat-leise);
+  font: 500 var(--plakat-groesse-meta)/1.3 var(--plakat-grotesk);
+  cursor: pointer;
+}
+#einlass .plakat-aufbau button:is(:hover, :focus-visible) { color: var(--akzent) }
+
+/* 2. Plakatblatt (Ziel von abreissen(druck, ruhig)) */
+#einlass .plakat-druck {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  background: var(--plakat-russ);
+  transition: opacity var(--plakat-zeit) ease;
+}
+
+#einlass .plakat-druck[data-laedt="true"] {
+  opacity: 0.78;
+}
+
+#einlass .plakat-blatt {
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+}
+
+#einlass .plakat-buehne {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+#einlass .plakat-foto-alt,
+#einlass .plakat-foto,
+#einlass .plakat-lichtfall {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Die feste Tafel folgt dem neuen Foto, auch wenn ihre Schrift wechselt. */
+#einlass .plakat-foto,
+#einlass .plakat-orttafel-slot { transition: opacity 380ms ease-out }
+#einlass .plakat-foto[data-laedt="true"] { opacity: 0; transition: none }
+#einlass .plakat-buehne:has(.plakat-foto[data-laedt="true"]) .plakat-orttafel-slot {
+  opacity: 0;
+  transition: none;
+}
+
+/* Leselicht nur am Rand. Die Gäste unter dem Schild bleiben frei. */
+#einlass .plakat-lichtfall {
+  display: none;
+}
+
+#einlass[data-seite="start"] .plakat-lichtfall {
+  display: block;
+  --pultschatten: linear-gradient(0deg, #060609fc, #070709e8 11%, #09090bc9 18%, transparent 27%);
+  background:
+    radial-gradient(ellipse 42vw 21vh at 9% 4%, #060609a1, transparent),
+    linear-gradient(180deg, #030306de, #06060993 9%, transparent 23%),
+    var(--pultschatten);
+}
+
+#einlass .sr-nur,
+#einlass .plakat-kicker {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+/* Schrift direkt auf dem fotografierten Schild, auch bei Balken links
+   oder oben. Die Leuchtkante gehört ausschließlich den Buchstaben. */
+#einlass .plakat-orttafel-slot {
+  position: absolute;
+  top: calc(50% - var(--bild) * .08854167);
+  left: 50%;
+  width: calc(var(--bild) * .335);
+  height: calc(var(--bild) * .079);
+  transform: translate(-50%, -50%);
+}
+
+#einlass[data-seite="start"] .plakat-orttafel-slot {
+  width: calc(var(--bild) * .49);
+}
+
+/* Am oberen Fotorand. Ohne Einfluss auf Liste, Pultuhr und Lernziel. */
+#einlass[data-seite="karriere"] .plakat-zugabe {
+  position: absolute;
+  top: calc(50% - var(--bild) * .3125);
+  left: var(--bildmitte);
+  transform: translateX(-50%);
+  width: var(--bild);
+  margin: 0;
+  padding: .48em .65em .92em;
+  pointer-events: none;
+  font: 600 var(--plakat-groesse-klein)/1.23 var(--plakat-grotesk);
+  text-align: center;
+  text-wrap: balance;
+  color: #fffaf0;
+  background: linear-gradient(#08090def 0 78%, transparent);
+}
+#einlass .plakat-buehne:has(.plakat-foto[data-laedt="true"]) .plakat-zugabe { visibility: hidden }
+@media (max-width: 820px) {
+  #einlass[data-seite="karriere"] .plakat-zugabe {
+    top: 0;
+    left: 50%;
+    width: var(--kleinbild);
+    padding-block: .22em .55em;
+  }
+}
+
+#einlass .plakat-orttafel,
+#einlass .plakat-schild {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+#einlass .plakat-schild {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--bild) * .010);
+}
+
+#einlass .plakat-stadt {
+  display: flex;
+  align-items: center;
+  gap: 1.4em;
+  color: var(--akzent);
+  font: 600 calc(var(--bild) * .012)/1 var(--plakat-grotesk);
+  letter-spacing: .52em;
+  text-indent: .52em;
+  text-transform: uppercase;
+  text-shadow: 0 0 .75em rgb(var(--ton) / .4);
+}
+
+#einlass .plakat-stadt::before,
+#einlass .plakat-stadt::after {
+  content: "";
+  width: 2.45em;
+  height: 1px;
+  background: currentColor;
+  opacity: .7;
+}
+
+#einlass .plakat-metall {
+  width: 100%;
+  height: 59%;
+  fill: none;
+  stroke: #fff3dc;
+  stroke-width: 6;
+  stroke-linejoin: bevel;
+  stroke-linecap: square;
+  filter: drop-shadow(0 0 2px rgb(var(--ton) / .48)) drop-shadow(0 0 13px rgb(var(--ton) / .31));
+  transition: stroke var(--plakat-zeit);
+}
+
+#einlass button.plakat-orttafel:hover .plakat-metall { stroke: var(--akzent) }
+
+#einlass .plakat-saal {
+  font: 500 min(2.6vw, 4.1vh)/1 var(--plakat-grotesk);
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+
+/* Unterseiten. Die Mischpultspalte darf bei großen Listen rollen. */
+#einlass .plakat-leiste {
+  width: var(--pult);
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: var(--kopf) auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  text-shadow: 0 1px 5px #000b;
+}
+
+#einlass .plakat-kopf {
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  padding-left: var(--plakat-rand);
+  font: 600 var(--plakat-groesse-meta)/1.2 var(--plakat-mono);
+}
+
+#einlass .plakat-ortmarke,
+#einlass .plakat-zurueck {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  gap: .85em;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+#einlass .plakat-ortmarke::before {
+  content: "";
+  width: .56em;
+  aspect-ratio: 1;
+  background: var(--akzent);
+  border-radius: 100%;
+  box-shadow: 0 0 1em rgb(var(--ton) / .65);
+}
+
+#einlass .plakat-werkzeug {
+  position: absolute;
+  inset: 0 var(--saum) auto auto;
+  height: var(--kopf);
+  text-shadow: 0 2px 6px black;
+}
+
+#einlass .plakat-werkzeug,
+#einlass #sprache {
+  display: flex;
+  align-items: center;
+  flex: none;
+  order: 2;
+}
+
+#einlass .plakat-gast {
+  max-width: min(23vw, 24ch);
+  padding-inline: .5em;
+  margin-right: 1.7em;
+  min-height: 38px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--plakat-papier);
+}
+
+#einlass #sprache::before {
+  content: "F2";
+  padding: .19em .36em;
+  margin-right: .55em;
+  border: 1px solid #fff7;
+  border-radius: 3px;
+  font-weight: 400;
+  color: var(--plakat-leise);
+}
+
+#einlass #sprache button {
+  min-height: 38px;
+  min-width: 2.4em;
+  text-align: center;
+  color: var(--plakat-leise);
+}
+
+#einlass #sprache .plakat-trenn { color: #c3c2ca }
+#einlass #sprache button[aria-pressed="true"],
+#einlass #sprache button:hover,
+#einlass .plakat-kopf button:hover,
+#einlass button.plakat-orttafel:hover,
+#einlass .plakat-titelknopf:hover {
+  color: var(--akzent);
+}
+
+#einlass #sprache button[aria-pressed="true"] {
+  text-decoration: underline 2px;
+  text-underline-offset: .42em;
+}
+
+/* Das eigene Schriftbild des Spiels bleibt als Signatur erhalten. */
+#einlass .plakat-titelblock {
+  grid-row: 2;
+  padding-bottom: 1.7vh;
+  display: flex;
+  align-items: center;
+  padding-inline: var(--plakat-rand);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+#einlass .plakat-titelknopf {
+  width: 100%;
+  transition: color var(--plakat-zeit);
+}
+
+#einlass .plakat-titel {
+  margin: 0;
+  font: 700 clamp(23px, min(2.2vw, 4.1vh), 58px)/1.2 var(--plakat-grotesk);
+  letter-spacing: -.04em;
+  overflow-wrap: anywhere;
+}
+
+#einlass .plakat-druckstock {
+  display: block;
+  width: 100%;
+  height: clamp(36px, 5.9vh, 90px);
+  fill: currentColor;
+}
+
+#einlass .plakat-druck button { text-shadow: inherit }
+#einlass .plakat-kopf .plakat-gast { max-width: 22vw }
+#einlass .plakat-satz { margin: 0; color: var(--plakat-papier); text-wrap: balance }
+
+#einlass .plakat-koerper {
+  grid-row: 3;
+  min-height: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--plakat-linie-stark) transparent;
+  scrollbar-width: thin;
+  scroll-padding-block: .45vh;
+}
+
+#einlass .plakat-vorspann {
+  margin: .7vh var(--plakat-rand) 2vh;
+}
+
+#einlass .plakat-vorspann-titel {
+  margin: 0 0 .4em;
+  font: 600 var(--plakat-groesse-zeile)/1.19 var(--plakat-grotesk);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+
+#einlass .plakat-vorspann-zeile {
+  margin: .65em 0;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+#einlass .plakat-vorspann-zeile.leise { color: var(--plakat-leise) }
+#einlass .plakat-vorspann-titel.gelb,
+#einlass .plakat-vorspann-zeile.meldung { color: var(--akzent) }
+
+/* Ein kurzer Pegelausschlag markiert den gewählten Kanal. Die Namen
+   rücken nur optisch ein. Mausziele und Zeilenhöhe bleiben unverändert. */
+#einlass .plakat-reihe {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-height: var(--zeile);
+  padding-right: var(--plakat-rand);
+  color: #e3e3e6;
+}
+
+#einlass .plakat-reihe[data-trenner="luft"] { margin-top: 1vh }
+#einlass .plakat-reihe[data-trenner="linie"] { margin-top: 1.8vh }
+
+#einlass .plakat-reihe[data-trenner="linie"]::before {
+  content: "";
+  position: absolute;
+  inset: -.9vh var(--plakat-rand) auto;
+  height: 1px;
+  background: var(--plakat-linie);
+  pointer-events: none;
+}
+
+#einlass .plakat-reihe[data-stufe="haupt"] {
+  min-height: calc(1.23 * var(--zeile));
+  color: var(--plakat-papier);
+}
+
+#einlass .plakat-reihe[data-stufe="neben"] {
+  min-height: calc(.84 * var(--zeile));
+  color: #c9cbd1;
+}
+
+#einlass .plakat-reihe[data-gesperrt="true"] { color: #adb0bc }
+#einlass .plakat-reihe[data-rolle="neu"] { color: var(--akzent) }
+
+#einlass .plakat-zeile,
+#einlass .plakat-weg-knopf {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  gap: .65em;
+  padding: .25em 0 .25em var(--plakat-rand);
+}
+
+#einlass .plakat-zeile-name {
+  font: 600 var(--plakat-groesse-zeile)/1.14 var(--plakat-grotesk);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+  transition: transform var(--plakat-zeit) ease-out;
+}
+
+#einlass .plakat-reihe[data-stufe="haupt"] .plakat-zeile-name {
+  font-size: var(--plakat-groesse-haupt);
+  font-weight: 700;
+  letter-spacing: -.04em;
+}
+
+#einlass .plakat-reihe[data-stufe="neben"] .plakat-zeile-name {
+  font-size: clamp(16px, min(1.39vw, 2.45vh), 35px);
+  font-weight: 500;
+}
+
+#einlass .plakat-zeile-info,
+#einlass .plakat-nebenknopf,
+#einlass .plakat-wertknopf {
+  max-width: 49%;
+  min-width: 0;
+  text-align: right;
+  font: 500 var(--plakat-groesse-meta)/1.26 var(--plakat-mono);
+  color: var(--plakat-leise);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+#einlass .plakat-zeile-info:empty { display: none }
+#einlass .plakat-nebenknopf {
+  flex: 0 0 auto;
+  min-width: 3em;
+  padding-left: 1em;
+}
+
+#einlass .plakat-regler {
+  display: flex;
+  flex: 0 0 auto;
+  max-width: 60%;
+  align-items: stretch;
+}
+
+#einlass .plakat-wertknopf {
+  text-align: center;
+  min-width: 4.5ch;
+}
+
+#einlass .plakat-schrittknopf {
+  text-align: center;
+  width: clamp(30px, 2.7vw, 54px);
+  color: var(--akzent);
+  font: 500 var(--plakat-groesse-zeile)/1 var(--plakat-mono);
+}
+
+#einlass .plakat-regler button:hover,
+#einlass .plakat-nebenknopf:hover {
+  background: rgb(var(--ton) / .16);
+  color: white;
+}
+
+#einlass .plakat-treffer {
+  background: rgb(var(--ton) / .25);
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: .12em;
+}
+
+#einlass .plakat-weg-knopf {
+  width: 100%;
+  min-height: var(--zeile);
+  padding-right: var(--plakat-rand);
+}
+
+#einlass .plakat-reihe[data-aktiv="true"],
+#einlass .plakat-weg-knopf[aria-current="true"] {
+  color: var(--akzent);
+  background: linear-gradient(90deg, rgb(var(--ton) / .16), rgb(var(--ton) / .04) 64%, transparent);
+}
+
+#einlass .plakat-reihe[data-aktiv="true"] :is(.plakat-zeile-info, .plakat-nebenknopf, .plakat-wertknopf) {
+  color: var(--plakat-papier);
+}
+
+#einlass .plakat-zeile[aria-current="true"] .plakat-zeile-name {
+  transform: translateX(.26em);
+}
+
+#einlass .plakat-zeile[aria-current="true"]::before {
+  content: "";
+  position: absolute;
+  left: calc(.4 * var(--plakat-rand));
+  width: calc(.56 * var(--plakat-rand));
+  height: 1.3em;
+  background:
+    linear-gradient(currentColor 0 0) 0 center / 15% 34%,
+    linear-gradient(currentColor 0 0) 33% center / 15% 74%,
+    linear-gradient(currentColor 0 0) 67% center / 15% 100%,
+    linear-gradient(currentColor 0 0) 100% center / 15% 54%;
+  background-repeat: no-repeat;
+  animation: taktil-pegel .32s ease-out;
+}
+
+@keyframes taktil-pegel {
+  0% { transform: scaleY(.18) }
+  52% { transform: scaleY(1.32) }
+  100% { transform: scaleY(1) }
+}
+
+/* Der reguläre Tastaturfokus auf der gewählten Zeile hat eine eigene
+   senkrechte Marke. Tab-Fokus auf anderen Knöpfen behält seinen Rahmen. */
+#einlass .plakat-zeile[aria-current="true"]:focus-visible {
+  outline: none;
+  box-shadow: inset 3px 0 var(--akzent);
+}
+
+#einlass .plakat-weg-knopf:hover,
+#einlass .plakat-zeile:hover .plakat-zeile-name { color: white }
+
+#einlass .plakat-zusatz {
+  padding: 1vh var(--plakat-rand) .8vh;
+}
+
+#einlass .plakat-kurzweg {
+  display: block;
+  width: 100%;
+  min-height: 32px;
+  padding-block: .4em;
+  color: var(--plakat-leise);
+  font: 500 var(--plakat-groesse-meta)/1.25 var(--plakat-mono);
+}
+
+#einlass .plakat-kurzweg:hover { color: var(--akzent) }
+
+/* Seiten mit Schaltflächen, virtuellen Tasten und Übungen. Die gelbe
+   Fingerhilfe entspricht dem Wortlaut der Lektionen in beiden Sprachen. */
+#einlass .plakat-aktion-knopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: clamp(44px, 6vh, 74px);
+  padding: 0 16px;
+  margin-top: 8px;
+  background: var(--akzent);
+  color: var(--plakat-russ);
+  font: 700 var(--plakat-groesse-zeile)/1.1 var(--plakat-grotesk);
+  letter-spacing: -0.03em;
+}
+
+#einlass .plakat-aktion-knopf:focus-visible {
+  outline: 3px solid var(--plakat-russ);
+  outline-offset: -4px;
+}
+
+#einlass .plakat-blaettern {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--plakat-linie);
+  padding-top: 8px;
+}
+
+#einlass .plakat-blaettern button {
+  min-height: 36px;
+  font: 700 var(--plakat-groesse-meta)/1.1 var(--plakat-mono);
+  color: var(--akzent);
+}
+
+#einlass .plakat-blaettern button:last-child {
+  text-align: right;
+}
+
+#einlass .plakat-blaettern span {
+  font: 600 var(--plakat-groesse-meta)/1.1 var(--plakat-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--plakat-leise);
+}
+
+/* Namenseingabe und Bildschirmtastatur (neu / umbenennen) */
+#einlass .plakat-eingabezeile {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0 10px;
+  border-bottom: 2px solid var(--akzent);
+}
+
+#einlass .plakat-eingabewort {
+  font: 700 var(--plakat-groesse-haupt)/1.1 var(--plakat-grotesk);
+  color: var(--akzent);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#einlass .plakat-zaehler {
+  font: 700 var(--plakat-groesse-meta)/1 var(--plakat-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--plakat-leise);
+  flex: 0 0 auto;
+}
+
+#einlass .plakat-zaehler[data-voll="true"] {
+  color: var(--akzent);
+}
+
+#einlass .plakat-tastatur {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+#einlass .plakat-tastenreihe {
+  display: grid;
+  grid-template-columns: repeat(var(--spalten, 10), minmax(0, 1fr));
+  gap: 4px;
+}
+
+#einlass .plakat-taste {
+  display: grid;
+  place-items: center;
+  position: relative;
+  min-height: clamp(32px, 4.6vh, 58px);
+  background: var(--plakat-kante);
+  border: 1px solid var(--plakat-linie-stark);
+  border-bottom-width: 3px;
+  color: var(--plakat-papier);
+  font: 700 clamp(14px, min(1.3vw, 2.2vh), 30px)/1 var(--plakat-mono);
+}
+
+#einlass .plakat-taste:hover {
+  border-color: var(--akzent);
+  color: var(--akzent);
+}
+
+#einlass .plakat-taste[aria-current="true"] {
+  background: var(--plakat-gelb);
+  border-color: var(--plakat-gelb);
+  color: var(--plakat-russ);
+}
+
+#einlass .plakat-taste[data-kante="true"]::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  width: 38%;
+  height: 3px;
+  background: currentColor;
+}
+
+#einlass .plakat-tastenreihe.grundreihe {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) 0.35fr repeat(4, minmax(0, 1fr));
+}
+
+#einlass .plakat-luecke {
+  display: block;
+}
+
+#einlass .plakat-tastenreihe.grundreihe .plakat-taste {
+  min-height: clamp(44px, 6.2vh, 76px);
+  font-size: var(--plakat-groesse-zeile);
+}
+
+#einlass .plakat-tasten-bedienung {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+#einlass .plakat-tasten-bedienung button {
+  min-height: clamp(34px, 4.5vh, 52px);
+  padding: 0 12px;
+  border: 1px solid var(--plakat-linie-stark);
+  background: var(--plakat-kante);
+  color: var(--akzent);
+  font: 700 var(--plakat-groesse-meta)/1 var(--plakat-mono);
+  text-align: center;
+}
+
+/* Kurze Übungszeile (runde) & Bedienung */
+#einlass .plakat-uebungswort {
+  display: inline-block;
+  /* Die Unterlänge des j gehört in die Klickfläche. Die zusätzliche
+     Zeilenhöhe nutzt den bisherigen Abstand oberhalb und unterhalb. */
+  min-height: 44px;
+  padding-inline: .05em;
+  margin: max(0px, calc(6px - .135em)) 0 max(3px, calc(10px - .135em));
+  font: 700 clamp(34px, min(4.2vw, 7vh), 92px)/1.27 var(--plakat-mono);
+  letter-spacing: 0.04em;
+  color: var(--plakat-gelb);
+}
+
+#einlass .plakat-bedienliste {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#einlass .plakat-bedienliste li {
+  font: 500 var(--plakat-groesse-klein)/1.3 var(--plakat-grotesk);
+  color: var(--plakat-papier);
+  padding-left: 12px;
+  border-left: 2px solid var(--plakat-linie-stark);
+}
+
+#einlass .plakat-buchzitat {
+  margin: 6px 0 0;
+  padding: 8px 0 0 12px;
+  border-left: 3px solid var(--akzent);
+  font: 600 var(--plakat-groesse-klein)/1.35 var(--plakat-grotesk);
+  color: var(--plakat-papier);
+}
+
+#einlass .plakat-hinweiszeile {
+  margin: 4px 0 0;
+  font: 500 var(--plakat-groesse-meta)/1.3 var(--plakat-mono);
+  color: var(--plakat-leise);
+}
+
+#einlass .plakat-taste[aria-current="true"]:focus-visible {
+  outline-color: var(--plakat-russ);
+  outline-offset: -4px;
+}
+
+#einlass .plakat-fuss {
+  grid-row: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: clamp(46px, 7.3vh, 110px);
+  margin: 0 var(--plakat-rand);
+  gap: .75em;
+  border-top: 1px solid var(--plakat-linie);
+  font: 500 var(--plakat-groesse-meta)/1.3 var(--plakat-mono);
+  color: var(--plakat-leise);
+}
+
+#einlass .plakat-fuss button {
+  min-height: 36px;
+  overflow-wrap: anywhere;
+}
+
+#einlass .plakat-fuss .plakat-fuss-rechts {
+  color: var(--akzent);
+  font-weight: 700;
+  text-align: right;
+}
+
+#einlass .plakat-fuss button:hover {
+  text-decoration: underline;
+  text-underline-offset: .21em;
+}
+
+#einlass .plakat-fuss button[aria-current="true"] {
+  padding: .5em .7em;
+  color: var(--plakat-russ);
+  background: var(--akzent);
+  outline-color: var(--plakat-russ);
+}
+
+/* Seitenzähler und aktueller Hinweis bilden eine gemeinsame Zeile.
+   Auf Höhe des Pults bleibt dafür neben den Bedientasten Platz. */
+#einlass { --fuss: clamp(56px, 8.1vh, 156px) }
+#einlass .plakat-fuss { min-height: var(--fuss) }
+#einlass .plakat-buehne {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: calc(100vh - var(--fuss)) var(--saum) 0 calc(var(--pult) + 1vw);
+  gap: 1.15em;
+}
+#einlass .plakat-foto-rahmen,
+#einlass .plakat-bildlegende { display: contents }
+
+/* Foto und Schatten sind absolut positioniert. Die beiden Texte müssen
+   auch ohne eigenen Hintergrund vor diesen Ebenen gezeichnet werden. */
+#einlass .plakat-pultuhr,
+#einlass .plakat-kontext {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+#einlass .plakat-pultuhr {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: .75em;
+  font: 500 var(--plakat-groesse-meta)/1.2 var(--plakat-mono);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--plakat-leise);
+}
+
+#einlass .plakat-pultuhr-wert {
+  color: var(--akzent);
+  white-space: pre-wrap;
+  font-size: 1.28em;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+#einlass .plakat-kontext {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font: 500 var(--plakat-groesse-klein)/1.32 var(--plakat-grotesk);
+  text-wrap: pretty;
+  color: var(--plakat-papier);
+  text-shadow: 0 1px 5px #000b;
+}
+
+#einlass .plakat-kontext:empty { display: none }
+#einlass .plakat-buehne:has(.plakat-pultuhr:not([hidden])) .plakat-kontext {
+  border-inline-start: 1px solid var(--plakat-linie);
+  padding-inline-start: 1.15em;
+}
+
+#einlass .plakat-hinweis:not(:empty) {
+  position: absolute;
+  z-index: 6;
+  right: var(--saum);
+  bottom: var(--fuss);
+  max-width: min(58ch, 64vw);
+  background: var(--plakat-kante);
+  color: var(--plakat-papier);
+  box-shadow: inset 3px 0 var(--akzent), 0 8px 48px #000b;
+  padding: .85em 1.1em;
+  overflow-wrap: anywhere;
+}
+
+/* Die vierzehn Zeilen einer frischen Karriere passen ab 720p vollständig.
+   Weitere Einträge und vergrößerte Schrift bleiben über die Liste erreichbar. */
+#einlass:is([data-seite="karriere"], [data-seite="ort"], [data-seite="endlos"],
+            [data-seite="takt"], [data-seite="comic"]) {
+  --zeile: clamp(28px, 4.46vh, 83px);
+  --plakat-groesse-zeile: clamp(16px, min(1.48vw, 2.45vh), 40px);
+}
+
+#einlass[data-seite="karriere"] .plakat-vorspann { margin-block: 0 1.1vh }
+#einlass[data-seite="karriere"] .plakat-vorspann-zeile { margin: 0 }
+#einlass[data-seite="karriere"] .plakat-reihe[data-id="barn"] {
+  margin-top: .55vh;
+  border-top: 1px solid var(--plakat-linie);
+}
+
+#einlass:is([data-seite="neu"], [data-seite="umbenennen"], [data-seite="spieler"],
+            [data-seite="einstellungen"], [data-seite="bedienung"], [data-seite="frage"]) {
+  --pult: clamp(355px, 34vw, 960px);
+}
+
+/* Seiten mit langen Listen haben neben dem Bild ihren eigenen Platz.
+   Foto und Name teilen weiter denselben optischen Mittelpunkt. */
+@media (min-width: 821px) {
+  #einlass:not([data-seite="start"]) {
+    --bild: min(calc(100vw - var(--pult) - var(--plakat-rand)), calc(160vh - var(--fuss) * 3.2));
+    --bildmitte: calc(50% + (var(--pult) - var(--plakat-rand)) * .5);
+  }
+  #einlass:not([data-seite="start"]) .plakat-buehne {
+    padding-inline: var(--pult) var(--plakat-rand);
+    background: radial-gradient(ellipse at 68% 46%, rgb(var(--ton) / .16), transparent 69%);
+  }
+  #einlass:not([data-seite="start"]) :is(.plakat-foto-alt, .plakat-foto) {
+    inset: 50% auto auto var(--bildmitte);
+    transform: translate(-50%, -50%);
+    width: var(--bild);
+    height: calc(var(--bild) * .625);
+  }
+  #einlass:not([data-seite="start"]) .plakat-lichtfall { display: none }
+  #einlass:not([data-seite="start"]) .plakat-orttafel-slot {
+    left: var(--bildmitte);
+    width: calc(var(--bild) * .49);
+  }
+  #einlass:not([data-seite="start"]) .plakat-werkzeug { right: var(--plakat-rand) }
+}
+
+#einlass .plakat-reihe[data-aktiv="true"] {
+  background: linear-gradient(90deg, rgb(var(--ton) / .16), transparent 93%);
+}
+
+#einlass .plakat-reihe[data-gesperrt="true"] { color: #c9c8cd }
+
+#einlass .plakat-aktion-knopf,
+#einlass .plakat-taste[aria-current="true"],
+#einlass .plakat-fuss button[aria-current="true"] { text-shadow: none }
+
+/* Start. Wortmarke und Sprache über dem Raum, Bedienung über dem Pult.
+   Kurze Liste in einer Zeile, ab acht Einträgen zwei gleichmäßige Zeilen.
+   Keine Breitenänderung beim Fokussieren. */
+@media (min-width: 821px) {
+  #einlass[data-seite="start"] {
+    --saum: max(min(4vw, 6.4vh), calc(50vw - var(--bild) * .475));
+    --kopf: 11.6vh;
+    --titelbreite: min(16vw, 25vh);
+    --plakat-groesse-zeile: clamp(18px, min(1.87vw, 3.13vh), 52px);
+    --nav-zeile: clamp(68px, 10.8vh, 185px);
+  }
+
+  #einlass[data-seite="start"] .plakat-leiste {
+    width: 100%;
+    padding-inline: var(--saum);
+    grid-template-rows: var(--kopf) auto minmax(0, 1fr) var(--fuss);
+    pointer-events: none;
+  }
+
+  #einlass[data-seite="start"] .plakat-leiste button,
+  #einlass[data-seite="start"] .plakat-koerper { pointer-events: auto }
+
+  #einlass[data-seite="start"] .plakat-kopf {
+    grid-area: 1 / 1;
+    padding-left: calc(var(--titelbreite) + 1.8vw);
+  }
+
+  #einlass[data-seite="start"] .plakat-titelblock {
+    grid-area: 1 / 1;
+    width: var(--titelbreite);
+    padding: 0;
+  }
+
+  #einlass[data-seite="start"] .plakat-druckstock { height: min(4.55vw, 7.1vh) }
+
+  #einlass[data-seite="start"] .plakat-auftakt {
+    grid-row: 2;
+    width: min(42vw, 50ch);
+    text-shadow: 0 2px 6px black, 0 1px 3px black;
+  }
+
+  #einlass[data-seite="start"] .plakat-koerper {
+    align-self: end;
+    max-height: 100%;
+    overflow: auto;
+  }
+
+  #einlass[data-seite="start"] .plakat-nav {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 0 .45vw;
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe {
+    display: flex;
+    min-width: 0;
+    min-height: var(--nav-zeile);
+    padding: 0;
+    margin: 0;
+    border: 0;
+    color: #f7f3f1;
+    background: none;
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe[data-trenner]::before { content: none }
+
+  #einlass[data-seite="start"] .plakat-zeile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: calc(var(--nav-zeile) * .17) .32em .36em;
+    gap: .68vh;
+    text-shadow: 0 2px 6px #000, 0 1px 2px #000;
+  }
+
+  #einlass[data-seite="start"] .plakat-zeile .plakat-zeile-name {
+    font-size: var(--plakat-groesse-zeile);
+    font-weight: 600;
+    line-height: 1.13;
+    letter-spacing: -.025em;
+    transform: none;
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe[data-stufe="neben"] .plakat-zeile-name {
+    font-weight: 400;
+  }
+
+  #einlass[data-seite="start"] .plakat-zeile-info,
+  #einlass[data-seite="start"] .plakat-nebenknopf {
+    max-width: 100%;
+    padding: 0;
+    text-align: left;
+    white-space: normal;
+    font-weight: 400;
+    color: var(--plakat-leise);
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe[data-aktiv="true"] .plakat-zeile-name {
+    color: var(--akzent);
+  }
+
+  #einlass[data-seite="start"] .plakat-zeile[aria-current="true"]::before {
+    left: calc(-1.25em + .14vw);
+    top: calc(var(--nav-zeile) * .17 + .12em);
+    height: calc(var(--plakat-groesse-zeile) * .92);
+    width: 1.02em;
+    color: var(--akzent);
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe:first-child { margin-left: 1.3em }
+  #einlass[data-seite="start"] .plakat-zeile[aria-current="true"]:focus-visible { box-shadow: none }
+  #einlass[data-seite="start"] .plakat-reihe[data-aktiv="true"]::after {
+    content: "";
+    position: absolute;
+    inset: auto .3em 0;
+    height: max(2px, .26vh);
+    background: var(--akzent);
+    pointer-events: none;
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    --nav-zeile: max(46px, 7.25vh);
+    --plakat-groesse-zeile: clamp(16px, min(1.42vw, 2.44vh), 38px);
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(9)) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(11)) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-reihe {
+    margin-left: 1.28em;
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile {
+    gap: .3vh;
+    padding-block: .72vh;
+  }
+
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile[aria-current="true"]::before {
+    top: .85vh;
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe[data-id="takt"] {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+  }
+
+  #einlass[data-seite="start"] .plakat-reihe[data-id="takt"] .plakat-zeile {
+    flex: none;
+    min-height: 24px;
+    padding-bottom: 0;
+  }
+
+  #einlass[data-seite="start"] .plakat-nebenknopf {
+    min-height: 24px;
+    padding: .3vh .4em .5vh;
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  /* Die Mitte von Gast und Sprache bleibt im Kopf. Ihre Gruppe endet
+     an den Schaltern, darunter bleiben mindestens 6 px zum Zahlenknopf. */
+  #einlass[data-seite="start"]:has(.plakat-kurzweg) {
+    --zahlen-abstand: max(26px, var(--plakat-groesse-klein) * 1.25 + 4px);
+  }
+  #einlass[data-seite="start"]:has(.plakat-kurzweg) .plakat-werkzeug {
+    top: calc(var(--kopf) * .5);
+    height: auto;
+    translate: 0 -50%;
+  }
+  #einlass[data-seite="start"] .plakat-zusatz {
+    position: absolute;
+    top: calc(var(--kopf) * .5 + var(--zahlen-abstand, 22px));
+    right: var(--saum);
+    padding: 0;
+  }
+
+  /* Die Raumwahl sitzt unmittelbar unter der Sprache. Hinter dem Text
+     bleiben auch Glasdach und Himmel ruhig. Der Einlass ohne Zahlen
+     behält oben und am Pult das unberührte Foto. */
+  #einlass[data-seite="start"]:has(.plakat-kurzweg) .plakat-lichtfall::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    font: 500 var(--plakat-groesse-meta)/1.25 var(--plakat-mono);
+    background: radial-gradient(ellipse 31ch 5.5em at calc(100% - var(--saum) - 14.5ch) calc(var(--kopf) * .5 + var(--zahlen-abstand) + 18px), #060608bb 48%, transparent);
+  }
+  #einlass[data-seite="start"] .plakat-kurzweg {
+    padding: 0;
+    min-height: 36px;
+    color: var(--plakat-papier);
+    text-shadow: 0 2px 5px #000, 0 1px 2px #000;
+  }
+
+  #einlass[data-seite="start"] .plakat-fuss {
+    margin: 0;
+    padding-inline: .35em;
+    border-top-color: #fff3;
+  }
+
+  #einlass[data-seite="start"] .plakat-buehne {
+    justify-content: center;
+    padding-inline: calc(var(--saum) + max(14vw, 16ch));
+  }
+
+  #einlass[data-seite="start"] .plakat-kontext { text-wrap: balance }
+
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)) .plakat-lichtfall {
+    --pultschatten: linear-gradient(0deg, #060609fc, #070709e8 14%, #09090bd4 21%, transparent 29%);
+  }
+}
+
+@media (min-width: 821px) and (max-width: 1140px) {
+  #einlass[data-seite="start"] { --saum: max(3vw, calc(50vw - var(--bild) * .475)) }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(7)) { --plakat-groesse-zeile: 16px }
+  #einlass .plakat-pultuhr-label { display: none }
+  #einlass[data-seite="start"] .plakat-pultuhr-label { display: inline }
+  #einlass .plakat-kopf .plakat-gast { max-width: 16vw; margin-right: .55em }
+  #einlass .plakat-pultuhr-wert { white-space: normal; max-width: 12vw }
+  #einlass .plakat-pultuhr { flex-shrink: 1 }
+}
+
+@media (min-width: 821px) and (max-height: 640px) {
+  #einlass[data-seite="start"] { --nav-zeile: 60px }
+  #einlass[data-seite="start"] .plakat-zeile .plakat-zeile-name { font-size: 16px }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) { --nav-zeile: 48px }
+  #einlass .plakat-lichtfall,
+  #einlass[data-seite="start"] .plakat-lichtfall {
+    background-color: #02020540;
+  }
+}
+
+/* Für schmale Fenster bleibt das Bild über den Bedienelementen stehen.
+   Der sichtbare Teil der Liste kann unabhängig vom Motiv scrollen. */
+@media (max-width: 820px) {
+  #einlass {
+    --plakat-rand: 16px;
+    --saum: 14px;
+    --kleinbild: min(100vw, 55vh);
+    --kopf: 46px;
+  }
+
+  #einlass .plakat-blatt { display: flex; flex-direction: column }
+  #einlass .plakat-leiste {
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    background: var(--plakat-russ);
+  }
+  #einlass .plakat-kopf {
+    position: absolute;
+    inset: 0 0 auto;
+    height: var(--kopf);
+    background: var(--plakat-russ);
+  }
+  #einlass .plakat-ortmarke::before, #einlass .plakat-kopf .plakat-gast { display: none }
+  #einlass .plakat-zurueck { max-width: 58vw }
+  #einlass .plakat-titelblock { grid-row: 1; padding-block: 7px }
+  #einlass .plakat-auftakt { grid-row: 2; padding: 2px var(--saum) 9px }
+  #einlass .plakat-druckstock { height: 34px }
+  #einlass .plakat-koerper { grid-row: 3 }
+  #einlass .plakat-buehne {
+    position: relative;
+    inset: auto;
+    order: -1;
+    flex: none;
+    padding: calc(var(--kleinbild) * .625 + 6px) var(--saum) 6px;
+    margin-top: var(--kopf);
+    min-height: calc(var(--kleinbild) * .625 + 43px);
+    justify-content: center;
+  }
+  #einlass[data-seite="start"] .plakat-lichtfall { display: none }
+  #einlass .plakat-foto-alt, #einlass .plakat-foto { height: calc(var(--kleinbild) * .625) }
+  #einlass[data-seite] .plakat-buehne .plakat-orttafel-slot {
+    width: calc(var(--kleinbild) * .55);
+    height: calc(var(--kleinbild) * .089);
+    left: 50%;
+    top: calc(var(--kleinbild) * .2239583);
+  }
+  #einlass .plakat-stadt { font-size: calc(var(--kleinbild) * .018) }
+  #einlass .plakat-pultuhr-label { display: none }
+  #einlass .plakat-tastenreihe { gap: 2px }
+  #einlass .plakat-hinweis { max-width: calc(100vw - 32px) }
+}
+
+/* Bei 4:3 mit 150 % Zoom nehmen Bild und Kopf übereinander bereits die
+   halbe Höhe ein. Die Liste bleibt einspaltig und steht neben dem Bild. */
+@media (min-width: 700px) and (max-width: 820px) and (orientation: landscape) {
+  #einlass .plakat-kopf .plakat-gast:not([hidden]) { display: block; margin-right: .55em }
+  #einlass .plakat-zurueck { max-width: 50vw }
+  #einlass[data-seite="start"] .plakat-blatt {
+    display: grid;
+    grid-template-columns: 46% 54%;
+    grid-template-rows: minmax(0, 1fr);
+    padding-top: var(--kopf);
+  }
+  #einlass[data-seite="start"] .plakat-buehne {
+    --kleinbild: min(54vw, 100vh);
+    --bild: var(--kleinbild);
+    align-self: center;
+    margin-top: 0;
+    order: 0;
+  }
+}
+
+@media (pointer: coarse) {
+  #einlass .plakat-nav .plakat-reihe,
+  #einlass #sprache button,
+  #einlass .plakat-taste { min-height: 44px }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #einlass .plakat-druck *,
+  #einlass .plakat-druck *::before {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #einlass button:focus-visible,
+  #einlass .plakat-zeile[aria-current="true"]:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  #einlass .plakat-druckstock { fill: CanvasText }
+  #einlass .plakat-reihe[data-aktiv="true"],
+  #einlass .plakat-taste[aria-current="true"] { border-inline-start: 4px solid Highlight }
+}
+
+/* Foyerfilm. Die Bühne ist der einzige Bildträger. Das Taktzeichen der
+   Wortmarke, der Schnitt der Lettern und die Wahl am Pult teilen eine Schräge. */
+#einlass {
+  --plakat-grotesk: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  --film-schrift: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  --film-weiss: #fffaf0;
+  --film-seide: #e6e2dc;
+  --film-schwarz: #08090b;
+  --film-licht: color-mix(in srgb, var(--akzent) 24%, var(--film-weiss));
+  --film-zeit: 190ms cubic-bezier(.2,.72,.26,1);
+}
+
+#einlass .plakat-druck { background-color: var(--film-schwarz) }
+#einlass .plakat-druckstock { color: var(--film-weiss) }
+#einlass .plakat-titelknopf:hover .plakat-druckstock { color: var(--akzent) }
+#einlass .plakat-titelknopf .plakat-druckstock { transition: color var(--film-zeit) }
+
+/* Die helle Vorderkante und der Schatten sitzen auf den Buchstaben.
+   Die schwarze Fläche mit ihrer Spiegelung kommt aus der Spielaufnahme. */
+#einlass .plakat-metall.film-blech {
+  width: 100%;
+  height: 100%;
+  stroke: none;
+  fill: var(--film-licht);
+  filter: drop-shadow(0 1px 0 rgb(var(--ton) / .62)) drop-shadow(0 .08em .54em rgb(var(--ton) / .23));
+  transition: fill var(--film-zeit);
+}
+
+#einlass .film-blech .film-stadt { fill: var(--akzent) }
+#einlass button.plakat-orttafel:hover .film-blech { fill: #fff; stroke: none }
+#einlass .plakat-orttafel:focus-visible { outline-offset: .15em }
+
+#einlass .plakat-kopf {
+  font: 700 var(--plakat-groesse-meta)/1.28 var(--film-schrift);
+  letter-spacing: .025em;
+}
+
+#einlass .plakat-gast {
+  min-height: 40px;
+  margin-right: 1.8em;
+  font: 600 max(13px, var(--plakat-groesse-klein))/1.4 var(--film-schrift);
+  letter-spacing: -.015em;
+  color: var(--film-weiss);
+}
+
+#einlass #sprache::before {
+  padding: 0;
+  margin-right: .64em;
+  border: none;
+  font: 500 1em/1.3 var(--plakat-mono);
+  color: var(--film-seide);
+}
+
+#einlass #sprache button { font-weight: 700; min-width: 2.5em }
+#einlass #sprache .plakat-trenn { color: #ddd9d2; font-weight: 400 }
+#einlass .plakat-ortmarke { letter-spacing: .22em; color: var(--film-weiss) }
+#einlass .plakat-ortmarke::before { content: none }
+#einlass .plakat-satz { color: var(--film-weiss); letter-spacing: -.012em; text-wrap: pretty }
+
+/* Der kurze Schnitt auf der linken Seite des Worts folgt der Form des t.
+   Die Auswahl bleibt auch bei abgeschalteter Bewegung erkennbar. */
+#einlass .plakat-zeile[aria-current="true"]::before {
+  left: calc(.31 * var(--plakat-rand));
+  width: max(4px, .34em);
+  height: 1.08em;
+  background: var(--akzent);
+  clip-path: polygon(0 14%, 100% 0, 100% 86%, 0 100%);
+}
+
+#einlass .plakat-zeile[aria-current="true"] .plakat-zeile-name { transform: none }
+#einlass .plakat-zeile .plakat-zeile-name { transition: color var(--film-zeit) }
+#einlass .plakat-reihe[data-aktiv="true"] { background: linear-gradient(90deg, rgb(var(--ton) / .12), transparent 91%) }
+#einlass .plakat-zeile[aria-current="true"]:focus-visible { box-shadow: inset 0 -1px rgb(var(--ton) / .64) }
+#einlass .plakat-reihe[data-gesperrt="true"] .plakat-zeile-name { font-weight: 400 }
+#einlass .plakat-titel { letter-spacing: -.042em; color: var(--film-weiss) }
+#einlass .plakat-zurueck { color: var(--akzent); letter-spacing: .12em }
+#einlass .plakat-fuss { color: var(--film-seide) }
+#einlass .plakat-fuss .plakat-fuss-rechts { letter-spacing: .01em }
+#einlass .plakat-kontext { color: var(--film-weiss); letter-spacing: -.008em }
+#einlass .plakat-pultuhr { gap: .58em; letter-spacing: .09em }
+#einlass .plakat-pultuhr-wert { font-variant-numeric: tabular-nums; letter-spacing: .012em }
+
+/* Sechs Ziele, gleiche Überschriften. Die Markierung zeigt die Auswahl.
+   Die längere Menüfolge mit „Weiter“ behält ihren eigenen Satz. */
+#einlass[data-seite="start"]:has(.plakat-nav > [data-id="tutorial"]:first-child:nth-last-child(6)) {
+  --film-haupt: var(--film-taste);
+}
+#einlass[data-seite="start"] .plakat-nav:has(> [data-id="tutorial"]:first-child:nth-last-child(6)) .plakat-reihe .plakat-zeile {
+  min-width: 44px;
+  min-height: 44px;
+  gap: .62vh;
+}
+#einlass[data-seite="start"] .plakat-nav:has(> [data-id="tutorial"]:first-child:nth-last-child(6)) .plakat-reihe .plakat-zeile-name {
+  font-size: var(--film-taste, var(--plakat-groesse-zeile));
+  font-weight: 700;
+  letter-spacing: -.032em;
+}
+@media (hover: hover) and (pointer: fine) {
+  #einlass[data-seite="start"] .plakat-zeile[aria-current="false"]:hover .plakat-zeile-name {
+    text-decoration: underline 1px;
+    text-underline-offset: .15em;
+  }
+}
+
+/* Fotografiert mit 1920 × 1200. Die Schildmitte liegt bei (960,430).
+   Leichtes Reframing für 16:9. Ab 1,91:1 bleiben an den Seiten Ränder,
+   damit über der Tafel Platz ist und unter ihr die erste Reihe bleibt. */
+@media (min-width: 821px) {
+  #einlass[data-seite="start"] {
+    --bild: min(100vw, 191vh);
+    --foto-oben: clamp(-12.2vh, calc((100vh - var(--bild) * .625) * .79), 11vh);
+    --saum: max(3.85vw, calc(50vw - var(--bild) * .462));
+    --kopf: max(66px, 13.3vh);
+    --titelbreite: min(18.9vw, 30vh);
+    --notiz: calc(var(--titelbreite) + 1.84vw);
+    --film-taste: clamp(17px, min(1.63vw, 2.8vh), 51px);
+    --film-haupt: clamp(22px, min(2.42vw, 4.12vh), 72px);
+    --nav-zeile: max(64px, 11.6vh);
+  }
+
+  #einlass[data-seite="start"] .plakat-foto-alt,
+  #einlass[data-seite="start"] .plakat-foto {
+    inset: var(--foto-oben) auto auto 50%;
+    transform: translateX(-50%);
+    width: var(--bild);
+    height: calc(var(--bild) * .625);
+  }
+  #einlass[data-seite="start"] .plakat-foto-alt,
+  #einlass[data-seite="start"] .plakat-foto,
+  #einlass[data-seite="start"] .plakat-orttafel-slot {
+    transition: opacity 265ms cubic-bezier(.25,.6,.35,1);
+  }
+  #einlass[data-seite="start"] .plakat-foto[data-laedt="true"] { transition: none }
+  #einlass[data-seite="start"] .plakat-orttafel-slot {
+    top: calc(var(--foto-oben) + var(--bild) * .22395833);
+  }
+  #einlass[data-seite] .plakat-buehne .plakat-orttafel-slot {
+    width: calc(var(--bild) * .568);
+    height: calc(var(--bild) * .075);
+  }
+
+  /* Die erste Reihe bekommt im breiten Bild kein Leselicht ab.
+     Links und rechts fällt die obere Kante früher ins Schwarz. */
+  #einlass[data-seite="start"] .plakat-lichtfall {
+    --film-pult: calc(var(--fuss) + var(--nav-zeile) * .86);
+    background:
+      linear-gradient(0deg, #060608 0, #070709f5 var(--fuss), #070709c7 var(--film-pult), transparent calc(var(--film-pult) + 5.5vh)),
+      radial-gradient(ellipse 52vw 15vh at 14% 0, #070709c2, transparent),
+      linear-gradient(180deg, #050507e3, #060607a8 7%, #06060770 11%, transparent 18.5%);
+  }
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)) .plakat-lichtfall {
+    --film-pult: calc(var(--fuss) + max(86px, 13vh));
+  }
+
+  /* Die erste Zeile gehört dem Ort im Spiel, die zweite der Nachricht.
+     Das persönliche Nachwort bleibt ungekürzt. Rechts ist Platz für F2. */
+  #einlass[data-seite="start"] .plakat-kopf {
+    padding-left: var(--notiz);
+    text-shadow: 0 1px 4px #000;
+  }
+  #einlass[data-seite="start"] .plakat-druckstock { height: min(5.36vw, 8.5vh) }
+  #einlass[data-seite="start"] .plakat-ortmarke {
+    align-self: flex-start;
+    min-height: 0;
+    margin-top: calc(var(--kopf) * .21);
+    font-size: .94em;
+  }
+  #einlass[data-seite="start"] .plakat-auftakt {
+    grid-area: 1 / 1;
+    align-self: start;
+    margin: calc(var(--kopf) * .45) 0 0 var(--notiz);
+    width: min(41vw, 55ch);
+    font: 500 clamp(14px, min(1.21vw, 2.1vh), 36px)/1.23 var(--film-schrift);
+    text-shadow: 0 1px 3px #000, 0 2px 6px #000;
+  }
+  #einlass[data-seite="start"] .plakat-gast { max-width: min(17vw, 22ch); margin-right: 1.2em }
+
+  /* Der Name ist das Ziel. Die kleine Zeile darunter bleibt die Auskunft
+     über genau diesen Menüpunkt, auch im zweiten Lauf mit zwei Reihen. */
+  #einlass[data-seite="start"] .plakat-nav { column-gap: .72vw }
+  #einlass[data-seite="start"] .plakat-reihe:first-child { margin-left: .93em }
+  #einlass[data-seite="start"] .plakat-zeile {
+    padding: calc(var(--nav-zeile) * .21) .14em .32em;
+    gap: .62vh;
+  }
+  #einlass[data-seite="start"] .plakat-zeile .plakat-zeile-name {
+    font: 700 var(--film-taste)/1.16 var(--film-schrift);
+    letter-spacing: -.032em;
+    color: var(--film-weiss);
+  }
+  #einlass[data-seite="start"] .plakat-reihe[data-stufe="neben"] .plakat-zeile-name { font-weight: 500 }
+  #einlass[data-seite="start"] .plakat-reihe[data-aktiv="true"] .plakat-zeile-name { color: var(--akzent) }
+  #einlass[data-seite="start"] .plakat-zeile-info,
+  #einlass[data-seite="start"] .plakat-nebenknopf {
+    font: 400 var(--plakat-groesse-meta)/1.3 var(--plakat-mono);
+    color: var(--film-seide);
+    letter-spacing: -.012em;
+  }
+  #einlass[data-seite="start"] .plakat-nav:not(:has(> :nth-child(7))) .plakat-reihe:first-child .plakat-zeile {
+    padding-top: calc(var(--nav-zeile) * .21 - (var(--film-haupt) - var(--film-taste)) * .96);
+    gap: .4vh;
+  }
+  #einlass[data-seite="start"] .plakat-nav:not(:has(> :nth-child(7))) .plakat-reihe:first-child .plakat-zeile-name {
+    font-size: var(--film-haupt);
+    letter-spacing: -.05em;
+  }
+
+  #einlass[data-seite="start"] .plakat-zeile[aria-current="true"]::before {
+    left: -.68em;
+    top: calc(var(--nav-zeile) * .21 + var(--film-taste) * .125);
+    width: max(4px, .38em);
+    height: calc(var(--film-taste) * .91);
+  }
+  #einlass[data-seite="start"] .plakat-reihe::after {
+    content: "";
+    position: absolute;
+    inset: auto .14em 0;
+    height: max(2px, .28vh);
+    background: var(--akzent);
+    pointer-events: none;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--film-zeit);
+  }
+  #einlass[data-seite="start"] .plakat-reihe[data-aktiv="true"]::after {
+    inset: auto .14em 0;
+    transform: scaleX(1);
+  }
+  #einlass[data-seite="start"] .plakat-fuss { padding-inline: 0; border-top-color: #ede6d74a }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) {
+    --film-taste: clamp(16px, min(1.54vw, 2.57vh), 46px);
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-reihe { margin-left: .92em }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile[aria-current="true"]::before {
+    top: calc(.72vh + var(--film-taste) * .125);
+  }
+  #einlass[data-seite="start"] .plakat-nav .plakat-reihe[data-id="takt"] .plakat-nebenknopf { padding-left: .14em }
+  #einlass[data-seite="start"] .plakat-nav .plakat-reihe[data-id="takt"] .plakat-zeile { padding-bottom: 0 }
+}
+
+/* Rückkehr ans Pult. Beide Reihen lassen den Mischer des Fotos frei.
+   Der leere Streifen belegt in beiden Reihen dieselbe Spalte. Die Ziele
+   bleiben in Lesereihenfolge und übereinander wie bei den Pfeiltasten. */
+@media (min-width: 1024px) and (min-aspect-ratio: 4/3) and (max-aspect-ratio: 191/100) and (forced-colors: none) {
+  @supports (mask-image: linear-gradient(black, transparent)) and selector(&) {
+    #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)):not(:has(.plakat-nav > :nth-child(12))) {
+      --mischer: min(18vw, 100vw - 940px);
+
+      & .plakat-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) var(--mischer) repeat(2, minmax(0, 1fr));
+      }
+      & .plakat-nav::before {
+        content: "";
+        grid-column: 3;
+        grid-row: 1 / 3;
+        pointer-events: none;
+      }
+      & .plakat-nav:has(> :nth-child(9)) {
+        grid-template-columns: repeat(2, minmax(0, 1.5fr)) var(--mischer) repeat(3, minmax(0, 1fr));
+      }
+      & .plakat-nav:has(> :nth-child(11)) {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) var(--mischer) repeat(3, minmax(0, 1fr));
+      }
+      & .plakat-nav:has(> :nth-child(11))::before { grid-column: 4 }
+
+      /* Die Fußzeile bleibt deckend. Nur über den Reglern weicht der
+         bestehende Schatten zwischen beiden Gruppen weich zurück. */
+      & .plakat-lichtfall {
+        mask-image:
+          linear-gradient(90deg, black calc(50% - var(--mischer) * .5),
+            transparent calc(50% - var(--mischer) * .27),
+            transparent calc(50% + var(--mischer) * .27),
+            black calc(50% + var(--mischer) * .5)),
+          linear-gradient(0deg, black var(--fuss), transparent calc(var(--fuss) + 3.2vh),
+            transparent var(--film-pult), black calc(var(--film-pult) + 5.5vh));
+      }
+    }
+  }
+}
+
+/* Rückkehr. Der kurze Schnitt steht neben dem gewählten Wort. Bei
+   zwei Reihen wäre die Linie zugleich über dem nächsten Ziel. */
+@media (min-width: 821px) and (forced-colors: none) {
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-reihe::after {
+    content: none;
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile[aria-current="true"]::before {
+    animation: taktil-schnitt 145ms cubic-bezier(.2,.72,.26,1);
+    transform-origin: center top;
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile[aria-current="true"]:has(.plakat-zeile-info:not(:empty))::before {
+    height: calc(var(--film-taste) + .3vh + var(--plakat-groesse-meta) * 1.16);
+    clip-path: polygon(0 6%, 100% 0, 100% 94%, 0 100%);
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(8)) .plakat-zeile-name {
+    transition: none;
+  }
+}
+@keyframes taktil-schnitt {
+  from { transform: scaleY(.62) }
+  to { transform: scaleY(1) }
+}
+
+/* Bei elf Zielen leiht Spielarten der Spielerwahl die Breite eines
+   Zeichens. Die ersten vier Spalten und beide Grundlinien bleiben fest. */
+@media (min-width: 821px) and (max-width: 960px) {
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-id="spieler"]:nth-child(5) + [data-id="nacht"]:nth-last-child(6)) {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.11fr) minmax(0, .89fr);
+  }
+}
+
+@media (min-width: 821px) and (max-width: 1140px) {
+  #einlass[data-seite="start"] { --saum: max(3.2vw, calc(50vw - var(--bild) * .462)) }
+  #einlass[data-seite="start"] .plakat-gast { max-width: 15vw; margin-right: .45em }
+  #einlass[data-seite="start"] .plakat-auftakt { width: 39vw }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(7)) { --film-taste: 16px }
+}
+
+@media (min-width: 821px) and (max-height: 640px) {
+  #einlass[data-seite="start"] { --nav-zeile: 61px }
+  #einlass[data-seite="start"] .plakat-lichtfall { background-color: transparent }
+  #einlass[data-seite="start"] .plakat-ortmarke { margin-top: calc(var(--kopf) * .16) }
+}
+
+@media (max-width: 820px) {
+  #einlass .plakat-kopf { border-bottom: 1px solid var(--plakat-linie) }
+  #einlass .plakat-ortmarke { letter-spacing: .12em }
+  #einlass .plakat-auftakt { padding-bottom: 7px }
+  #einlass .plakat-buehne .film-blech { height: 83% }
+  #einlass .plakat-zeile[aria-current="true"]::before { left: 5px }
+  #einlass .plakat-koerper { scroll-padding-block: 4px }
+}
+
+@media (max-width: 699px) and (orientation: portrait) {
+  #einlass { --kleinbild: min(100vw, 62vh) }
+  #einlass .plakat-buehne {
+    padding-top: calc(var(--kleinbild) * .625 + 10px);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--plakat-linie);
+  }
+  /* Einladung und Weiter teilen sich die Fläche für bis zu drei Zeilen.
+     Beim Überfahren bleibt der ursprüngliche Klickpunkt auf Weiter. */
+  #einlass[data-seite="start"]:has(.plakat-nav > [data-id="karriere"]:first-child + [data-id="weiter"]) .plakat-buehne {
+    min-height: calc(var(--kleinbild) * .625 + 21px + var(--plakat-groesse-klein) * 4);
+  }
+}
+
+/* Die letzte Menüzeile gehört vor die Fußleiste. Das Foto und die
+   Schriftgrößen behalten ihre Maße. Kurze Fenster scrollen in der Liste. */
+@media (max-width: 520px) and (orientation: portrait) {
+  #einlass[data-seite="start"] { --fuss: 46px }
+  #einlass[data-seite="start"] .plakat-buehne {
+    padding-block: calc(var(--kleinbild) * .625 + 5px) 5px;
+    min-height: calc(var(--kleinbild) * .625 + 11px + 4 * var(--plakat-groesse-klein));
+  }
+  #einlass[data-seite="start"] .plakat-titelblock { padding-block: 3px }
+  #einlass[data-seite="start"] .plakat-auftakt { padding-block: 0 4px }
+  #einlass[data-seite="start"] .plakat-reihe[data-trenner="luft"] { margin-top: 5px }
+  #einlass[data-seite="start"] .plakat-reihe[data-trenner="linie"] { margin-top: 9px }
+  #einlass[data-seite="start"] .plakat-reihe[data-trenner="linie"]::before { top: -5px }
+
+  /* Die oberen zwei Flächen bewegen sich mit dem Inhalt und verdecken
+     am jeweiligen Anschlag den kleinen Pfeil im freien rechten Rand.
+     Auch ohne sichtbare Systemleiste bleibt der nächste Schritt lesbar. */
+  #einlass[data-seite="start"] .plakat-koerper {
+    --pfeil-links: linear-gradient(45deg, transparent 34%, var(--akzent) 35% 65%, transparent 66%);
+    --pfeil-rechts: linear-gradient(-45deg, transparent 34%, var(--akzent) 35% 65%, transparent 66%);
+    --ende: linear-gradient(var(--plakat-russ), var(--plakat-russ));
+    background:
+      var(--ende) right top / 15px 11px no-repeat local,
+      var(--ende) right bottom / 15px 11px no-repeat local,
+      var(--pfeil-rechts) right 8px top 5px / 5px 5px no-repeat scroll,
+      var(--pfeil-links) right 3px top 5px / 5px 5px no-repeat scroll,
+      var(--pfeil-links) right 8px bottom 5px / 5px 5px no-repeat scroll,
+      var(--pfeil-rechts) right 3px bottom 5px / 5px 5px no-repeat scroll;
+    scrollbar-color: var(--akzent) var(--plakat-kante);
+  }
+}
+
+@media (max-height: 520px) and (max-width: 820px) {
+  #einlass { --kleinbild: min(100vw, 36vh) }
+  #einlass .plakat-auftakt { padding-bottom: 4px }
+  #einlass .plakat-druckstock { height: 29px }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #einlass .plakat-druck *::after { transition: none !important }
+}
+
+@media (forced-colors: active) {
+  #einlass .plakat-metall.film-blech,
+  #einlass .film-blech .film-stadt { fill: CanvasText; filter: none }
+  #einlass .plakat-orttafel { background-color: Canvas }
+  #einlass .plakat-reihe[data-aktiv="true"]::after { background-color: Highlight }
+}
+
+/* Rechts vom Satz bleibt die gesamte freie Breite bis F2 für den
+   Gast. Kurze Namen behalten ihre natürliche Breite und Position. */
+@media (min-width: 821px) and (max-aspect-ratio: 12/5) {
+  #einlass[data-seite="start"] .plakat-werkzeug {
+    max-width: calc(100vw - 2 * var(--saum) - var(--notiz) - var(--satzbreite, 41vw) - 1em);
+  }
+  #einlass[data-seite="start"] .plakat-gast,
+  #einlass[data-seite="karriere"] .plakat-gast {
+    min-width: 0;
+    max-width: 32vw;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+    line-height: 1.15;
+  }
+}
+@media (min-width: 821px) and (max-width: 1099px) and (max-aspect-ratio: 12/5) {
+  #einlass[data-seite="start"] {
+    --satzbreite: clamp(34vw, 100vw - 2 * var(--saum) - var(--notiz) - 312px, 39vw);
+  }
+  #einlass[data-seite="start"] .plakat-auftakt { width: var(--satzbreite) }
+}
+
+/* Innen. Lesetext in der Plakatgrotesk, Angaben zu Tasten, Pegeln und
+   Laufnummern in der Pultbeschriftung, Zitate in einer Buchschrift. */
+#einlass:not([data-seite="start"]) {
+  --innen-klein: clamp(13px, min(1.09vw, 1.94vh), 26px);
+  --innen-text: clamp(15px, min(1.25vw, 2.26vh), 36px);
+  --innen-titel: clamp(25px, min(2.92vw, 5.05vh), 82px);
+  --innen-zitat: Georgia, "Liberation Serif", serif;
+  --innen-farbe: #ebe8e3;
+  --innen-ziffer: #cbcbc9;
+  --innen-steg: clamp(6px, .99vh, 18px);
+  --plakat-groesse-meta: var(--innen-klein);
+  --plakat-groesse-klein: var(--innen-text);
+  --plakat-rand: clamp(20px, min(2.87vw, 4.65vh), 82px);
+  --zeile: clamp(34px, 5.45vh, 98px);
+  --plakat-groesse-zeile: clamp(17px, min(1.64vw, 2.84vh), 46px);
+  --fuss: clamp(58px, 8.6vh, 150px);
+  --kopf: clamp(50px, 8.45vh, 150px);
+}
+
+/* Der Pfeil gehört zum Ziel. Ein eigener Ortsname folgt erst hinter dem
+   Trennstrich. Beide stehen oberhalb der scrollbaren Liste. */
+#einlass .plakat-zurueck {
+  font: 700 var(--innen-klein)/1.35 var(--plakat-grotesk);
+  letter-spacing: .045em;
+  color: var(--akzent);
+  min-height: 42px;
+}
+#einlass .plakat-zurueck:hover { text-decoration: underline; text-underline-offset: .32em }
+#einlass .innen-bereich {
+  margin-left: 1.06em;
+  padding-left: 1.06em;
+  border-left: 1px solid var(--plakat-linie-stark);
+  font: 500 var(--innen-klein)/1.35 var(--plakat-mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--innen-ziffer);
+  white-space: nowrap;
+}
+#einlass:not([data-seite="start"]) .plakat-titel {
+  font: 700 var(--innen-titel)/1.2 var(--plakat-grotesk);
+  letter-spacing: -.052em;
+}
+#einlass:not([data-seite="start"]) .plakat-titelblock { padding-bottom: 2.05vh }
+#einlass:not([data-seite="start"]) .plakat-leiste { text-shadow: none }
+#einlass:not([data-seite="start"]) .plakat-koerper { scroll-padding-block: var(--innen-steg) }
+#einlass:not([data-seite="start"]) .plakat-fuss {
+  font: 600 var(--innen-klein)/1.36 var(--plakat-mono);
+  border-top: 1px solid var(--plakat-linie);
+}
+#einlass:not([data-seite="start"]) .plakat-fuss button { min-height: 40px }
+#einlass:not([data-seite="start"]) .plakat-fuss-links { color: var(--innen-farbe) }
+#einlass:not([data-seite="start"]) .plakat-kontext {
+  line-height: 1.32;
+  color: var(--innen-farbe);
+  text-shadow: none;
+  text-wrap: pretty;
+}
+#einlass:not([data-seite="start"]) .plakat-pultuhr { font-variant-numeric: tabular-nums }
+
+/* Keine Box um die Auswahl. Der helle Anschnitt sitzt im Rand, ohne
+   beim Wechsel der Zeile den Text zu verschieben. */
+#einlass:not([data-seite="start"]) .plakat-zeile-name {
+  font-weight: 500;
+  letter-spacing: -.018em;
+  line-height: 1.21;
+  min-width: 0;
+  transform: none;
+}
+#einlass:not([data-seite="start"]) .plakat-reihe[data-aktiv="true"] {
+  color: var(--akzent);
+  background: linear-gradient(90deg, rgb(var(--ton) / .145), transparent 97%);
+}
+#einlass:not([data-seite="start"]) .plakat-zeile[aria-current="true"]::before {
+  left: calc(var(--plakat-rand) * .46);
+  width: max(4px, .29em);
+  height: 1.02em;
+  clip-path: polygon(0 13%, 100% 0, 100% 87%, 0 100%);
+  background: currentColor;
+}
+#einlass:not([data-seite="start"]) .plakat-zeile[aria-current="true"]:focus-visible {
+  box-shadow: inset 0 -1px rgb(var(--ton) / .62);
+}
+#einlass:not([data-seite="start"]) .plakat-reihe :is(.plakat-zeile-info, .plakat-wertknopf) {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.012em;
+  line-height: 1.34;
+}
+#einlass:not([data-seite="start"]) .plakat-reihe[data-gesperrt="true"]:not([data-aktiv="true"]),
+#einlass:not([data-seite="start"]) .plakat-reihe[data-gesperrt="true"]:not([data-aktiv="true"]) .plakat-zeile-info {
+  color: #b6b5ba;
+}
+#einlass:not([data-seite="start"]) .plakat-reihe[data-aktiv="true"] .plakat-zeile-info { color: var(--plakat-papier) }
+#einlass .innen-nummer {
+  display: inline-block;
+  vertical-align: .065em;
+  width: 2.85em;
+  color: var(--innen-ziffer);
+  font: 500 var(--innen-klein)/1.25 var(--plakat-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .025em;
+}
+#einlass .plakat-reihe[data-aktiv="true"] .innen-nummer { color: var(--akzent) }
+
+/* Die erste gesperrte Zeile zeigt den Fortschritt. Die nächste benennt
+   den Abschnitt. Beim Ansteuern steht der Status erneut direkt am Ziel.
+   Vorlesetext, Maße, Reihenfolge und der Platz für die Angabe bleiben. */
+@media (min-width: 821px) and (min-height: 468px) and (forced-colors: none) {
+  #einlass[data-seite="karriere"] .plakat-reihe[data-gesperrt="true"]
+    + .plakat-reihe[data-gesperrt="true"]
+    + .plakat-reihe[data-gesperrt="true"][data-aktiv="false"]:not(:focus-within)
+    .plakat-zeile-info { visibility: hidden }
+}
+@media (min-width: 821px) {
+  /* Den Sperrhinweis über dem Foto halten. Er darf die Prozentzahl
+     auf der letzten sichtbaren Zeile nicht verdecken. */
+  #einlass[data-seite="karriere"] .plakat-hinweis:not(:empty) {
+    max-width: min(58ch, calc(100vw - var(--pult) - var(--saum) - var(--plakat-rand)));
+  }
+}
+
+#einlass[data-seite="karriere"] {
+  --zeile: clamp(29px, 4.2vh, 84px);
+  --plakat-groesse-zeile: clamp(16px, min(1.49vw, 2.44vh), 42px);
+}
+#einlass[data-seite="karriere"] .plakat-titelblock { padding-bottom: 1.08vh }
+#einlass[data-seite="karriere"] .plakat-vorspann { margin-bottom: 1.35vh }
+#einlass[data-seite="karriere"] .plakat-vorspann-zeile { line-height: 1.35 }
+#einlass[data-seite="karriere"] .plakat-reihe[data-id="barn"] {
+  margin-top: 1.15vh;
+  border-top: 1px solid var(--plakat-linie);
+}
+#einlass[data-seite="karriere"] .plakat-reihe[data-id="barn"] .plakat-zeile { margin-top: .55vh }
+#einlass[data-seite="karriere"] .plakat-reihe:not([data-gesperrt]) .plakat-zeile-name,
+#einlass[data-seite="comic"] .plakat-zeile-name { font-weight: 700 }
+/* Die Ziffern bleiben Kapitelnummern. Nur die zwei Abende und die
+   Crewfolge teilen sich eine Nummer. Die zweite Stelle bezeichnet den
+   Teil des Kapitels, unabhängig von der Position in der Liste. */
+#einlass[data-seite="comic"] .plakat-nav {
+  & > [data-id="0"]:has(~ [data-id="13"]),
+  & > [data-id="3"]:has(.plakat-zeile-info:not(:empty)) { --archiv-teil: ".1" }
+  & > :is([data-id="13"], [data-id="14"]) { --archiv-teil: ".2" }
+  & > [data-id="15"] { --archiv-teil: ".3" }
+  & .innen-nummer { position: relative }
+  & .innen-nummer::after {
+    content: var(--archiv-teil, none);
+    position: absolute;
+    inset-inline-start: calc(2ch + .05em);
+    top: 0;
+  }
+}
+#einlass[data-seite="karriere"] .plakat-zeile { padding-block: .16em }
+#einlass[data-seite="comic"] { --zeile: clamp(35px, 5.28vh, 105px) }
+#einlass:is([data-seite="comic"], [data-seite="ort"], [data-seite="takt"], [data-seite="buch"]) .plakat-nav:has(> :last-child:nth-child(-n+5)) {
+  --zeile: clamp(40px, 6.35vh, 118px);
+  --plakat-groesse-zeile: clamp(18px, min(1.83vw, 3.2vh), 51px);
+}
+#einlass:is([data-seite="hilfe"], [data-seite="nacht"]) .plakat-reihe + .plakat-reihe::after {
+  content: "";
+  position: absolute;
+  inset: 0 var(--plakat-rand) auto;
+  height: 1px;
+  background: var(--plakat-linie);
+  pointer-events: none;
+}
+
+/* Optionen in ihren vier bestehenden Gruppen. Die Trennlinie liegt im
+   Zwischenraum und lässt die gesamte Schalterhöhe frei. */
+#einlass[data-seite="einstellungen"] .plakat-reihe:is([data-id="laut"], [data-id="ohneLichter"], [data-id="layout"]) {
+  margin-top: calc(2 * var(--innen-steg));
+}
+#einlass[data-seite="einstellungen"] .plakat-reihe:is([data-id="laut"], [data-id="ohneLichter"], [data-id="layout"])::before {
+  position: absolute;
+  inset: calc(-1 * var(--innen-steg)) var(--plakat-rand) auto;
+  height: 1px;
+  content: "";
+  background: var(--plakat-linie);
+}
+#einlass[data-seite="einstellungen"] .plakat-wertknopf { font-weight: 600 }
+#einlass[data-seite="einstellungen"] .plakat-schrittknopf {
+  min-width: 32px;
+  color: var(--innen-farbe);
+}
+#einlass[data-seite="einstellungen"] .plakat-reihe[data-aktiv="true"] .plakat-schrittknopf { color: var(--akzent) }
+#einlass[data-seite="einstellungen"] .plakat-hinweiszeile {
+  margin-block: 1.8vh .5vh;
+  font: 500 var(--innen-text)/1.38 var(--plakat-grotesk);
+}
+#einlass .plakat-eingabewort { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.26 }
+#einlass .plakat-eingabezeile { align-items: flex-end }
+#einlass .plakat-zaehler { line-height: 1.38 }
+#einlass .plakat-bedienliste { gap: 0 }
+#einlass .plakat-bedienliste li {
+  border-left: 0;
+  padding: .62em 0;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+#einlass .plakat-bedienliste li + li { border-top: 1px solid var(--plakat-linie) }
+#einlass .plakat-buchzitat,
+#einlass[data-seite="eintrag"] .plakat-vorspann-titel {
+  font: italic 400 clamp(21px, min(2.15vw, 3.5vh), 56px)/1.28 var(--innen-zitat);
+  letter-spacing: -.013em;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+#einlass .plakat-buchzitat { margin-top: 2.4vh; padding: 0; border: 0 }
+#einlass[data-seite="eintrag"] .plakat-vorspann-titel { margin-block: .8em }
+
+/* Bilder bleiben vollständig im gleichen 16:10-Ausschnitt. Beide Fassungen
+   berechnen den Ort der Tafel aus --bild und --bildmitte. */
+@media (min-width: 821px) {
+  #einlass:not([data-seite="start"]) {
+    --pult: clamp(338px, min(34vw, 60vh), 1150px);
+    --bild: min(calc(100vw - var(--pult) - var(--plakat-rand)), calc(160vh - var(--fuss) * 3.2));
+    --bildmitte: calc(50% + (var(--pult) - var(--plakat-rand)) * .5);
+  }
+  #einlass:is([data-seite="einstellungen"], [data-seite="neu"], [data-seite="umbenennen"], [data-seite="finger"], [data-seite="runde"], [data-seite="bedienung"]) {
+    --pult: clamp(360px, min(36vw, 66vh), 1220px);
+  }
+  #einlass:not([data-seite="start"]) .plakat-buehne {
+    background: radial-gradient(ellipse at 74% 44%, rgb(var(--ton) / .095), transparent 64%);
+    padding-inline: var(--pult) var(--plakat-rand);
+  }
+}
+@media (max-height: 640px) {
+  #einlass[data-seite="einstellungen"] { --zeile: 30px; --innen-steg: 5px }
+  #einlass[data-seite="einstellungen"] .plakat-hinweiszeile { margin-block: 1vh .5vh }
+  #einlass .plakat-bedienliste li { padding-block: .42em }
+}
+/* Am Ende der Karriere sollen auch die ersten Ziffern vollständig über
+   der Kante stehen. Kopf, Ortsname und Fuß behalten ihren Platz. Der
+   Steg fängt die Trennlinie über Barn und die Rundung beim Scrollen ab. */
+@media (min-width: 821px) and (max-height: 520px) {
+  #einlass[data-seite="karriere"] {
+    --platz: calc(100vh - var(--kopf) - var(--fuss) - 1.2 * var(--innen-titel) - 1.08vh);
+    --zeile: clamp(26px, (var(--platz) - 2 * var(--innen-steg)) / 12, 29px);
+  }
+}
+
+/* Bei zwei Reihen besteht der linke Hinweis zusätzlich aus vier Pfeilen.
+   Den gleichen Platz rechts vom Textband zurückgeben. */
+@media (min-width: 821px) and (max-width: 1140px) {
+  #einlass[data-seite="start"][lang="de"]:has(.plakat-nav > :nth-child(8)) .plakat-buehne {
+    --seite: calc(var(--saum) + max(14vw, 16ch));
+    padding-inline: calc(var(--seite) + 1.5em) calc(var(--seite) - 1.5em);
+  }
+}
+
+/* Bei kleiner Höhe zwölf vollständige Zeilen. Vorspann und Trennlinie
+   bleiben im gleichen Raster. Am Rand steht das gleiche Maß wie beim
+   Scrollen zur nächsten Taste. Längere Texte können weiter umbrechen. */
+@media (min-width: 821px) and (min-height: 468px) and (max-height: 520px) {
+  #einlass[data-seite="karriere"] {
+    --innen-steg: 3px;
+    --zeile: calc((var(--platz) - 2 * var(--innen-steg)) / 12);
+  }
+  #einlass[data-seite="karriere"] .plakat-koerper { padding-block: var(--innen-steg) }
+  #einlass[data-seite="karriere"] .plakat-vorspann {
+    display: flex;
+    align-items: center;
+    min-height: var(--zeile);
+    margin-block: 0;
+  }
+  #einlass[data-seite="karriere"] .plakat-reihe[data-id="barn"],
+  #einlass[data-seite="karriere"] .plakat-reihe[data-id="barn"] .plakat-zeile { margin-top: 0 }
+}
+
+/* Eine Rückmeldung darf beim Verlassen der Optionen keinen Teil der
+   Navigation belegen. Auf der Hauptseite sitzt sie oberhalb der letzten
+   ein oder zwei Reihen. Die Meldung selbst nimmt keine Klicks an. */
+#einlass .plakat-hinweis:not(:empty) { pointer-events: none }
+@media (min-width: 821px) {
+  #einlass[data-seite="start"] .plakat-hinweis:not(:empty) {
+    bottom: calc(var(--fuss) + var(--nav-zeile) + 1em);
+  }
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)) .plakat-hinweis:not(:empty) {
+    bottom: calc(var(--fuss) + max(92px, 14.5vh) + 1em);
+  }
+}
+
+/* Bei 150 Prozent in 4:3 halten wir die lange Karriere links vom Motiv.
+   Der Kopf bleibt über beiden Spalten am oberen Fensterrand. */
+@media (min-width: 700px) and (max-width: 820px) and (orientation: landscape) {
+  #einlass:not([data-seite="start"]) .plakat-blatt {
+    display: grid;
+    grid-template-columns: 46% 54%;
+    grid-template-rows: minmax(0, 1fr);
+    padding-top: var(--kopf);
+  }
+  #einlass:not([data-seite="start"]) .plakat-buehne {
+    --kleinbild: min(54vw, 100vh);
+    --bild: var(--kleinbild);
+    order: 0;
+    align-self: center;
+    margin-top: 0;
+    padding-inline: 8px;
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  #einlass:not([data-seite="start"]) .plakat-kontext { flex: 1 1 200px }
+  #einlass:not([data-seite="start"]) .plakat-titelblock { padding-top: 0 }
+}
+@media (max-width: 820px) {
+  #einlass:not([data-seite="start"]) { --plakat-rand: 18px; --kopf: 48px }
+  #einlass:not([data-seite="start"]) .plakat-titelblock { padding-block: 6px }
+}
+@media (max-width: 699px) {
+  #einlass .innen-bereich { display: none }
+  #einlass:not([data-seite="start"]) .plakat-zurueck { font-size: 13px; letter-spacing: 0; max-width: 48vw }
+  #einlass:not([data-seite="start"]) .plakat-buehne { gap: 8px }
+  #einlass:not([data-seite="start"]) .plakat-kontext { font-size: 14px; padding-inline-start: .72em }
+  #einlass:not([data-seite="start"]) .plakat-titelblock { padding-block: 4px }
+  #einlass:not([data-seite="start"]) .plakat-reihe { min-height: 36px }
+}
+@media (max-width: 380px) {
+  #einlass:not([data-seite="start"]) .plakat-werkzeug { right: 6px }
+  #einlass:not([data-seite="start"]) .plakat-tastenreihe { gap: 1px }
+}
+@media (pointer: coarse) {
+  #einlass:not([data-seite="start"]) .plakat-reihe { min-height: 44px }
+}
+@media (forced-colors: active) {
+  #einlass:not([data-seite="start"]) .plakat-zeile[aria-current="true"]:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
+/* Bei wenig Höhe reserviert der Satzspiegel zuerst den tatsächlichen
+   Platz für Text und Bedienung einschließlich Fokus. Nur das Foto darf
+   nachgeben. object-fit: contain bewahrt die drei vollständigen Bilder.
+   Bei mehr Text als Platz bleibt die ganze Seite scrollbar. */
+@media (min-width: 671px) and (max-height: 690px) and (orientation: landscape) {
+  #einlass .comic .comic-seite {
+    box-sizing: border-box;
+    height: 100%;
+    justify-content: safe center;
+    padding-block: max(9px, var(--rand));
+    gap: min(var(--abstand), 1.7vh);
+  }
+  #einlass .comic .comic-seite > .comic-foto {
+    flex-shrink: 1;
+    min-height: min(27vh, 167px);
+  }
+}
+
+/* Auch beim Soundcheck bleibt der gewählte Raum rechts vollständig
+   im Bild. Links stehen der nächste Griff und die aktuelle Rückmeldung. */
+#einlass #pultkurs {
+  --gelb: var(--akzent);
+  --papier: var(--plakat-papier);
+  --tinte: var(--plakat-russ);
+  --mono: var(--plakat-mono);
+  --abstand: clamp(20px, min(3.55vw, 5.85vh), 98px);
+  --innen-motiv: min(49vw, 101vh);
+  --innen-klein: clamp(13px, min(1.09vw, 1.94vh), 26px);
+  font-family: var(--plakat-grotesk);
+}
+#einlass #pultkurs .leiste {
+  min-height: clamp(52px, 8.45vh, 142px);
+  background: var(--tinte);
+  color: var(--papier);
+  gap: clamp(10px, 1.9vw, 44px);
+  font: 700 var(--innen-klein)/1.4 var(--plakat-grotesk);
+}
+#einlass #pultkurs .leiste [data-zurueck] {
+  flex: none;
+  color: var(--gelb);
+  min-height: 38px;
+  letter-spacing: .03em;
+}
+#einlass #pultkurs .leiste [data-name] {
+  min-width: 0;
+  margin-left: auto;
+  font: 600 max(13px, 1em)/1.45 var(--plakat-grotesk);
+}
+#einlass #pultkurs .innen-sprache {
+  flex: none;
+  display: flex;
+  gap: .15em;
+  align-items: center;
+}
+#einlass #pultkurs .innen-sprache small {
+  margin-right: .4em;
+  font: 500 1em/1.3 var(--plakat-mono);
+  color: var(--plakat-leise);
+}
+#einlass #pultkurs .innen-sprache button {
+  min-height: 38px;
+  min-width: 2.45em;
+  text-align: center;
+}
+#einlass #pultkurs .innen-sprache button[aria-pressed="true"] {
+  color: var(--gelb);
+  text-decoration: underline 2px;
+  text-underline-offset: .42em;
+}
+#einlass #pultkurs .leiste button:focus-visible { outline: 2px solid var(--gelb); outline-offset: -2px }
+#einlass #pultkurs h1 { line-height: 1.12; letter-spacing: -.05em }
+#einlass #pultkurs .folge .zeichen { font: 700 .86em/1.16 var(--mono); letter-spacing: -.04em }
+#einlass #pultkurs .info { font-size: max(.83em, 13px); line-height: 1.35 }
+#einlass #pultkurs .schritt { letter-spacing: .105em; font-size: var(--innen-klein) }
+#einlass #pultkurs .unten { border-color: var(--plakat-linie); gap: .65em 1.5em }
+#einlass #pultkurs .unten .weiter { font-size: .94em }
+#einlass #pultkurs .ton button { min-width: max(32px, 1.7em); min-height: max(32px, 1.7em) }
+#einlass #pultkurs .ton span { font-variant-numeric: tabular-nums }
+@media (min-width: 760px) and (min-aspect-ratio: 6/5) {
+  #einlass #pultkurs .flaeche {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--innen-motiv);
+    padding-inline: var(--abstand);
+    gap: var(--abstand);
+    align-items: center;
+  }
+  #einlass #pultkurs .pult { padding: 1.9vh 0 }
+  #einlass #pultkurs .motiv {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    background-color: transparent;
+    padding: calc(var(--innen-motiv) * .625 + 1.45vh) 0 0;
+    justify-content: flex-start;
+    overflow: visible;
+  }
+  #einlass #pultkurs .motiv::before { content: none }
+  #einlass #pultkurs .motiv b {
+    position: absolute;
+    top: calc(var(--innen-motiv) * .22395833);
+    left: 20%;
+    width: 60%;
+    transform: translateY(-50%);
+    font: 700 calc(var(--innen-motiv) * .052)/1.12 var(--plakat-grotesk);
+    color: var(--papier);
+    letter-spacing: -.042em;
+    text-align: center;
+    text-shadow: 0 1px 5px #000;
+  }
+  #einlass #pultkurs .motiv p {
+    margin: 0;
+    max-width: 62ch;
+    color: var(--plakat-leise);
+    font: 500 clamp(14px, min(1.2vw, 2.23vh), 33px)/1.4 var(--plakat-grotesk);
+  }
+}
+@media (max-width: 759px), (max-aspect-ratio: 6/5) {
+  #einlass #pultkurs .flaeche { display: flex; flex-direction: column; justify-content: center }
+  #einlass #pultkurs .motiv { display: block; padding: 0 var(--abstand) 1.5em; background: none !important }
+  #einlass #pultkurs .motiv::before { content: none }
+  #einlass #pultkurs .motiv b { font-size: 1.12em; letter-spacing: -.02em; line-height: 1.2 }
+  #einlass #pultkurs .motiv p { max-width: 48ch; margin: .4em 0; font-size: .93em }
+}
+@media (max-width: 570px) {
+  #einlass #pultkurs .leiste { flex-wrap: wrap }
+  #einlass #pultkurs .leiste [data-name] { max-width: 100%; order: 2; flex-basis: 100%; margin-left: 0 }
+  #einlass #pultkurs .innen-sprache { margin-left: auto }
+  #einlass #pultkurs .unten { gap: .65em .92em }
+  #einlass #sammlung .sa-kopf { flex-wrap: wrap }
+  #einlass #sammlung .sa-kopf h1 { flex-basis: 100% }
+  #einlass .comic .comic-fuss .comic-weg { white-space: normal; text-align: left }
+}
+@media (forced-colors: active) {
+  #einlass #pultkurs .leiste button:focus-visible { outline-color: Highlight }
+  #einlass #pultkurs .motiv b { background: Canvas; color: CanvasText }
+}
+
+/* Im Soundcheck führt der Buchstabe. Die kurze Linie entspricht der
+   fühlbaren Markierung auf F und J. Beide bedienen dieselbe Klangprobe. */
+#einlass #pultkurs .schritt { color: var(--plakat-leise) }
+#einlass #pultkurs .tipp { line-height: 1.34 }
+#einlass #pultkurs .info {
+  color: var(--plakat-leise);
+  font-weight: 500;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#einlass #pultkurs .folge { margin-block: 1.35vh 1.8vh }
+#einlass #pultkurs .ohr-taste {
+  display: inline-flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  color: var(--gelb);
+  min-height: 44px;
+  min-width: max(44px, 1em);
+  font: 700 1.18em/1.16 var(--mono);
+  padding: .02em 0 .11em;
+}
+#einlass #pultkurs .ohr-taste .zeichen {
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  border: 0;
+}
+#einlass #pultkurs .ohr-taste::after {
+  content: "";
+  position: absolute;
+  bottom: .1em;
+  width: .44em;
+  height: max(3px,.053em);
+  background: currentColor;
+}
+#einlass #pultkurs .ohr-taste:is(:hover,:focus-visible):enabled { color: var(--papier) }
+#einlass #pultkurs .ohr-taste:is(:hover,:focus-visible):enabled::after { width: .62em }
+#einlass #pultkurs .ohr-taste:disabled { color: var(--plakat-leise); opacity: 1 }
+#einlass #pultkurs .ohr-taste:disabled::after { content: none }
+#einlass #pultkurs .punkte { margin: .6vh 0 1.35vh }
+
+/* Auf dem Schild trägt nur die aktuelle Seite die Lichtfarbe. Die Linie
+   unterscheidet sie auch ohne Farbe. Das Schild bleibt beim Umschalten ruhig. */
+#einlass #pultkurs .motiv b {
+  text-transform: uppercase;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+#einlass #pultkurs[data-leise="false"][data-phase="links"] .motiv b span:first-child,
+#einlass #pultkurs[data-leise="false"][data-phase="rechts"] .motiv b span:last-child {
+  color: var(--gelb);
+  text-decoration: underline max(2px,.065em);
+  text-underline-offset: .15em;
+}
+@media (min-width: 760px) and (min-aspect-ratio: 6/5) {
+  #einlass #pultkurs .motiv b { font-size: calc(var(--innen-motiv) * .049) }
+}
+
+/* Lautstärke dort bedienen, wo die Pfeile stehen. Die Breite der ersten
+   Spalte bleibt bei „Ton an“ und „Ton aus“ gleich. */
+#einlass #pultkurs .info:empty { display: none }
+#einlass #pultkurs .pult .ton {
+  display: grid;
+  align-self: flex-start;
+  flex: none;
+  grid-template-columns: 5.75em max-content max-content max-content;
+  gap: .85em;
+  font: 600 max(13px, .82em)/1.3 var(--plakat-grotesk);
+  color: var(--plakat-leise);
+}
+#einlass #pultkurs .ton button {
+  min-width: 44px;
+  min-height: 44px;
+  white-space: nowrap;
+  text-align: left;
+}
+#einlass #pultkurs .ton button::before {
+  content: attr(data-pfeil);
+  margin-right: .42em;
+  font: 500 1em var(--mono);
+}
+#einlass #pultkurs .ton button:is(:hover,:focus-visible):enabled {
+  color: var(--gelb);
+  text-decoration: underline;
+  text-underline-offset: .26em;
+}
+#einlass #pultkurs .ton button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px }
+#einlass #pultkurs .ton [data-pegel] {
+  min-width: 5.5ch;
+  text-align: center;
+  font: 700 1em var(--mono);
+  color: var(--papier);
+}
+@media (max-width: 359px) {
+  #einlass #pultkurs .pult .ton {
+    grid-template-columns: repeat(3, max-content);
+    row-gap: 0;
+  }
+  #einlass #pultkurs .ton [data-stumm] { grid-column: 1 / -1 }
+}
+#einlass #pultkurs .unten { gap: .52em 1.12em }
+#einlass #pultkurs .unten > button {
+  min-height: 36px;
+  font-size: max(13px,.83em);
+  font-weight: 500;
+}
+#einlass #pultkurs:not([data-phase="fertig"]) .unten .weiter {
+  margin-left: auto;
+  background: none;
+  padding-inline: .12em;
+  color: var(--plakat-leise);
+}
+#einlass #pultkurs:not([data-phase="fertig"]) .unten .weiter:is(:hover,:focus-visible) {
+  color: var(--papier);
+  text-decoration: underline;
+  text-underline-offset: .27em;
+}
+#einlass #pultkurs[data-leise="true"] :is([data-stumm], .info) { color: var(--gelb) }
+#einlass #pultkurs[data-leise="true"][data-phase="takt"] .folge .zeichen { color: var(--plakat-leise) }
+#einlass #pultkurs .unten button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+#einlass #pultkurs[data-phase="fertig"] .unten .weiter:focus-visible { outline-color: var(--papier) }
+@media (max-width: 759px), (max-aspect-ratio:6/5) {
+  #einlass #pultkurs .motiv b { white-space: normal }
+  #einlass #pultkurs .info { white-space: normal }
+}
+@media (max-width: 570px) {
+  #einlass #pultkurs .unten { gap: .35em .88em }
+  #einlass #pultkurs .pult { padding-block: 1.3vh }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #einlass #pultkurs .ohr-taste::after { transition: width 110ms ease-out }
+}
+/* Das fotografierte Pult passt nur zum deutschen Menü mit DE-Tastatur.
+   Sonst ist das Foto innen bei gleicher Oberkante 9 % größer. Im
+   Soundcheck wechselt die Sprache am Dialog, die Tastatur bleibt am Einlass.
+   Sein sichtbarer Teil ist mittig 100/109 breit und von oben 100/109 hoch.
+   Die Tafel folgt dem im Bild festen Abstand von 22,39583 % der Bildbreite. */
+@media (min-width: 760px) and (min-aspect-ratio: 6/5) {
+  #einlass[data-layout="us"] #pultkurs .motiv,
+  #einlass #pultkurs[lang="en"] .motiv { background-size: 0 0 }
+  #einlass[data-layout="us"] #pultkurs .motiv::before,
+  #einlass #pultkurs[lang="en"] .motiv::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: calc(var(--innen-motiv) * .625);
+    background-image: inherit;
+    background-repeat: no-repeat;
+    background-size: 109% auto;
+    background-position: center top;
+    z-index: -1;
+  }
+  #einlass[data-layout="us"] #pultkurs .motiv b,
+  #einlass #pultkurs[lang="en"] .motiv b {
+    top: calc(var(--innen-motiv) * .22395833 * 1.09);
+  }
+}
+#einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) :is(.plakat-foto-alt,.plakat-foto) {
+  transform-origin: center top;
+  clip-path: inset(0 4.12844% 8.25688%);
+}
+#einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) .plakat-buehne .plakat-orttafel-slot {
+  transform: translate(-50%,-50%) scale(1.09);
+}
+@media (min-width:821px) {
+  #einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) :is(.plakat-foto-alt,.plakat-foto) {
+    transform: translate(-50%,-50%) scale(1.09);
+  }
+  #einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) .plakat-buehne .plakat-orttafel-slot {
+    top: calc(50% + var(--bild) * (.22395833 * 1.09 - .3125));
+  }
+}
+@media (max-width:820px) {
+  #einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) :is(.plakat-foto-alt,.plakat-foto) {
+    width: var(--kleinbild);
+    left: 50%;
+    transform: translateX(-50%) scale(1.09);
+  }
+  #einlass:is([lang="en"],[data-layout="us"]):not([data-seite="start"]) .plakat-buehne .plakat-orttafel-slot {
+    top: calc(var(--kleinbild) * .22395833 * 1.09);
+  }
+}
+
+/* Das Vollbild behält die für den Eingang gewählte Perspektive. */
+#einlass:is([lang="en"],[data-layout="us"])[data-seite="start"] :is(.plakat-foto-alt, .plakat-foto) {
+  clip-path: inset(0 0 5.25% 0);
+}
+
+@media (min-width: 821px) and (min-height: 468px) and (min-aspect-ratio: 3/2) and (max-aspect-ratio: 191/100) and (forced-colors: none) {
+  @supports (mask-image: linear-gradient(black, transparent)) and selector(&) {
+    #einlass[data-seite="start"]:has(.plakat-nav > [data-id="tutorial"]:first-child + [data-modus2943="frei"] + [data-id="soundcheck"] + [data-id="karriere"]:nth-last-child(4)) {
+      --fuss: clamp(54px, 6.45vh, 142px);
+
+      /* Die Stimme der ersten Comicseite. Der zweite Text in der
+         Kopfzeile hat auch bei einem langen Gastnamen eigenen Platz. */
+      & .plakat-ortmarke {
+        color: var(--akzent);
+        font: 700 var(--plakat-groesse-meta)/1.3 var(--plakat-mono);
+        letter-spacing: .1em;
+        margin-top: calc(var(--kopf) * .235);
+      }
+      & .plakat-auftakt {
+        width: 41vw;
+        margin-top: calc(var(--kopf) * .435);
+        font: italic 400 clamp(17px, min(1.5vw, 2.6vh), 40px)/1.2 Georgia, "Liberation Serif", serif;
+      }
+
+      & .plakat-reihe[data-aktiv="true"] { background: none }
+
+      /* Der Schnitt steht bündig neben den Großbuchstaben des ersten Ziels. */
+      & .plakat-reihe:first-child .plakat-zeile[aria-current="true"]::before {
+        top: calc(var(--nav-zeile) * .21 - (var(--film-haupt) - var(--film-taste)) * .96 + var(--film-haupt) * .17);
+        height: calc(var(--film-haupt) * .82);
+      }
+
+      /* Nur die Fußzeile braucht durchgehend Schwarz. Das helle Band
+         auf dem fotografierten Pult liegt hinter ihr. Oben bleibt der
+         bisherige Kontrast für Logo, Text, Gast und Sprache erhalten. */
+      & .plakat-lichtfall {
+        background:
+          linear-gradient(0deg, #060608 0, #070709 5.9vh, #070709db var(--fuss),
+            #07070924 calc(var(--fuss) + 2.6vh), transparent calc(var(--fuss) + 5.1vh)),
+          radial-gradient(ellipse 52vw 15vh at 14% 0, #070709c2, transparent),
+          linear-gradient(180deg, #050507e3, #060607a8 7%, #06060770 11%, transparent 18.5%);
+      }
+
+      /* Die Decks brauchen Leselicht bis hinter die kleinen Angaben.
+         Zwischen den beiden Schatten liegt der echte Mischer. Die Maske
+         ist auf den unteren Streifen begrenzt, auch beim Fotoübergang. */
+      & .plakat-lichtfall::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0;
+        height: calc(var(--film-pult) + 5.5vh);
+        background: linear-gradient(0deg, #060608, #070709ed var(--fuss),
+          #070709d6 var(--film-pult), transparent);
+        mask-image: linear-gradient(90deg, black 37%, transparent 42%, transparent 58%, black 63%);
+      }
+      /* Bei vergrößerter Schrift bleiben die Ziele je Teller
+         gleich groß. Nur der Blick auf die Fader wird schmaler. */
+      @media (width < 1100px), (height < 660px) {
+        --fuss: clamp(56px, 8.1vh, 156px);
+        & .plakat-auftakt { width: var(--satzbreite, 39vw); font-size: clamp(15px, 3.2vh, 17px) }
+        & .plakat-lichtfall::after {
+          mask-image: linear-gradient(90deg, black 42%, transparent 46%, transparent 54%, black 58%);
+        }
+      }
+    }
+  }
+}
+
+/* Neben der Liste bleibt der Hinweis mittig. Braucht er mehr Zeilen,
+   wächst er vom unteren Rand aus nach oben, ohne die Liste zu verschieben. */
+@media (min-width: 821px) {
+  #einlass[data-seite="karriere"] .plakat-kontext {
+    align-self: flex-end;
+    margin-bottom: .2em;
+    translate: 0 min(0px, 50% - var(--fuss) * .5 + .2em);
+  }
+
+  /* Mit zwei Reihen kommt links ein zweites Pfeilpaar hinzu.
+     Rechts braucht nur die Webfassung Platz für Spielstand und Enter. */
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)) .plakat-buehne {
+    padding-inline-start: calc(var(--saum) + max(16vw, var(--plakat-groesse-meta) * 16));
+  }
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)):has(.stand-knopf) .plakat-buehne {
+    padding-inline-end: calc(var(--saum) + max(21vw, var(--plakat-groesse-meta) * 21));
+  }
+}
+
+
+/* Neben dem Foto sind auf sehr breiten Monitoren schon Ränder frei.
+   Die Abstände innerhalb des Fotos richten sich deshalb nach dem Bild. */
+@media (min-width: 821px) and (aspect-ratio > 12/5) {
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)) .plakat-buehne {
+    --fussmass: max(var(--bild) / 100, var(--plakat-groesse-meta));
+    padding-inline-start: calc(var(--saum) + 16 * var(--fussmass));
+    padding-inline-end: calc(var(--saum) + max(14 * var(--fussmass), 16ch));
+  }
+  #einlass[data-seite="start"]:has(.plakat-nav > :nth-child(8)):has(.stand-knopf) .plakat-buehne {
+    padding-inline-end: calc(var(--saum) + 21 * var(--fussmass));
+  }
+}
+
+
+/* Die vier Bildecken bleiben auch ohne die Beschriftung ein vollständiger Knopf. */
+#einlass #vollbild, #einlass .plakat-vollbildhilfe { display: none }
+#einlass[data-seite="start"] .plakat-druck:not([hidden]):not([inert]) #sprache:not([hidden]) ~ #vollbild {
+  display: inline-flex;
+  position: relative;
+  order: 3;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: .54em;
+  min-width: 40px;
+  min-height: 40px;
+  margin-inline-start: clamp(6px, .7vw, 15px);
+  padding: 0 .58em;
+  font: inherit;
+  font-weight: 650;
+  letter-spacing: .01em;
+  color: var(--plakat-papier, #fff8f1);
+  line-height: 1;
+  cursor: pointer;
+  text-shadow: 0 1px 5px #000;
+}
+#einlass #vollbild svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-linecap: square;
+  stroke-width: 2;
+  filter: drop-shadow(0 1px 2px #0009);
+}
+#einlass #vollbild::before {
+  content: '';
+  position: absolute;
+  height: 1em;
+  width: 1px;
+  left: -.23em;
+  background-color: #fff6;
+}
+#einlass #vollbild:is(:hover,:focus-visible,[aria-pressed="true"]) :is(span,svg) { color: #ffb377 }
+#einlass #vollbild:focus-visible { outline: 2px solid #ffbd82; outline-offset: -2px }
+#einlass[data-seite="start"] .plakat-druck:not([hidden]):not([inert]) #sprache:not([hidden]) ~ .plakat-vollbildhilfe:not([hidden]) {
+  display: block;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 4;
+  width: max-content;
+  max-width: min(78vw, 29em);
+  padding: .55em .85em;
+  color: #fffaf0;
+  background: #100e0cea;
+  text-align: right;
+  font-size: 15px;
+  line-height: 1.4;
+}
+@media (max-width: 1420px), (min-aspect-ratio: 2/1), (max-height: 680px) {
+  #einlass #vollbild span { display: none }
+  #einlass[data-seite="start"] .plakat-druck:not([hidden]):not([inert]) #sprache:not([hidden]) ~ #vollbild { padding: 0 }
+}
+
+#einlass .plakat-fuss a[data-quellen] {
+  display: block; pointer-events: auto; color: inherit; text-underline-offset: .18em;
+  font: 500 max(12px, 1em)/1.35 system-ui, sans-serif; padding-block: .24em;
+}
+#einlass .plakat-fuss a[data-quellen]:focus-visible { outline: 2px solid currentColor; outline-offset: 2px }
+#einlass .plakat-druck[inert] a[data-quellen] { display: none }
+
+/* Der Vorraum hat für den Fuß ein eigenes Raster. Die Wahl der Zeile bleibt erhalten. */
+#einlass .plakat-fuss:has(.stand-knopf) .plakat-fuss-rechts { order: 2 }
+#einlass .plakat-fuss button.stand-knopf {
+  min-height: 42px;
+  padding-inline: .35em;
+  color: var(--akzent);
+  line-height: 1.24;
+  text-align: left;
+  white-space: nowrap;
+}
+#einlass .stand-knopf small {
+  display: block;
+  color: var(--plakat-leise);
+  font: 400 max(12px, .92em)/1.35 var(--plakat-grotesk);
+}
+@media (min-width: 821px) {
+  #einlass[data-seite="start"] .stand-knopf { margin-inline-start: auto }
+  #einlass[data-seite="start"]:has(.stand-knopf) .plakat-buehne {
+    padding-inline-end: calc(var(--saum) + max(17vw, var(--plakat-groesse-meta) * 17));
+  }
+}
+#einlass[data-seite="spieler"] .stand-knopf small { display: none }
+@media (max-width: 480px) {
+  #einlass .plakat-fuss:has(.stand-knopf) { gap: .35em; font-size: 12px }
+  #einlass .plakat-fuss .stand-knopf { white-space: normal; max-width: 40vw }
+}
+
+#stand-transfer {
+  color-scheme: dark;
+  color: var(--plakat-papier);
+  font: 450 clamp(16px, 1.15vw, 23px)/1.42 var(--plakat-grotesk);
+  width: min(32em, 95vw);
+  max-width: 95vw;
+  max-height: 94dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--plakat-linie);
+  border-top: 3px solid var(--akzent);
+  background: #101116;
+  padding: clamp(16px, 3vw, 44px);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+#stand-transfer::backdrop { background: rgb(5 6 10 / .78) }
+#stand-transfer header, #stand-transfer .stand-weg {
+  display: flex;
+  gap: .6em;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+#stand-transfer header {
+  color: var(--akzent);
+  font: 500 .85em/1.3 var(--plakat-mono);
+}
+#stand-transfer h1 { margin: .25em 0; font-size: 2.15em; line-height: 1; letter-spacing: -.04em }
+#stand-transfer h2 { margin: 0 0 .45em; font-size: 1.3em }
+#stand-transfer :is(h1,h2):focus { outline: none }
+#stand-transfer p { margin: .65em 0; color: var(--plakat-leise) }
+#stand-transfer p:empty { margin: 0 }
+#stand-transfer :is([data-hilfe], #stand-regel, #stand-fehler) { font-size: .93em }
+#stand-transfer .stand-weg { margin-block: 1.2em .9em }
+#stand-transfer button {
+  font: 600 1em var(--plakat-grotesk);
+  flex: 1 1 10em;
+  min-height: 44px;
+  padding: .6em .8em;
+  border: 1px solid var(--plakat-linie-stark);
+  background: #1b1d23;
+  color: inherit;
+  cursor: pointer;
+}
+#stand-transfer button[data-zurueck] { flex: 0 0 auto; border: 0; background: none; color: var(--plakat-leise) }
+#stand-transfer button[data-anlegen] { width: 100%; color: #090a0d; background: var(--akzent); border-color: transparent }
+#einlass #stand-transfer :is(button,input):focus-visible {
+  outline: 2px solid var(--plakat-papier);
+  outline-offset: 3px;
+}
+#stand-transfer button:hover:enabled { border-color: var(--akzent); text-decoration: underline; text-underline-offset: .2em }
+#stand-transfer section { border-top: 1px solid var(--plakat-linie); padding-top: 1em }
+#stand-transfer dl { display: grid; grid-template-columns: 1fr 1fr; gap: .3em 1em; margin: 0 0 .8em }
+#stand-transfer dt { color: #c8c8d0 }
+#stand-transfer dd { margin: 0; font-weight: 600; text-align: right }
+#stand-transfer label { font-weight: 600 }
+#stand-transfer input[type=text] {
+  margin-top: .3em;
+  width: 100%;
+  min-height: 44px;
+  padding: .6em;
+  font: inherit;
+  color: inherit;
+  background: #090a0d;
+  border: 1px solid #878892;
+  user-select: text;
+}
+#stand-transfer #stand-fehler { color: #ffb9ab }
+#stand-transfer p[role=status] { color: var(--akzent) }
+
+
+/* Den echten Raum und seine Akzentfarbe auch beim Laden beibehalten. */
+#einlass .plakat-aufbau {
+  overflow: auto;
+  align-content: safe end;
+  padding-inline: max(5vw, 50vw - clamp(240px, 19vw, 430px));
+  background-image: linear-gradient(0deg, #050609fa, #050609ed max(16vh, 118px), transparent max(42vh, 248px));
+}
+#einlass .plakat-aufbau h2 { overflow-wrap: anywhere; color: var(--film-weiss, #fffaf0) }
+#einlass .plakat-aufbau p { text-shadow: 0 1px 5px #000 }
+#einlass .plakat-aufbau button { font-size: max(15px, var(--plakat-groesse-meta)); text-decoration: underline; text-underline-offset: .22em }
+#einlass .plakat-aufbau button:focus-visible { outline: 2px solid var(--akzent); outline-offset: -2px }
+@media (max-width: 480px) {
+  #einlass .plakat-aufbau { grid-template-columns: minmax(0, 1fr); row-gap: .35em }
+  #einlass .plakat-aufbau button { justify-self: start; margin: 0 0 0 -.55em }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #einlass .plakat-aufbau progress::-webkit-progress-value { transition: width 180ms ease-out }
+}
+
+/* Einstieg 194 */
+@media (min-width: 1280px) and (max-width: 1420px) and (min-height: 691px) and (max-aspect-ratio: 191/100) {
+  #einlass[data-seite="start"] #vollbild span {
+    display: inline;
+    white-space: nowrap;
+    font-size: max(13px, 1em);
+  }
+  #einlass[data-seite="start"] .stand-knopf small { font-size: max(13px, .92em) }
+  #einlass .comic .comic-fuss :is(.comic-weg, .comic-sprung) kbd { font-size: max(13px, .9em) }
+  #einlass .comic .comic-fuss .comic-weiter kbd { font-size: max(13px, .82em) }
+}
+
+/* Die Wahl mit zwei längeren Antworten bekommt in Querformat mehr Zeilenhöhe. */
+@media (min-width: 760px) and (min-height: 691px) and (aspect-ratio > 1/1) {
+  #einlass .comic.comic[data-frage="ja"] {
+    --abstand: clamp(8px, 1.14vh, 23px);
+    --rand: 1.06vh;
+    --breite: min(94vw, 133vh, 2490px);
+    --erzaehlung: clamp(18px, min(1.95vw, 2.45vh), 42px);
+  }
+  #einlass .comic[data-frage="ja"] .comic-frage { column-gap: 1.12em }
+}
+
+/* Die zwei sichtbaren Wege liegen im selben Navigationsband.
+   Kein zweiter Fokus und keine Schranke vor dem ersten Story-Einstieg. */
+#einlass[data-seite="start"] .plakat-nav > .plakat-reihe[data-modus2943] .plakat-zeile-name {
+  font-weight: 700;
+  line-height: 1.16;
+  overflow-wrap: normal;
+  letter-spacing: -.035em;
+}
+#einlass[data-seite="start"] .plakat-reihe[data-modus2943] .plakat-zeile-info {
+  font-family: var(--film-schrift);
+  font-size: clamp(14px,min(1.17vw,2.1vh),34px);
+  font-weight: 550;
+  letter-spacing: -.01em;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+#einlass[data-seite="start"] .plakat-reihe[data-modus2943="story"][data-id="tutorial"] .plakat-zeile-info {
+  color: var(--akzent);
+}
+#einlass[data-seite="ort"] .plakat-fuss:has(.frei-optionen2943) {
+  gap: .38em;
+  letter-spacing: -.02em;
+}
+#einlass[data-seite="ort"] .plakat-fuss .frei-optionen2943 {
+  color: var(--plakat-papier);
+  padding-inline: .28em;
+}
+@media (min-width:821px) {
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-modus2943]):has(> :nth-child(7):last-child) {
+    display: grid;
+    grid-template-columns: minmax(0,1.42fr) minmax(0,1.23fr) minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.63fr) minmax(0,1.14fr);
+    column-gap: .72vw;
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-modus2943]):has(> :nth-child(7):last-child) > .plakat-reihe {
+    grid-column: auto;
+    margin-inline: 0;
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-modus2943]):has(> :nth-child(7):last-child) > .plakat-reihe:first-child { margin-left: .93em }
+  #einlass[data-seite="start"] .plakat-nav:not(:has(> :nth-child(8))) .plakat-reihe[data-modus2943] .plakat-zeile-name {
+    font-size: clamp(17px, min(1.95vw,3.35vh),60px);
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> :nth-child(13)) {
+    grid-template-columns: repeat(7,minmax(0,1fr));
+  }
+}
+@media (min-width:1100px) and (min-aspect-ratio:3/2) and (max-aspect-ratio:191/100) {
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-modus2943]):has(> :nth-child(7):last-child) {
+    grid-template-columns: minmax(0,1.4fr) minmax(0,1.27fr) minmax(0,1.1fr) minmax(0,.94fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.59fr) minmax(0,1.16fr);
+  }
+  #einlass[data-seite="start"] .plakat-nav:has(> [data-modus2943]):has(> :nth-child(7):last-child) > .plakat-reihe:nth-child(4) { grid-column: 5 }
+}
+@media (max-width:820px) {
+  #einlass[data-seite="start"] .plakat-reihe[data-modus2943] .plakat-zeile { min-height: 44px }
+  #einlass[data-seite="start"] .plakat-reihe[data-modus2943] .plakat-zeile-name { font-size: clamp(18px,4.9vw,22px) }
+  #einlass[data-seite="start"] .plakat-reihe[data-modus2943] .plakat-zeile-info { font-size: clamp(14px,3.7vw,17px) }
+}
+@media (max-height:440px) and (max-width:699px) and (orientation:landscape) {
+  #einlass[data-seite="start"]:has(.plakat-reihe[data-modus2943]) { --kleinbild: min(100vw,22vh) }
+}
+
+/* Kleine, ruhige Anzeige auf der Haupttafel des 16:10-Fotos. */
+#einlass .plakat-pultlicht {
+  position: absolute;
+  pointer-events: none;
+  top: calc(50% - min(14.16667vh, 8.85417vw));
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(23.04vh, 14.4vw);
+  height: min(4vh, 2.5vw);
+  color: var(--akzent);
+  opacity: .83;
+}
+#einlass .plakat-pultlicht > span {
+  width: 3%;
+  opacity: .2;
+  background: currentColor;
+  box-shadow: 0 0 min(.9vh, .5625vw) currentColor;
+}
+#einlass .plakat-pultlicht > .plakat-plus {
+  width: 16%;
+  height: 92%;
+  margin: 0 4%;
+  opacity: 1;
+  background:
+    linear-gradient(currentColor 0 0) center / 100% 24% no-repeat,
+    linear-gradient(currentColor 0 0) center / 24% 100% no-repeat;
+  box-shadow: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #einlass .plakat-pultlicht > span { transition: opacity .32s ease-out }
+}
+@media (max-width: 580px), (max-height: 400px), (forced-colors: active) {
+  #einlass .plakat-pultlicht { display: none }
+}

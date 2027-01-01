@@ -1,0 +1,71 @@
+# Die Ruhe der Hände: Nach rund 50 Minuten läuft eine Platte etwa zweieinhalb Minuten allein, erst Groove, dann Break (Punkt 34). Je Ruhe eine Szene.
+# Format wie hof.txt: - Erzählung   < jemand   > du   ~ 8 acht Sekunden Stille. Keine Klangmarken.
+# Der erste Satz sagt sofort, dass die Hände frei haben. Kein Wort über Gesundheit, Müdigkeit oder Pausen, die man machen soll.
+# Kein Satz sagt, wo jemand steht, was er tut oder was gerade zu hören ist: Der Break kann früher oder später kommen als die Zeile.
+# Höchstens 60 Zeichen je Zeile. Lesen und Stille zusammen 105 bis 115 Sekunden: Ist es weniger, streckt rast.js alle Lücken gleich, auch die zwischen Frage und Antwort.
+
+[Von allein]
+- Die hier läuft von allein. Hände frei.
+~ 24
+> So eine mischt man nicht. Der hört man zu.
+~ 30
+< Und wann bist du wieder dran?
+~ 3
+> Wenn sie fertig ist mit uns.
+~ 26
+- Bis dahin gehört ihr das Pult.
+
+[Nur Musik]
+- Keine Zeile, nur Musik. Die Hände haben frei.
+~ 24
+< Fehlt da nicht was?
+~ 4
+> Nein. Genau dafür kommt man her.
+~ 30
+- Eine gute Platte füllt den Raum auch ohne dich.
+~ 24
+- Zum Glück spielst du nur gute.
+
+[Nichts drehen]
+- Jetzt nichts tippen, nichts drehen. Nur hören.
+~ 24
+< Und wenn der Bass weggeht?
+~ 3
+> Der kommt wieder. Der kommt immer wieder.
+~ 36
+- Das Schwerste am Auflegen ist, nichts zu tun.
+~ 18
+> Heute fällt es leicht.
+
+[Eine für dich]
+- Die hier ist für dich. Zu tippen gibt es nichts.
+~ 22
+- Den ganzen Abend legst du für andere auf.
+~ 16
+> Eine darf man selbst hören.
+~ 20
+- Ganz. Ohne schon an die nächste zu denken.
+~ 24
+- Danach wird wieder aufgebaut.
+
+[Steht in den Noten]
+- Die Tafel bleibt leer, die Hände auch. Das gehört so.
+~ 28
+- In der Musik heißt das Pause. Es steht in den Noten.
+~ 34
+< Wie lange?
+~ 3
+> Das entscheidet die Platte.
+~ 18
+< Dann hat sie Geschmack.
+
+[Vertrauen]
+- Die nächsten Takte macht die Platte allein. Hände frei.
+~ 22
+< Traust du ihr das zu?
+~ 4
+> Der schon.
+~ 28
+- Manche werden besser, je länger man sie lässt.
+~ 28
+- Die hier ist so eine.

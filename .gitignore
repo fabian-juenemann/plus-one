@@ -1,0 +1,38 @@
+# Generated sites and dependencies
+/node_modules/
+/ausgabe/
+/zweite/
+/second/
+/probe[0-9]*/
+/mein-set/
+/my-set/
+/preview-*/
+# Keep local contributions and original recordings private by default
+/platten/
+*.djstand
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.aif
+*.aiff
+# Bundled audio is required in a fresh checkout
+!/media/**/*.ogg
+!/media/**/*.wav
+!/media/**/*.mp3
+# Local credentials and development files
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.log
+*.zip
+*.7z
+*.tar
+*.tgz
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

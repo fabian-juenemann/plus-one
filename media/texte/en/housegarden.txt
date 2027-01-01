@@ -1,0 +1,381 @@
+raum: housegarden
+
+[ankommen]
+I like the air up here.
+The roof is catching every note.
+No rush on this floor.
+Leave your coat on the sofa.
+A whole room for one {melodie:chord}.
+Come in under the hanging plants.
+I brought the long versions.
+The lamp is on and the {bass:bass} is warm.
+Let your ears adjust.
+I play these at home too.
+
+[groove]
+Let it ring out.
+Keep that {melodie:chord} in the air.
+Feel that sway?
+Those hats sound like sand.
+Take a solo.
+The record has a little wobble to it.
+Let the {melodie:keys} bloom.
+Feel how warm the wood is.
+The cue can wait.
+I left a gap for your part.
+That note bends.
+Someone drew a heart in the steam.
+Ease off the top.
+A long slow turn of the {regler:dial}.
+Hear the {laub:leaves}?
+Let the piano take its time.
+Stay for side B.
+A softer {kick:kick} under the high notes.
+Lean into the hum.
+You can dance in slippers.
+The air feels good.
+The shaker leans a bit left.
+I hear a {stimme:voice}.
+I left my cue marks on the wrong side.
+Ease up a little.
+The {hall:reverb} reaches the glass.
+It slips off key.
+Who sang the low harmony?
+I can walk home.
+Let the voice come up between the bells.
+Warm up the {bass:bass}.
+My crate smells of incense.
+Stay for the fade.
+The chords have fuzzy edges.
+A lazy bassline.
+The softest thing on here is the snare.
+You know this bit.
+@0-30 A touch of {rot:red} in the dark.
+{echo:Echo} that rimshot.
+The first verse is a sigh.
+The room exhales.
+The amp has a little {summen:hum} of its own.
+Dance by the fern.
+Sit where the leaves tickle.
+Dance in place.
+Try it in a minor key.
+Wake up the {hihat:hats}.
+One chord in and the jacket comes off.
+Count the bells.
+@0-60 I could mix in that {regen:rain}.
+Land on the one.
+We have time for the intro.
+Just let it drift.
+@75-100 I can see the scratches on the vinyl now.
+Soak it in {hall:reverb}.
+The kick is wearing socks.
+Sing it in thirds.
+One note on a cheap synth.
+I kept the sleeve.
+I missed my stop to hear the outro.
+The chord lingers.
+A {wind:breeze} lifts the fringe.
+That {glas:glass} sings.
+The back row knows the words.
+I like a long mix.
+Even the {aquarium:aquarium} has a rhythm.
+Let the pad drift.
+I saved this dub for you.
+Who put jazz on?
+Look how wide that groove is.
+{nicken:Nod} if you hear it.
+I only meant to play the first few bars.
+We can go lower.
+I can hear the {rille:needle} land.
+I love that skip.
+The break is half the record.
+My EQ gets a rest.
+I saved this one for a room with plants.
+Mute the {kick_weg:drum kit}.
+@15-50 Blue sky through green glass.
+Tape hiss and all.
+The lamp buzzes in tune.
+I lost my place.
+I almost wore out the last ten seconds.
+The wax is warm.
+Let the {fenster:windows} sing along.
+The {holz:floor} creaks.
+Give that bell a whole bar.
+Was that a whisper?
+Follow the light across the {decke:beams}.
+Keep it loose.
+Slip in just behind the beat.
+The toms rumble.
+Let the strings take over.
+Cheers to the {bar:bar}.
+Even the lampshade came dressed to dance.
+Easy on the brass.
+{blick:Look} my way for the cue.
+Let the bells fade.
+That fringe is pure silk.
+Dust on the decks.
+I can hear you humming through the mix.
+{loop:Loop} that breath.
+@75-100 Now I can read the label.
+A bit more swing.
+I learned this one by ear.
+Will you sing too?
+I can barely see the hands on the clock.
+Is that a flute?
+Let the {bass_weg:bass} sit this out.
+Give me a {laecheln:smile}.
+I almost sold this record.
+The strings ache.
+@50-100 Let some {daemmerung:daylight} onto the turntable.
+Stretch that vowel.
+The tune hides in the chords.
+Play the long cut.
+Can you hear the pedal move?
+{augen_zu:Eyes} shut for this.
+The piano player kept the squeaky stool.
+
+[aufbau Roof]
+Lift that chord a little higher.
+Up to the glass.
+{jetzt:Fly}
+[kurz]
+Up high
+{jetzt:Fly}
+
+[aufbau Felt]
+I lifted the piano lid.
+Hear the hammers?
+{jetzt:Play}
+
+[aufbau Frost]
+A film of {dumpf:frost} on the glass.
+Wipe a circle.
+Look {jetzt:through}
+[kurz]
+{dumpf:Frost}
+{jetzt:Clear}
+
+[aufbau Sleeve]
+No name on the sleeve.
+Just one word in ink.
+{jetzt:Dance}
+
+[aufbau Landing]
+Heels up.
+Hold it.
+And {jetzt:land}
+[kurz]
+Heels up
+{jetzt:Land}
+
+[aufbau Room]
+Pull the {bass_weg:bass} out.
+See how much room we have?
+Fill it {jetzt:up}
+[kurz]
+{bass_weg:Bass out}
+{jetzt:Back}
+
+[aufbau Fringe]
+Watch the {wind:fringe} on that lamp.
+A tiny swing.
+Now {jetzt:sway}
+[kurz]
+{wind:Breeze}
+{jetzt:Sway}
+
+[aufbau Solo]
+Listen for the gap.
+The next four bars are {jetzt:yours}
+
+[aufbau Cloud]
+Let that {hall:reverb} roll in.
+Up to our knees.
+Now {jetzt:float}
+[kurz]
+{hall:Reverb}
+{jetzt:Float}
+
+[aufbau Knock]
+I hear a knock.
+Anyone home?
+Come {jetzt:in}
+[kurz]
+Knock
+Come {jetzt:in}
+
+[aufbau Garden]
+First the {laub:leaves}.
+Then the branches.
+The whole {jetzt:garden}
+[kurz]
+{laub:Leaves}
+{jetzt:Bloom}
+
+[aufbau Quiet]
+Keep this between us.
+On the count of three.
+{jetzt:Sing}
+
+[aufbau Dust]
+I wiped the dust off this record.
+The needle hits the groove.
+What did I miss?
+That little {jetzt:pop}
+
+[aufbau Three]
+One note in the air.
+A second just below.
+All we need is one more.
+Make it a {jetzt:chord}
+
+[aufbau Gipfel Window]
+You can hear this tune out in the garden.
+Just the {dumpf:low} notes through the glass.
+Put your ear to the window.
+You know the people in there.
+They saved you a spot by the lamp.
+Throw open the {jetzt:door}
+[kurz]
+{dumpf:Shut}
+{jetzt:Open}
+
+[aufbau Gipfel Coat]
+I know that look.
+You put your jacket on a whole record ago.
+Then the piano came in.
+You got as far as the door.
+I have the other side cued up on this deck.
+Take that jacket {jetzt:off}
+
+[break Bell]
+A bell with a long {hall:tail}.
+[kurz]
+Long {hall:tail}
+
+[break Glass]
+Cool glass.
+Warm hands.
+
+[break Rain]
+@0-60 Hear the {regen:rain}?
+I left the mic on.
+[kurz]
+{regen:Rain}
+On mic
+
+[break Key]
+One key still down.
+
+[break Leaf]
+Just the {laub:leaves}.
+[kurz]
+Just {laub:leaves}
+
+[break Room]
+A little space to breathe.
+[kurz]
+Breathe
+
+[break Ribbon]
+Tape hiss in my left ear.
+
+[break Seat]
+Rest your feet.
+Keep humming.
+
+[break Glow]
+@15-50 Blue through the skylight.
+
+[drop]
+@weiter Leave the {melodie:chord} hanging up there.
+@weiter Keep that soft {kick:kick} going.
+@weiter Add a whisper of {hihat:hats}.
+@weiter Carry the {stimme:voice} over the next bar.
+@weiter Give the strings some {hall:room}.
+@weiter Roll in the {bass:bass}.
+@weiter Let the last note {echo:echo}.
+@weiter Bring the top end {hoehen_da:up}.
+@weiter Give that {regler:dial} a gentle twist.
+@weiter {loop:Loop} the first beat.
+The whole place just exhaled.
+I bought the record for this bit.
+The floor comes back in under us.
+The piano gets the last word.
+So much air under one roof.
+That tune took its time getting here.
+Even the lowest note can float.
+This part always gets me.
+You can put your coats back down.
+The {fenster:panes} are singing in color.
+
+[uebergang Roof]
+Take the long way round this time.
+Let it {tausch:turn}
+[kurz]
+Slow {tausch:turn}
+
+[uebergang Sleeves]
+The old sleeve can go in the crate.
+Pass me the {tausch:next}
+
+[uebergang Tuning]
+Both pianos are in tune.
+Let them trade {tausch:places}
+[kurz]
+Trade {tausch:places}
+
+[uebergang Glass]
+Blue glass over a yellow sleeve.
+Pick a new {tausch:color}
+
+[uebergang Hands]
+I can do this with my eyes shut.
+Your {tausch:turn}
+[kurz]
+Your {tausch:turn}
+
+[uebergang Soft]
+I want the old melody to linger.
+Just change the {tausch:bass}
+[kurz]
+Swap {tausch:bass}
+
+[uebergang Twin]
+I brought the original and the dub.
+Try the other {tausch:mix}
+[kurz]
+New {tausch:mix}
+
+[uebergang Weather]
+A change in the air above us.
+Here comes the {tausch:breeze}
+
+[uebergang Door]
+Leave the door open a crack.
+Let the next one {tausch:in}
+[kurz]
+Come {tausch:in}
+
+[uebergang Time]
+I can hear the needle near the label.
+One more turn.
+Let it {tausch:go}
+[kurz]
+Let it {tausch:go}
+
+[ausklang]
+I can hear the garden again.
+One last turn of the platter.
+Leave the little lamp on for me.
+My coat can wait one more tune.
+
+[outfit]
+&hut That hat always makes me {laecheln:smile}.
+&hut The beads swing exactly on the two.
+&finger Those frames go well with this tune.
+&finger I like the silver chain over black.
+&brille You make black look easy.
+&grosser You can hear it all with your {augen_zu:eyes} shut.
+&muetze That hat could headline in here.
+&zopf That braid keeps better time than I do.

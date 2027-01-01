@@ -1,0 +1,36 @@
+[The long side]
+- Hands off the keys. This one plays itself.
+~ 23
+< When do you start mixing again?
+~ 4
+> See that long pale line near the label?
+~ 27
+> Somewhere on the other side of it.
+~ 27
+- You have time to listen.
+
+[First listen]
+- Let your hands rest. The record is playing.
+~ 21
+< I always thought you worked through this bit.
+~ 7
+> The first time I heard it, I did.
+~ 26
+< What changed?
+~ 6
+> I missed my favourite part.
+~ 20
+- The whole side is yours to hear.
+
+[One spare minute]
+- You can take your hands off the keys for a while.
+~ 21
+< I was going to ask you something.
+~ 8
+> Take your time.
+~ 26
+< Can we leave this one on?
+~ 5
+> That was the plan.
+~ 21
+- The record keeps turning.

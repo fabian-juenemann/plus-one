@@ -1,0 +1,433 @@
+raum: ueberall
+[ankommen]
+Are we ready for the first {kick:kick}?
+Give me a {nicken:nod} if you hear it.
+I will take it from here.
+Let the first {melodie:chord} settle.
+A little space for the next dancer.
+The first bar is yours.
+I have a good feeling about this side.
+Give the {rille:record} a second to catch up.
+[groove]
+One hand on the {regler:fader}, one ear on the room.
+Let the {kick:kick} through on its own.
+I want to hear that first little {klick:click}.
+That snare lands just behind the beat.
+The {bass:bass} walks up and the melody slides down.
+A little more air on the {hihat:hats}.
+Take the {bass_weg:bass} out.
++ Keep that space for a beat.
++ Bring it {bass_da:back}.
+Catch the last {loop:hit}.
++ Let it go round once.
++ Now let it {loop_los:go}.
+Turn the filter {dumpf:down}.
++ Wait for the snare.
++ Open it {hoehen_da:up}.
+Take the {hoehen_weg:top} off this one.
++ Let the {hoehen_da:highs} through again.
+I keep that spare lead under the desk.
+Is that a shaker or a loose screw?
+Listen for the breath before the {stimme:voice}.
+Give me some {haende:hands} on the next beat.
+Leave a little {hall:room} around that clap.
+A {klatschen:clap} for the people behind the speakers.
+Run that {echo:echo} all the way to the back.
+The drummer was having a very good day.
+Start the bar a fraction late.
+One side of these headphones is held on with tape.
+Who put the record back in the sleeve backwards?
+The middle of the floor has the best {bass:bass}.
+Take the {kick_weg:drums} down.
++ Let the {melodie:keys} take over.
+Hear how that note bends at the end?
+This is the bit I kept rewinding.
+Hold still for the {still:gap}.
+Let the {hihat:hats} fill in the cracks.
+Light on the fingers. Heavy on the {kick:kick}.
+That second {stimme:voice} comes in on the left.
+The {rille:groove} is almost worn through.
+Just a little {nicken:nod} to keep us together.
+Someone has marked the break with a tiny star.
+A little {nebel:fog} to catch the light.
+[aufbau Quiet]
+Let the {stimme:voice} go first.
+Now the rest of us.
+{jetzt:Sing}
+[kurz]
+All
+{jetzt:Sing}
+[aufbau Gap]
+I am leaving a gap.
+You know what comes next.
+{jetzt:Bass}
+[kurz]
+Wait
+{jetzt:Bass}
+[aufbau Floor]
+Feel the {boden:floor} through your shoes.
+Give it a little push.
+{jetzt:Jump}
+[kurz]
+Ready
+{jetzt:Jump}
+[aufbau Drum]
+Just the snare.
+Let it roll.
+{jetzt:Kick}
+[kurz]
+Roll
+{jetzt:Kick}
+[aufbau End]
+One more bar.
+Go easy on the {regler:fader}.
+{jetzt:Push}
+[kurz]
+Easy
+{jetzt:Push}
+[aufbau Weight]
+Drop the {bass_weg:low end}.
+Hold it there.
+Feel that space?
+Fill it right back up.
+{jetzt:Heavy}
+[kurz]
+Low
+{jetzt:Heavy}
+[break Space]
+Put the {stimme:voice} right in the middle.
+Leave the sides empty.
+[kurz]
+Just air
+[break Time]
+I can hear the old record spinning.
+[kurz]
+Still here
+[break Quiet]
+Close your {augen_zu:eyes}.
+Listen for the {melodie:piano}.
+[kurz]
+Soft {melodie:keys}
+[break Breath]
+Give the room a moment to breathe.
+[kurz]
+Breathe
+[uebergang Merge]
+Both records on the same beat.
+Slide {tausch:across}
+[kurz]
+Slide {tausch:over}
+[uebergang Downbeat]
+Hold the old bass for a second.
+Here comes the {tausch:new}
+[kurz]
+New {tausch:bass}
+[uebergang Snap]
+I can hear the snares line up.
+Time to {tausch:cut}
+[kurz]
+Clean {tausch:cut}
+[uebergang Fade]
+Take one hand off the old record.
+Let the new one {tausch:run}
+[kurz]
+Let it {tausch:run}
+[drop]
+@weiter Keep that {loop:beat} for another round.
+@weiter The {hihat:hats} go straight over the top.
+@weiter Stay with the {bass:bass} for a bar.
+@weiter Catch your breath on the next one.
+@weiter Send the snare back as an {echo:echo}.
+@weiter Now let the {melodie:keys} come through.
+@weiter Give me a {klatschen:clap} on the offbeat.
+@weiter The {kick:kick} can take it from here.
+@weiter Let the {stimme:voice} cut through.
+@weiter Carry that {hall:tail} into the next bar.
+[ausklang]
+I will leave the last groove running.
+That was the last one in the bag.
+Thank you for staying till the end.
+One more {nicken:nod} before we go.
+Take care of each other on the way home.
+The {bass:bass} will be in my shoes for days.
+Let the last {melodie:note} ring out.
+[danach zeile]
+Right in time.
+Clean as a whistle.
+That felt good.
+[danach gut]
+Keep that feeling.
+We are locked in.
+Nothing to fix there.
+[danach uebergang]
+I barely heard the switch.
+That was a clean cut.
+The two records fit like a glove.
+[danach drop]
+Right on the one.
+[danach aufbau]
+All the way up.
+[outfit]
+&muetze That hat is keeping time.
+&brille I like those glasses.
+&zopf That braid has a rhythm of its own.
+[faden Tape]
+@barn Pass me the yellow tape.
+@elise-yard The tape is holding up nicely.
+@kstreet The last strip is on my headphones.
+[groove]
+The {hihat:hats} hiss.
+Lift the lid.
+I hear the rain.
+The left dial sticks.
+I slide it in.
+The label is red.
+It starts late.
+The end is near.
+I feel that hit.
+She lifts a hand.
+The air is still.
+I hear a hiss.
+Let it sink in.
+He lifts his heel.
+The lid rattles.
+Her feet slide.
+I test the {regler:fader}.
+I hear the tape.
+I like that hiss.
+The {rille:needle} drifts.
+It lands flat.
+It feels like silk.
+The snare rattles.
+This is the take.
+His hands shake.
+The red light blinks.
+I find the lead.
+I rest a finger here.
+The {regler:fader} is stiff.
+I lean in and listen.
+Take the left side.
+I let the {hall:hiss} fade.
+Set the snare aside.
+It feels lighter.
+It starts with air.
+I feel it in my heels.
+He lifts his hat.
+Let the {kick:kick} hit.
+The tape is thin.
+I hear a flute.
+The skin is tight.
+I turn the dial.
+The tune is familiar.
+The flute is flat.
+A {stimme:duet} starts.
+Let the drums talk.
+I count in threes.
+The clap cuts in.
+I cut the {bass_weg:bass}.
++ I count to four.
++ I let it {bass_da:back} in.
+The bell rings.
+I cup one ear.
+I lost the count.
+The rim shot cuts.
+I grin at the drummer.
+I tap the case.
+The pitch goes up.
+The {melodie:organ} growls.
+A hi hat slips in.
+The toms roll on.
+My feet agree.
+I miss the first beat.
+I count the second beat.
+I find the groove.
+I put the {loop:loop} on.
+I hum the alto part.
+The singer laughs.
+The mic is still on.
+The record crackles.
+I feel the room move.
+The crowd leans in.
+The drum skin bends.
+I wave you in.
+The strings buzz.
+I play the {melodie:keys}.
+Who hit that bell?
+I swap the leads.
+I watch the levels.
+The bassline wobbles.
+The next one skips.
+I fix the mix.
+I see the red mark.
+The last note bends.
+The label is blank.
+The needle jumps.
+I hold the {loop:beat}.
+The tune changes key.
+I like the quiet bit.
+The cymbal shivers.
+This side is warped.
+The snare is crisp.
+I check the cue.
+The groove is deep.
+The beat swings wide.
+I feel a low rumble.
+The hi hat opens.
+I ride the {regler:gain}.
+A note slips out.
+This side ends here.
+We land together.
+The sock on the mic works.
+The piano runs downhill.
+The old tape runs slow.
+Let the {echo:echo} chase us.
+One note floats above us.
+I save a beat for you.
+The rim of the case hums.
+I can hear a shoe squeak.
+I let the {hihat:hats} cut through.
+The horns lean into it.
+I drop the {kick_weg:kick} for a beat.
++ Then I bring the {kick:kick} back.
+I hear a chair scrape.
+She drums on my sleeve.
+He claps with his eyes shut.
+Both feet leave the floor.
+The sound rolls over us.
+The bass goes round a corner.
+It goes quiet in my left ear.
+The needle finds a new groove.
+I leave a little room for luck.
+The voices in the back sing along.
+The band comes in half a beat late.
+There is a dent in the rim of the case.
+I borrowed this record for one night.
+Who put the price tag on the wrong side?
+It only sounds like that on this copy.
+The singer clears her throat before the note.
+That squeak is on the record too.
+
+# Low notes, rests and cues shared by both keyboards.
+[groove]
+I kill the buzz.
+The jack is loose.
+I hear a buzz.
+The lead buzzes.
+That snare sizzles.
+A thin buzz fades.
+The tape hisses and fizzles.
+I zip the case.
+The zip jams.
+The zip is stuck.
+The bell rings twice.
+I set it to zero.
+Both dials read zero.
+The low end buzzes.
+That bass has fuzz.
+I added some fuzz.
+The chords get jazzy.
+I know that jazz riff.
+The lights dazzle me.
+I hear a faint sizzle.
+The haze lifts.
+The room goes hazy.
+The air starts to fizz.
+I feel a breeze.
+I fix a loose jack.
+I hear a soft click.
+The jack clicks in.
+I tap the jack.
+I just caught it.
+The next six are mine.
+The bass shakes the box.
+I keep an extra lead.
+I reach for the mixer.
+The mix is dry.
+I try the next cue.
+The next bit is quiet.
+The quiet side wins.
+It gets quiet here.
+I need a quiet beat.
+I have a quick look.
+I take a quick sip.
+The floor squeaks.
+The quiet bit lasts.
+I quote the drummer.
+I check the queue.
+We shake the quiet off.
+The needle squeals.
+I like a quick cut.
+We skip a quarter note.
+The bass ducks, then jumps.
+You count and I follow.
+I turn, and you wave.
+One step left, then right.
+It slips, but I catch it.
+One tap, two clicks.
+I listen, then lean in.
+I tap twice, you nod.
+First the kick, then the clap.
+Left ear, right ear.
+I wait, then let it ring.
+I point, and she spins.
+I blink, and the beat is back.
+The band stops, but we keep time.
+One side swings, the other glides.
+We lose a beat, then find it again.
+The note bends, but it never breaks.
+On the sleeve, a date and two names.
+The drummer rushes, but the bass holds back.
+I tried this at home, just once.
+
+[faden Mark]
+@barn I mark the side with a yellow dot.
+@waterbridge The little yellow dot is wearing off.
+@globe I know the side by touch now.
+[faden Receipt]
+@elise-yard A receipt blows out of my record bag.
+@kstreet The receipt makes a neat little bookmark.
+@berghall I paid two euros for the loudest record here.
+[faden Count]
+@elise-indoor Two taps on the case mean I am ready.
+@housegarden Someone taps twice on the glass.
+@trezor I hear two taps on the other side of the gate.
+[faden Sleeve]
+@barn I fold a wet sleeve over the chair.
+@kisskat The paper is dry but the corners curl up.
+@sunrise A line of mud still marks the paper.
+[faden Tune]
+@waterbridge I hum four notes into the glass.
+@rombus I find those four notes in the drone.
+@sunrise The piano plays the rest of the tune.
+[groove]
+The label says 33.
+I turn it up to 45.
+This side lasts 9 minutes.
+I paid 2 euros for this.
+The first 8 bars are just drums.
+I draw a 1 by the first break.
+The snare comes in on 4.
+That is take 6 on the tape.
+I see 3 stars by the title.
+I wrote 1997 on the sleeve.
+The note lasts 5 beats.
+I find track 7 in the dark.
+The dial reads 0 again.
+I bought this one in 2004.
+Give me 16 bars to find a match.
+This mix runs 4:30.
+I marked the label "slow".
+A pencil mark says "wait".
+I found a long-lost mix.
+The hi-hat cuts off early.
+Here comes the kick!
+That's my cue.
+It's the old mix.
+I've got the next one.
+There's a pop on the tape.
+I can't hear the bass in this ear.
+I'm keeping this record.
+That's the one we heard outside.
+I didn't know you played the keys.
+I'll save that cut for next time.
+I've got a spare if you need it.

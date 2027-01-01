@@ -1,0 +1,69 @@
+# Short sound cues for the two records on the decks.
+legende: My pick
+oder: or
+druck: driving / laid back
+waerme: warmer / cooler
+eine: I picked <titel>.
+eine: I pulled <titel> from the crate.
+mehrere: My last pick was <titel>.
+mehrere: I saved <titel> for the last switch.
+wort cheese-burger: thumps
+wort neogafric: clicks
+wort bot-10243: clatters
+wort nightshift: dives
+wort ai-chous: answers
+wort dance-by-dawn: creaks
+wort smallface: scrapes
+wort razor: bubbles
+wort paramo2-magdalena: chimes
+wort kerfuffle-gil: bounces
+wort continuum-mechanics: rattles
+wort zweitausend: haunts
+wort gameover: calls
+wort stand-your-ground: rings
+wort last-warning: snaps
+wort hotfixx: saws
+wort reborn-b: gallops
+wort world-rev-kurz: whistles
+wort torture-chamber: clanks
+wort quantum: cracks
+wort solitary-enzyme: knocks
+wort warm-flesh: rasps
+wort asymmetric: flutters
+wort neunziger: sways
+wort morovvat: pulses
+wort sweet-dreams: breathes
+wort obsidian-halted: pops
+wort heads-earth: rushes
+wort prav: twists
+wort up-there: spins
+wort see-the-abyss: tilts
+wort kairo: tinkles
+wort hervor: claps
+wort nu-jazz: speaks
+wort ryko-patry: hops
+wort infinite: rolls
+wort iris: woody
+wort arcturus: ticks
+wort ag: deep bounce
+wort todo-sigue: brushes
+wort estate: floats
+wort qayllakuy: sweeps
+wort ich-bin-dur: plucks
+wort purgatory: hammers
+wort angular: buzzes
+wort mode-two: drones
+wort paramo2-brendon: sputters
+wort overfeeding: squeaks
+wort envy: swells
+wort white: drips
+wort blossom: flows
+wort mothership: jumps
+wort carousel-probe: clacks
+wort wishes: hums
+wort convex: squawks
+wort regular: gurgles
+wort bare-en-maind: growls
+wort borokol: smacks
+wort footwork: flicks
+wort happy-people: sings

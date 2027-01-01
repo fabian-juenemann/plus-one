@@ -1,0 +1,21 @@
+{
+  "name": "plus-one",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node tools/server.mjs",
+    "test": "node tools/check.mjs && node --test tools/decoder.test.mjs tools/mixer.test.mjs tools/pages.test.mjs",
+    "dev": "node tools/dev.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=24.19.0 <25"
+  }
+}

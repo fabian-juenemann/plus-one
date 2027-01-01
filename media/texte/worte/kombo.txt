@@ -1,0 +1,44 @@
+# German nightbook and optional status messages. No numbers or marks for the player.
+# hands: first
+ruhig: Noch Zeit.
+fliessend: Läuft noch.
+schnell: Gleich noch eine.
+vorschnell: Wieder da.
+vier: Die ganze Seite.
+ersteVier: Ach, so geht die.
+mehr: Noch Platz.
+sicherer: Den kenn ich.
+bestwert: Die hier bleibt.
+
+# hands: finding
+ruhig: Ich lass sie auslaufen.
+fliessend: Die Hülle liegt noch da.
+schnell: Die nächste schon im Ohr.
+vorschnell: Ich nehm die lange.
+vier: Die Seite ist durch.
+ersteVier: Die merk ich mir.
+sicherer: Das kommt mit.
+an: Der Zähler ist an.
+aus: Der Zähler ist aus.
+bestwert: Noch nicht umdrehen.
+
+# hands: flowing
+ruhig: Der Kopfhörer liegt neben mir.
+fliessend: Ich war noch bei der ersten Rille.
+schnell: Der Takt ist mit nach Hause gekommen.
+vorschnell: Eine Platte im Kopf voraus.
+vier: So lange hatte ich die Hand am Fader.
+ersteVier: Den Teil will ich noch mal hören.
+mehr: Im Koffer ist noch Platz.
+sicherer: Ich find die Stelle wieder.
+bestwert: Ich hör noch eine Seite mit.
+
+# hands: flying
+ruhig: Die ganze Zeit war noch Platz für einen Takt.
+fliessend: Die Platte war um und ich war noch mittendrin.
+schnell: Ich hab auf dem Heimweg noch die Becken mitgespielt.
+vorschnell: Ich hab schon die nächste Platte in der Hand.
+vier: Die beiden Seiten hab ich auf einmal gehört.
+ersteVier: Mit der einen hätte ich den ganzen Abend spielen können.
+sicherer: Ich weiß noch, an welcher Stelle ich die Hand weggenommen hab.
+bestwert: Ich schau mal, was auf der anderen Seite ist.

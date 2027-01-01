@@ -1,0 +1,90 @@
+raum: kstreet
+[ankommen]
+You made it.
+I kept a place by the heater.
+That scarf suits you.
+The last train was empty.
+You can leave your coat on the chair.
+Still in my good shirt.
+No need to bring anything.
+Pass me the wet gloves.
+
+[groove]
+I brought the last slice of cake.
+The {hihat:hi-hat} sounds like a little bell.
+Nobody here has to make a speech.
+My aunt would like this record.
+Wrap the {bass_weg:bass} up.
++ Tie a ribbon round it.
++ Open it {bass_da:again}.
+Four candles and a four count.
+The tea is still hot.
+One strand of tinsel in the {rille:groove}.
+The pavements were empty on my way here.
+An orange rolls across the booth.
+Warm your hands on the cup.
+We saved you the good chair.
+A row of {laternen_an:lights} along the rail.
+You still have snow on your shoulders.
+The whole street smells of cloves.
+The coat hooks are full.
+One mitten on the speaker.
+It is warm enough to take my jumper off.
+I left a light on in the kitchen.
+My sister picked this one.
+A tiny {echo:ring} from the far end of the room.
+It took three buses to get here.
+Nobody wants the last biscuit.
+We put the table against the wall.
+A paper star turns above the deck.
+No need to go home yet.
+That old record still {rille:crackles}.
+Keep the little lights on.
+The wax has set on the windowsill.
+A red sleeve and a green label.
+Make one more space on the bench.
+Someone has brought a whole pie.
+My hands are warm at last.
+I can hear the pipes in the wall.
+The {bahn:train} runs all night.
+Bring the chair a little closer.
+Even the bells are on time.
+I still have a ribbon in my pocket.
+The frost is melting on the glass.
+A loose thread of silver on the floor.
+
+[drop]
+There goes the star.
+The whole table {boden:shakes}.
+Warm feet at last.
+Everybody is here.
+The {kick:kick} is back.
+
+[aufbau Ribbon]
+Leave the ribbon on.
+Pull the loose {jetzt:end}
+[kurz]
+Open it {jetzt:now}
+[aufbau Gift]
+I know that shape under the paper.
+A square with a round {jetzt:heart}
+[aufbau Lights]
+One bulb at a time.
+All the way along the wire.
+Right to the last {jetzt:light}
+[aufbau Gipfel Table]
+We used to have to clear the table first.
+Then someone would carry the chairs outside.
+Tonight we have the floor to ourselves.
+Keep one chair for my coat.
+Let us {jetzt:dance}
+[break Snow]
+The whole street is white.
+I can hear my own steps again.
+[break Candle]
+A little pool of wax.
+A little pool of light.
+[uebergang Present]
+Pass the parcel to the other {tausch:side}
+[uebergang Another]
+I kept one present for {tausch:last}

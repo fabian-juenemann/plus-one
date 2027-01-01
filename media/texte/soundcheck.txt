@@ -1,0 +1,31 @@
+# Der Soundcheck am Anfang. Eine Zeile je Runde, das Spiel nimmt so viele, wie es braucht.
+# leicht: die erste Zeile, klein geschrieben. gross: danach, normale Schreibung, aber nur häufige Buchstaben.
+# voll: alles dabei, falls das noch nicht reicht. neu: für ganz neue Finger.
+raum: ueberall
+
+# Der erste Satz nach dem Tor am ersten Abend bleibt unverändert.
+[soundcheck leicht]
+Na, erstes Mal?
+Links ist da, rechts ist da, der Rest ist Bass.
+# us Eins, zwei, eins, zwei, kommt das da hinten an?
+Eins, zwei, eins, zwei, hört ihr mich da hinten?
+
+[soundcheck gross]
+Hallo da hinten. Der Bass ist gleich warm.
+Ein Kabel noch, dann sind wir alle da.
+Rechts ein bisschen lauter. Danke, so ist es gut.
+
+[soundcheck voll]
+# us Die Spitzen etwas leiser, bitte. Das zischt noch.
+Höhen etwas zurück, bitte. Das zischt noch.
+# us Zehn Signale, ein Mixer, kein Brummen. Exakt so.
+Zwölf Kanäle, ein Mixer, kein Brummen. Exakt so.
+# us Jetzt einmal quer durch die Halle, alles auf zehn.
+Jetzt einmal quer durch die Halle, volle Lautstärke.
+
+[soundcheck neu]
+# us Kanal eins, kommt das hinten an?
+Kanal eins, hört ihr das da hinten?
+Der Takt ist da, jetzt fehlt nur ihr.
+Noch ein Kabel, dann geht es los.
+Die Nadel sitzt, der Rest kommt gleich.

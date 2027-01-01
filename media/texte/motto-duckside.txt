@@ -1,0 +1,204 @@
+raum: kstreet
+
+# hands: finding
+[ankommen]
+Beim {mond:Mond} bin ich.
+Da oben ist er.
+Da hängt er.
+Flugmodus.
+Ich kenn den {mond:Mond} vom Heimweg.
+Findest du mich von da?
+Wenn du mich suchst, ich steh beim {mond:Mond}
+Wir waren doch unterm {mond:Mond} verabredet.
+
+[groove]
+Der Filter geht {dumpf:zu}, Funkschatten.
++ Alles wie durch einen {dumpf:Helm}.
++ Und wieder {hoehen_da:Empfang}.
+Ein {echo:Echo}, das erst in acht Minuten zurückkommt.
+{hall:Hall} auf, da draußen ist viel Platz.
+Höhen {hoehen_weg:weg}, die Luft wird dünner.
+Mehr {nebel:Nebel}, wir fliegen auf Sicht.
+Die Ente {ente:schweigt}. Das heißt: Kurs halten.
+Ganz ruhig. Das Wackeln ist normal, das ist der Bass.
+Wir haben kein Problem. Ich wollte es nur mal melden.
+Hier draußen hört euch keiner. Also lauter.
+@60-100 Über dem Dach steht der Mond. Den nehmen wir mit.
+Letzter Funkkontakt vor der dunklen Seite.
+Kein Signal von der Erde. Schade. Weiter.
+Deck eins an Erde.
+Leise landen kann jeder.
+Den Kurs kennt die {rille:Nadel}.
+Die Erde leiser {hoehen_weg:drehen}.
+Ganz hinten links?
+Gleich seh ich dich.
+Hörst du mich da?
+Ein kurzes {nicken:Nicken}
+Bist du allein?
+Der {mond:Mond} am Kabel
+An Deck ist es {dunkel:dunkel}
+Zur Erde {echo:zurück}
+Fliegt einer mit?
+Einmal {loop:umdrehen}
+Gelbe {laternen_an:Laternen} an
+Der {bass:Bass} hebt ab.
+Alles {dunkel:schwarz} hier
+Eine {stimme:Stimme} im Funk
+Alle Kanäle {hoehen_da:offen}
+{rille:Vinyl} in der Luft
+Ein ferner {hall:Klang}
+Ich geb den {bass:Bass} frei.
+Empfang?
+Bin noch da.
+Leise landen.
+Wo bist du?
+Ich seh dich.
+Da oben {hall:Hall}
+Deck eins {klick:an}
+Ein {echo:Echo} vom Mond
+An die {rille:Nadel}
+Landen lassen
+Die {rille:Nadel} fällt
+Da {klick:knackt} es oben
+{dunkel:Dunkel} im Saal
+Das Deck hält
+Die {kick:Kick} landet
+Leise {dumpf:abdrehen}
+Noch im {loop:Kreis}
+Gleich unter dem {mond:Mond}
+Den Funk hab ich noch im Ohr.
+Einmal kurz {winken:winken} für dich.
+Ich zähl aus Versehen rückwärts.
+Einmal den {mond:Mond} zum Takt an.
+Die {rille:Nadel} setzt weich auf.
+Den {bass:Bass} bis auf den Balken.
+Die Höhen {hoehen_weg:raus} für den Funk.
+Der {loop:Loop} bleibt in der Bahn.
+Den {regler:Regler} für die Landung.
+Wer hat die {kugel:Kugel} hier geparkt?
+Gerade noch genug {hall:Raum} dafür.
+Bis zur nächsten Runde bin ich noch hier.
+Ich mach die Laternen {laternen_aus:aus} für den {mond:Mond}
+Ich wollte dir gerade schreiben,
++ dass ich schon da bin. Da bist du ja.
+Sag kurz Bescheid, wenn du gelandet bist.
+Ich mach dir noch mal die Laternen {laternen_an:an}
+Das {echo:Echo} von hier oben brauch ich selbst.
+Für die Landung auf der anderen Seite
++ muss ich bloß die {rille:Platte} umdrehen.
+Den Bass nehm ich eine Runde {bass_weg:raus}
++ und hol ihn gleich am selben Punkt {bass_da:zurück}
+Einer hält das Kabel an der Erde fest
++ und ich leg hier oben die {rille:Platten} auf.
+Auf der Hülle ist die ganze {rille:Umlaufbahn} zu sehen.
+
+[drop]
+Pult an Erde: Wir kommen heute nicht mehr runter.
+Abgehoben, und alle {haende:Arme} treiben nach oben.
+Alle wieder da?
+Fast wie landen.
+Aufgesetzt.
+Wieder Boden.
+Da lande ich.
+Der Funk geht wieder durch.
+Das war die dunkle Seite.
+Der {bass:Bass} hat wieder Boden.
+Ich hab die ganze Zeit den {mond:Mond} im Blick gehabt.
+So weit bin ich mit der Seite noch nie gekommen.
+
+# hands: finding
+[aufbau Empfang]
+Eine Stimme aus dem Funk.
+Ich hör sie
+{jetzt:klar}
+
+# hands: first
+[aufbau Funk]
+Alle an Deck
+{jetzt:Start}
+
+[aufbau Funkspruch]
+Pult an Mond, bitte {echo:kommen}.
+Es rauscht nur.
+Pult an Mond.
+Da atmet doch wer.
+Laut und deutlich: {jetzt+ente:Quak}
+[kurz]
+{echo:Hallo}?
+{jetzt+ente:Quak}
+
+# hands: flowing
+[aufbau Gipfel Erde]
+Eine Runde um die Erde hat die Platte hinter sich.
+Sie landet bei mir.
+Auf dem Teller.
+{jetzt:Willkommen}
+
+# hands: flying
+[aufbau Gipfel Zweite Seite]
+Bis ich die richtige Stelle auf der Platte finde,
+kannst du einmal um den Mond laufen.
+Wenn du wieder da bist, leg ich die andere Seite auf.
+Ganz am Anfang.
+Direkt vor der
+{jetzt:Landung}
+
+[aufbau Krater]
+Ein Krater.
+Noch ein Krater.
+Ein sehr {still:großer}.
+{jetzt:Drüber}
+[kurz]
+{still:Loch}!
+{jetzt:Drüber}
+
+# hands: flowing
+[aufbau Umdrehen]
+Vom Mond kenn ich nur die eine Seite.
+Von der Platte kenne ich beide.
+Ich dreh die hier mal
+{jetzt:andersrum}
+
+# hands: first
+[aufbau Umlauf]
+Einmal rum
+Noch {jetzt:einer}
+
+# hands: finding
+[aufbau Unten]
+Von hier oben bis in die erste Reihe.
+{jetzt:Landung}
+
+[break Erde]
+Von hier passt die Erde hinter einen Daumen.
+
+# hands: flowing
+[break Mond]
+Ein {mond:Mond} über dem Teller.
+
+# hands: flying
+[break Rille]
+Ich kann die dunkle Seite von hier aus hören.
+
+# hands: first
+[break Schatten]
+Leise im All.
+
+# hands: finding
+[break Stille]
+Der Funk ist weg.
+
+# hands: finding
+[uebergang Bahn]
+Die erste ist gelandet.
+Die nächste {tausch:startet}
+
+# hands: flying
+[uebergang Durch]
+Der letzte Ton von der alten Seite kreist noch.
+Für die nächste Runde nehm ich den {tausch:mit}
+
+# hands: flowing
+[uebergang Erde]
+Von hier oben komm ich mit der ersten nicht weit.
+Ich steig {tausch:um}

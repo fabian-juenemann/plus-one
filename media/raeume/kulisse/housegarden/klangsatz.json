@@ -1,0 +1,15 @@
+{"raum":"housegarden","name":"housegarden","wirkungen":{"regen":[0],"holz":[1,2,3,4,5,6,7,8,9],"scheibe":[10,11],"scheiben":[12,13]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":34.36,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"regen":{"rolle":"wirkung","klaenge":[0]},"holz":{"rolle":"wirkung","klaenge":[1,2,3,4,5,6,7,8,9]},"scheibe":{"rolle":"wirkung","klaenge":[10,11]},"scheiben":{"rolle":"wirkung","klaenge":[12,13]}},"klaenge":[
+{"instrument":"regen","rolle":"wirkung","wirkung":"regen","name":"rain-window_1","start":0.101,"dauer":24.499646,"pegel":-4.75},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_a_1","start":24.661,"dauer":0.85,"pegel":-3.15},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_b_2","start":25.561,"dauer":1.05,"pegel":-1.47},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_c_3","start":26.661,"dauer":0.75,"pegel":-4.87},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_1_d_4","start":27.461,"dauer":0.35,"pegel":-0.56},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_a_5","start":27.861,"dauer":0.95,"pegel":-3.17},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_b_6","start":28.861,"dauer":0.85,"pegel":-8.38},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_c_7","start":29.761,"dauer":1.250021,"pegel":-7.94},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"a_diele_2_d_8","start":31.061,"dauer":0.95,"pegel":-8.1},
+{"instrument":"holz","rolle":"wirkung","wirkung":"holz","name":"wood-creak_1","start":32.061,"dauer":0.379521,"pegel":0.68},
+{"instrument":"scheibe","rolle":"wirkung","wirkung":"scheibe","name":"glass-tap_1","start":32.501,"dauer":0.34,"pegel":-6.11},
+{"instrument":"scheibe","rolle":"wirkung","wirkung":"scheibe","name":"glass-chink_1","start":32.901,"dauer":0.38,"pegel":-9.22},
+{"instrument":"scheiben","rolle":"wirkung","wirkung":"scheiben","name":"glass-rattle-01_1","start":33.341,"dauer":0.41,"pegel":-6.57},
+{"instrument":"scheiben","rolle":"wirkung","wirkung":"scheiben","name":"glass-rattle-02_1","start":33.801,"dauer":0.419312,"pegel":-6.71}]}

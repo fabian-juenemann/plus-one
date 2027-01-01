@@ -1,0 +1,506 @@
+raum: waterbridge
+
+[ankommen]
+Eigentlich ist hier zu. Merkt man gar nicht.
+Nah am Wasser.
+Die {bar:Bar} da hinten.
+Direkt am Fluss.
+So tief.
+Die Brücke.
+Ganz am {fenster:Glas}
+Die Türme auf Augenhöhe.
+So nah hängt die {decke:Decke}
+Hier geht der Blick raus.
+Von der {bahn:Bahn} aus hab ich immer reingeguckt.
+Ihr kommt mit den {haende:Händen} fast ans Licht.
+Ich kenn die Scheibe von der anderen Seite.
+
+[groove]
+Alle schauen nach {decke:oben}. Der Lichtmann schaut nach unten.
+{rot:Rot} wie Glut, nicht wie Alarm.
+{gold:Kupfer}. Steht euch.
+Mach das Licht {dunkel:aus}. Die Stadt reicht.
+Da läuft Licht über deine {kleid:Schultern}.
+{dumpf:Filter} zu. So klingt es unter Wasser.
++ Und {hoehen_da:auftauchen}.
+{loop:Nochmal}. Nur dieses Stück.
++ {loop:Nochmal}.
++ Und {loop_los:weiter}.
+Alle {summen:summen} mit, und keiner trifft den Ton.
+Eine {melodie:Melodie} aus vier Tönen. Drei würden reichen.
+Diese {rille:Platte} hat hier schon mal einen Morgen gerettet.
+Das {bahn:Brummen} gehört nicht zur Platte. Das ist die Bahn.
+Der {bass:Bass} geht übers Wasser. Drüben tanzt einer mit.
+Die {rille:Platte} ist alt genug, um den Raum zu kennen.
+Die {bass:Basslinie} läuft einen Takt länger, als man denkt.
+Die gelbe {bahn:Bahn} kommt genau auf die Eins.
++ Das war Absicht. Nicht meine.
+Die Stadt liegt im {tropfen:Wasser} und wackelt im Takt.
+Mal was an die {fenster:Scheibe}, sie ist beschlagen genug.
+Wer rausschaut, verpasst die {decke:Decke}. Wer hochschaut, den Fluss.
+Im {glas:Glas} tanzt ihr noch mal, nur andersrum.
+Die {bahn:Bahn} ist voll mit Leuten, die nach Hause wollen. Komisch.
+Draußen ist es {blau:kalt}. Das kann so bleiben.
+@0-50 Das {tropfen:Wasser} ist schwarz, die Lichter schwimmen.
+@80-100 Die Spree wird {daemmerung:hell}. Die Decke hält dagegen.
+Auf der Bank links sitzen die, die gleich wieder {stampfen:tanzen}.
+Einer {blick:starrt} seit zehn Minuten nach oben. Lass ihn.
+Nur noch eine? Das hat hier nie {lachen:gestimmt}.
+Ihr seid leise geworden. Das ist ein {laecheln:Kompliment}.
+Typisch. Kaum ist es {laecheln:schön}, will einer gehen.
+Noch 5 {rille:Platten}. Vielleicht 6. Vielleicht Frühstück.
+Ich seh die Spree.
+Wärmeres {gold:Licht}
+Die {haende:Hände} ins Licht.
+Noch eine {bahn:Bahn}
+Bei dir noch frei?
+Ich fahr mit dir.
+Durch den {boden:Boden}
+Eine Runde {blau:Blau}
+Licht bis zur {bar:Bar}
+Wir {reden:reden} später.
+Ein {glas:Glas} am Rand.
+@50-78 {himmel:Himmel} überm Fluss.
+@80-100 Die Türme im Licht.
+Ein Ton in {blau:Blau}
+Die {hihat:Becken} glitzern.
+Dem {bass:Bass} nach
+Der {regler:Regler} hier
+Einmal {hall:Hall} darüber
+Die Kick mal {kick_weg:weg}
+Da ist noch {gold:Gold}
+Deine Seite {hell:hell}
+Hier fehlt {hall:Raum}
+Den Bass {bass_weg:mitnehmen}
++ Und wieder {bass_da:her}
+Seid ihr so nah?
+Nur die {melodie:Fläche}
+Das {echo:Echo} von drüben.
+Die {decke:Decke} an.
+Licht {dunkel:aus}
+So ein {blau:Blau}
+Die {bahn:Bahn} drüber.
+Licht aufs {glas:Glas}
+Ich {nicken:nick} rüber.
+Auf der Bank.
+Ich fahr später.
+Mehr {rot:Rot}
+Ich rück mal.
+@0-50 Noch {dunkel:dunkel}
+@80-100 Drüben {daemmerung:hell}
+Hier oben {decke:Licht}
+Fern das {echo:Echo}
+Ganz in {blau:Blau}
+Mehr {hall:Weite}
+Die {kick:Kick} hier
+Rüber ins {echo:Echo}
+{gold:Gold} bitte
+Das Licht {dunkel:weg}
+Ein kleiner {klick:Knacks}
+Das {glas:Glas} singt
+Langsam {dumpf:zu}
++ Wieder {hoehen_da:hell}
+Ich dreh die {decke:Decke} mal auf.
+Da drüben brennt Licht.
+Wer hat mir {glas:Wasser} gebracht?
+Ich glaub, ich kenn dich.
++ Aus der {bahn:Bahn} hier oben.
+Warmes Glas am Mixer.
+Ein {nicken:Nicken} aus der Ecke.
+Eine Handbreit bis zum {decke:Licht}
+Die Lichter an der {bar:Theke}
+Ich mach es kurz {dunkel:dunkel}
++ Nur um die Brücke zu sehen.
+Das {fenster:Fenster} einmal heller.
+Wie leise ihr {reden:redet} hier.
+@0-50 Der Fluss ist fast schwarz.
+@50-78 Etwas Blau am {himmel:Himmel}
+@80-100 Mir reicht das {daemmerung:Tageslicht}
+Das {blau:Blau} nehm ich zum {hall:Hall}
+Einen {melodie:Akkord} ans Fenster.
+Die {kick:Kick} einmal übers Wasser.
+Das {fenster:Glas} färbt sich {blau:blau}
+Für die Höhen einen {strahl:Strahl}
+Auf den Synthie ein {echo:Echo}
+Ein {klick:Klick} ist mir schon zu viel.
+Den Schlag noch {loop:mitnehmen}
+Der nächste {bass:Bass} gehört dir.
+Auf die {decke:Decke} mal ein {rot:Rot}
+Wir hören dieselbe {rille:Seite}
+Gib dem Schlag noch {hall:Raum}
+Schon liegt sie auf dem Teller.
+Das {gold:Gold} geb ich dir dazu.
+Jetzt kommen die {hihat:Becken} vor.
+Ein {echo:Echo} statt der Antwort.
+Am {fenster:Fenster} wird es lauter.
+Das ist die Platte von damals.
+Früher hab ich mir aus der {bahn:Bahn} immer
++ den Platz da vorne am Fenster ausgesucht.
+Wie kalt das {fenster:Fenster} an der Stirn ist.
+Mit dieser Hand spiel ich die {decke:Decke} dazu.
+Ich nehm das {rot:Rot} mit auf die andere Seite.
+Eine {bahn:Bahn} passt noch zwischen die Platten.
+Wenn ich von der Brücke aus hier reingucke,
++ such ich genau die Stelle, wo du stehst.
+Einmal will ich da unten stehen,
++ für die Stelle, die ich am Pult
++ jedes Mal verpasse, weil ich schon
++ nach der nächsten {rille:Platte} suche.
+Ich hätte gern ein bisschen {gold:Gold} für die Bar.
+@50-78 Da über der Brücke wird es {daemmerung:heller}
+@80-100 Gleich fahre ich da oben wieder vorbei.
+Ich kann im {fenster:Fenster} sehen, wo der {regler:Fader} steht.
+Die {bahn:Bahn} nehm ich ausnahmsweise mit in den Mix.
+Die {kick:Kick} von hier würd ich gern mitnehmen.
+@50-78 Das {blau:Blau} von draußen leg ich hier auf die Höhen.
+Für den einen Ton brauch ich fast die ganze {decke:Decke}
+Ich hör die {rille:Platte} heute mal von hier
++ und weiß noch, wo ich damals stand.
+Vom Wasser ist in der {rille:Rille} gar nichts drauf
++ ich hör es bloß jedes Mal mit.
+Den {hall:Hall} hier hör ich am liebsten von der Bank.
+Die {hihat:Becken} lass ich bis zur Scheibe durch.
+Ich hab den tiefen Ton gern nah am {boden:Boden}
+Ich würd die ganze {decke:Decke} auf den einen Schlag legen.
+Im Kopfhörer hat die {rille:Seite} anders geklungen.
+Ich nehm den {bass_weg:Bass} kurz mit nach draußen
++ und geb ihn euch am Fenster {bass_da:zurück}
+Das Licht {dunkel:aus} und die Musik bis ans Fenster.
+Leg mir den {hall:Hall} noch ein bisschen weiter raus.
+Die eine {rille:Platte} liegt bei mir immer oben
++ weil ich nachher so ungern nach ihr suche.
+Noch vor dem nächsten Takt ein wenig {gold:Gold}
+Ich leg die {hihat:Becken} dicht unter die {decke:Decke}
+Du hast mir die {rille:Seite} damals hier gezeigt
++ und jetzt steh ich selber auf der anderen Seite.
+Ich mag den kleinen {klick:Klick} direkt am {regler:Regler}
+Da oben läuft die halbe Platte mit.
+@80-100 Für den Rest der Platte reicht das Licht am {fenster:Fenster}
+
+[outfit]
+&grosser Für ihn hängt die Decke hier {blick:tief}.
+&bogen15b Die Decke hat ihre Lichter. Sie hat diese {blick:Frisur}.
+@28-78 &gold Du {blick:guckst} und lächelst {laecheln:zurück}
+@28-78 &gold Ich seh erst die Ringe. Du guckst {blick:hoch} und grinst {laecheln:zurück}
+
+# hands: finding
+[aufbau Arm]
+Von hier komm ich gerade noch ans
+{jetzt+decke:Licht}
+
+# hands: first
+[aufbau Beide]
+Dein Ufer
+Mein {jetzt:Ufer}
+
+# hands: finding
+[aufbau Brücke]
+Einmal unter die Brücke und wieder
+{jetzt:hervor}
+
+# hands: first
+[aufbau Dach]
+Über die ganze
+{jetzt+decke:Decke}
+
+# hands: flowing
+[aufbau Decke]
+Heb die Hand {haende:hoch} und schon
+passt der Abstand bis zur Decke
+gerade dazwischen.
+Und jetzt
+{jetzt+decke:Licht}
+[kurz]
+{haende:Hoch}
+{jetzt+decke:Licht}
+
+# hands: first
+[aufbau Eben]
+Noch mal hier
+{jetzt:Auflegen}
+
+# hands: flowing
+[aufbau Ecke]
+Beim Warten auf die Bahn war ich noch sicher,
+ich geh heute früh.
+Eine Seite.
+Höchstens
+{jetzt:zwei}
+
+[aufbau Eigentlich]
+Eigentlich war Schluss.
+Eigentlich.
+{jetzt:Noch mal}
+
+# hands: finding
+[aufbau Fenster]
+Vom Pult bis ans Fenster.
+Und dann
+{jetzt:zurück}
+
+[aufbau Festhalten]
+Halt dich fest.
+Am Träger.
+An irgendwem.
+{jetzt:Loslassen}
+
+# hands: first
+[aufbau Fluss]
+Bis ans Glas
+{jetzt:Weiter}
+
+# hands: flying
+[aufbau Gipfel Damals]
+Als wir die letzte Platte hier gehört haben,
+hab ich mir die Stelle gemerkt,
+an der die Musik hätte aufhören sollen.
+Wenn es nach mir gegangen wäre.
+Genau hier war das.
+{jetzt:Weiter}
+
+# hands: flying
+[aufbau Gipfel Von drüben]
+Wenn ich da drüben am Ufer stehe, kann ich zwar sehen,
+wann ihr das Licht da oben an der Decke aufdreht.
+Aber was für eine Platte das ist,
+die würd ich jedes Mal so gerne
+{jetzt:hören}
+
+# hands: flying
+[aufbau Hülle]
+Ich hab in der Hülle noch die alte Fahrkarte.
+Die ging von zu Hause bis hierher
+und am nächsten Morgen irgendwie wieder
+{jetzt:zurück}
+
+# hands: first
+[aufbau Kante]
+Bis zum Fluss
+{jetzt:Echo}
+
+# hands: finding
+[aufbau Langsam]
+Auf der anderen Seite ist noch Platz.
+{jetzt:Rüber}
+
+# hands: finding
+[aufbau Leihe]
+Kann ich die mitnehmen?
+Die ganze
+{jetzt+decke:Decke}
+
+# hands: finding
+[aufbau Licht]
+In welcher Farbe willst du den Bass?
+{jetzt+blau:Blau}
+
+# hands: finding
+[aufbau Noch offen]
+Sag mir eine Platte, die du hier vermisst.
+Die da?
+{jetzt:Zugabe}
+
+# hands: flowing
+[aufbau Pegel]
+Den Bass {bass_weg:weg} bis zum Fenster.
+Mir fehlt er ein bisschen früher als dir.
+Ich halt noch aus.
+Du auch?
+{jetzt:Zurück}
+[kurz]
+{bass_weg:Weg}
+{jetzt:Zurück}
+
+[aufbau Reihe um Reihe]
+Eine Reihe Licht.
+Noch eine Reihe.
+Die ganze {jetzt:Decke}
+
+# hands: flying
+[aufbau Sicht]
+Wenn ich hier einen Moment das Licht {dunkel:ausmache}
+weiß ich ganz genau, wo du stehst.
+Da, wo das Fenster am hellsten ist.
+Einen Tick noch
+{jetzt+hell:heller}
+[kurz]
+{dunkel:Aus}
+{jetzt+hell:Heller}
+
+[aufbau Tauchen]
+Tief Luft holen.
+Unter Wasser {dumpf:bleiben}.
+{jetzt:Auftauchen}
+[kurz]
+{dumpf:Tief}.
+{jetzt:Luft}
+
+# hands: finding
+[aufbau Ufer]
+Was hört man drüben von der Platte?
+Den {jetzt:Bass}
+
+# hands: flowing
+[aufbau Unterwegs]
+Ich hab heute im Vorbeifahren reingeschaut.
+Genau da oben.
+Hinterm Fenster.
+War das schon
+{jetzt+gold:Gold}
+
+# hands: finding
+[aufbau Wasser]
+Wir lassen die Platte auf der Seite
+zum {jetzt:Wasser}
+
+# hands: finding
+[aufbau Weite]
+Ich halt den Regler noch ein Stück.
+Komm mal
+{jetzt:näher}
+
+# hands: flowing
+[aufbau Zug]
+Eine {bahn:Bahn} über die Brücke.
+Ich nehme ihr den letzten Takt ab.
+Sie fährt geradeaus.
+Ich fahr
+{jetzt:weiter}
+[kurz]
+{bahn:Bahn}
+{jetzt:Weiter}
+
+# hands: first
+[break Antwort]
+Nur ein {echo:Echo}
+
+[break Augen]
+{augen_zu:Augen} zu.
+Das Licht sieht man trotzdem.
+[kurz]
+{augen_zu:Zu}.
+Noch hell
+
+# hands: first
+[break Bank]
+Kurz ans Glas.
+
+# hands: finding
+[break Durch]
+Ich hör die {bahn:Bahn}
+
+[break Ein Licht]
+Ein Licht läuft allein über die {decke:Decke}.
+
+# hands: finding
+[break Einmal]
+Leise zum Fluss.
+
+# hands: flowing
+[break Farbe]
+Einmal {blau:Blau} ohne Kick.
+
+# hands: flying
+[break Hören]
+An der Scheibe würde ich jetzt gern stehen.
+Nur für diesen Ton.
+
+# hands: flying
+[break Leise]
+Wie nah man euch auf einmal {reden:reden} hört.
+
+# hands: flowing
+[break Scheibe]
+Am Glas ist es kühler.
+
+# hands: flowing
+[break Unter uns]
+Ein ganzer Takt fürs {fenster:Fenster}
+
+# hands: flying
+[break Verpasst]
+Ich weiß genau, welche Bahn ich jetzt verpasse.
+
+[drop]
+Und die ganze Decke geht auf einmal auf.
+Alles leuchtet, sogar die, die nur kurz gucken wollten.
+Drüben am Ufer gehen die Fenster auf.
+Laufen lassen, da muss jetzt keiner mehr ran.
+Alles, was Licht hat, läuft jetzt los.
+Jetzt spiegelt sich alles in allem.
+Geht immer noch.
+Genau wie damals.
+@weiter Den {hall:Hall} lassen.
+Ja, die war es.
+Ach, wieder hier.
+Da, die zwei.
+Oh, schön.
+Den Ton kenn ich von hier.
+Den Weg weiß ich noch.
+Da fahr ich wieder mit.
+Ich lass die {decke:Decke} laufen.
+Ich hab noch nicht mal zum Fenster geschaut.
+Das war das letzte Mal, dass ich gehen wollte.
+Wie konnt ich diese Seite so lange nicht spielen?
+Jetzt weiß ich, wo ich die zum ersten Mal gehört hab.
+Die {decke:Decke} dreh ich noch ein Stück dazu.
+
+[uebergang Anlegen]
+Eine legt ab.
+Eine {tausch:legt an}
+
+# hands: flying
+[uebergang Bank]
+Von der Bank kannst du gut hören, wo die eine aufhört.
+Wenn du wiederkommst, läuft die {tausch:andere}
+
+# hands: flowing
+[uebergang Beide]
+Die eine klingt noch eine Weile nach.
+Die zweite kann {tausch:rein}
+
+# hands: flowing
+[uebergang Fast]
+Du hättest sie fast nicht erkannt.
+Ich lass sie kurz {tausch:allein}
+
+# hands: flying
+[uebergang Früher]
+Zuletzt liefen die beiden andersrum.
+Ich will mal hören, wie sie sich von hier aus {tausch:ablösen}
+
+# hands: flying
+[uebergang Fähre]
+Fast wären die beiden aneinander vorbei.
+Ich halte die eine noch ein Stück.
+Jetzt {tausch:wechseln}
+
+# hands: finding
+[uebergang Glas]
+Die hier ans Fenster.
+Du bist als Nächste {tausch:dran}
+
+# hands: flying
+[uebergang Leise]
+Ich hab die neue so leise dazugelegt,
+dass ich selber noch mal hinhören muss.
+Da ist ihr {tausch:Bass}
+
+[uebergang Strömung]
+Kein Ruck.
+Nur eine andere {tausch:Strömung}
+
+# hands: flowing
+[uebergang Tiefe]
+Was da so tief bleibt, ist die erste.
+Den Rest hol ich schon {tausch:rüber}
+
+# hands: finding
+[uebergang Tür]
+Ich lass euch beide.
+Eine {tausch:übernimmt}
+
+# hands: finding
+[uebergang Über]
+Die eine bleibt hier.
+Die andere {tausch:rüber}

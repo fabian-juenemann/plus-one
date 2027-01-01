@@ -1,0 +1,553 @@
+raum: housegarden
+
+[ankommen]
+Endlich ein Raum mit Akkorden.
+Hier darf eine {rille:Platte} auch mal ausreden.
+Freitag rein, Montag raus. Dazwischen war Wetter.
+Unter den Balken.
+Warm hier.
+Buntes {fenster:Glas}
+Ein {fenster:Fenster} an.
+Bunte {fenster:Scheiben} bis oben.
+Die Lampe mit den Fransen hatten wir auch.
+Ich komm rein und riech die nasse Erde.
+Der Deckel von der Kiste kann hier aufbleiben.
+
+[groove]
+Ganz langsam den Filter {dumpf:zu}.
++ Wie ein Blick durch {dumpf+fenster:Milchglas}.
++ Und wieder {hoehen_da:klar}.
+Kick {kick_weg:raus}, alles schwimmt.
++ Und wieder {kick_da:Boden}.
+Bleib kurz auf diesem {loop:Ton}.
++ Er ist zu {loop:schön}.
++ Gut, {loop_los:weiter}.
+Kurz ohne {hall:Wände}.
+Ein {echo:Echo}, das erst am Fenster umdreht.
+Das {melodie:Klavier} darf jetzt.
+Hier noch ein Hauch {hall:Hall}, dann Finger weg.
+@75-100 Hinter den Scheiben ist {daemmerung:Tag}. Egal.
+Diese {melodie:Melodie} will nirgendwohin. Gut so.
+Alles schwebt, nur die Kick steht auf dem {boden:Boden}.
+Das schiebt nicht, das trägt.
+So klingt es, wenn keiner drängelt.
+Ich drehe hier kaum. Das wäre unhöflich.
+Hört mal, was unter der Fläche los ist.
+Einmal die {haende:Arme} hoch, nur um zu sehen, wie hoch es ist.
+Ja, die ist schön. Nein, die verleihe ich nicht.
+Da hinten {nicken:nickt} einer. Seit drei Platten.
+Einer fragt nach was Schnellerem. Nein.
+Ihr tanzt schon lange. Man sieht es nur den {fenster:Scheiben} an.
+Für die hier schleppe ich die {holz:Kiste}.
+Ihr hört richtig zu. Das merkt man hier oben.
+Zwei {stampfen:tanzen} zusammen und merken es noch nicht.
+@0-60 {regen:Regen} auf dem Dach, Bass darunter.
+@0-60 Der {regen:Regen} spielt heute die Hi-Hat.
+Auf dem {rille:Etikett} steht nur mein Vorname.
+5 Minuten Intro. Ja, das muss so.
+@50-100 Typisch: Kaum wird es schön, wird es hell.
+Um diese Zeit haben alle Pläne. Meistens am Meer.
+Zwei gründen eine {bar:Bar}. Sie kennen sich seit zehn Minuten.
+Buntes {fenster:Glas} ist gnädig. Hier sieht keiner müde aus.
+Er zieht die {kleid:Jacke} an, hört den Akkord, zieht sie aus.
+Zettel am Pult: Mehr. Sonst steht da nichts.
+Zettel am Pult: Danke. Kein Name. Den behalte ich.
+Die {laub:Blätter} glänzen.
+Komm an die {bar:Bar}
+Das {nicken:Nicken} da vorn.
+Über die {wand:Wand} hin.
+{rot:Rot} auf dem Holz.
+Ich hab noch Zeit.
+@0-30 Noch {dunkel:dunkel} draußen.
+@15-50 Die blaue {fenster:Scheibe}
+@50-75 Das erste {daemmerung:Licht}
+@75-100 Tag hinter Glas.
+Den {hall:Hall} da hinten
+Einmal {echo:nachklingen}
+Die {kick:Kick} bleibt hier
+Den Bass {bass_weg:weg}
++ Hör mal den {regen:Regen}
++ Bass wieder {bass_da:dazu}
+Eine {stimme:Stimme} dazu
+Den {regler:Fader} sachte
+Zieh die Höhen {hoehen_weg:raus}
+Jetzt das {fenster:Glas}
+Ein Ton im {hall:Raum}
+Sacht am {regler:Kanal}
+Nur {laub:Blätter}
+Ich warte.
+Komm, setz dich.
+Nur {nicken:nicken}
+Leise {reden:reden}
+Mach mal {hell:hell}
+Am {fenster:Glas} kühl.
+Ein {tropfen:Tropfen}
+Noch ein {glas:Glas}
+@15-50 Schon blau.
+@75-100 Hell im Glas.
+{hall:Hall} drüber
+Eine {melodie:Note}
+{regen:Regen} dazu
+Noch {hall:weiter}
+Den {bass:Bass} sacht
+{fenster:Glas} an
+Leiser {wind:Wind}
+Noch mal im {echo:Echo}
+Nur ein {melodie:Ton}
+Erst mal {dumpf:zu}
++ Wieder {hoehen_da:auf}
+Die {fenster:Scheiben} hol ich dazu.
+Das {laub:Blatt} da fängt Licht.
+Nur ein wenig {hell:heller}
+Ich mach das {aquarium:Aquarium} an.
+Ich tanz heut im Sitzen.
+Ich mach die Augen {augen_zu:zu}
+Ich spür den {wind:Luftzug} noch.
+Ich hör das Holz {holz:knacken}
+Für die hier bleib ich noch.
+@0-60 Der {regen:Regen} oben auf dem Dach.
+@15-50 Das Blau kommt durch die {fenster:Scheiben}
+@50-100 Das {daemmerung:Licht} reicht zum Lesen.
+@85-100 Ich brauch meine Jacke.
+Die {rille:Seite} hat noch Zeit.
+Ich mische {regen:Regen} drunter.
+Die {kick:Kick} unterm bunten Glas.
+Die {melodie:Fläche} nehm ich dazu.
+Den Filter {dumpf:zu} wie vor der Tür.
+Die Höhen {hoehen_da:auf} fürs {laub:Laub}
+Ein bisschen mehr {stimme:Stimme}
+Die {rille:Nadel} streift den Rand.
+Die {hihat:Becken} ganz nach oben.
+Einmal {dunkel:dunkel} um den Ton.
+Das hört sich im Sitzen gut an.
+Darf das so lange dauern?
+Ich hätte da noch {hall:Platz}
+Den {regler:Fader} tiefer als sonst.
+Den {bass:Bass} hör ich im Sitzen.
+Hier lass ich das Intro dran.
+Ich hör sie selten ganz.
+Ich schieb den {regler:Regler} höher.
+Auf der Hülle ist noch Sand.
+Das {fenster:Fenster} für die Höhen.
+Ein leises {klick:Klicken} darunter.
+Ein langes {echo:Echo} aufs Glas.
+Ich zieh den Filter {dumpf:zu}
++ bis ich das {laub:Laub} hör
++ und jetzt nur oben wieder {hoehen_da:auf}
+Mal der Anfang ohne {kick_weg:Kick}
+@0-60 Den {regen:Regen} lass ich laufen.
+Ein Stück von der {rille:Rückseite}
+Die hier spiele ich sonst nur zu Hause.
+Ich kann die Uhr von hier aus nicht lesen.
++ Von da unten ging das immer.
+Hast du gehört, wie die da hinten {lachen:lachen}
++ und wie das noch mit in die {rille:Platte} passt?
+Licht auf die Balken an der {decke:Decke}
++ und dann die bunten {fenster:Scheiben} dazu.
+Für den einen, der so langsam {nicken:nickt}
++ brauch ich nachher einen leisen Anfang.
+Ich hab die {rille:Platte} schon halb aus der Hülle
++ und hör noch mal genau hin, was ihr macht.
+Bei der Stelle fiel mir gestern im Bus ein,
++ dass ich sie hier noch nie gespielt hab.
+Ein bisschen {wind:Wind} in die Fransen der Lampe.
+Ich stell mein {glas:Glas} neben den Kopfhörer.
+@0-30 Ich mach es noch mal richtig {dunkel:dunkel}
+@0-60 Es kann auf dem Dach ruhig {regen:regnen}
+@15-50 Ich dachte, das Blau wär von den {fenster:Scheiben}
+@50-75 Ich such eine Hülle und es wird {daemmerung:hell}
+@85-100 Ich nehm den Rest mit nach draußen.
+Ich leg die hier auf, wenn ich wissen will,
++ ob ich noch lange bleiben möchte
++ und dann bleib ich meistens bis zum Ende.
+Den ersten Ton lass ich lange im {hall:Hall} stehen.
+Am liebsten hör ich die {rille:Platte} von der Tür.
+Bei uns zu Hause hat die kaum {bass:Bass}
++ aber hier, hör mal, hier ist Platz.
+Ich dreh die Höhen {hoehen_weg:raus} und plötzlich
++ hör ich die einzelnen Tropfen auf dem {regen:Dach}
++ ich mach erst beim nächsten wieder {hoehen_da:auf}
+Der eine {melodie:Akkord} darf hier länger bleiben.
+Wenn ich mich auf die andere Seite stelle,
++ hab ich das {fenster:Fenster} genau über der {rille:Nadel}
+Ich spiel noch mal von da, wo der Ton
++ zum ersten Mal so in den {hall:Hall} läuft.
+Ein winziger {klick:Klick} zwischen den langen Tönen.
+Ich hab den Anfang noch im Ohr, dabei
++ bin ich schon wieder an der letzten {rille:Rille}
+Das Glas hier würde ich als {hihat:Becken} nehmen.
+Den {bass:Bass} hör ich von der Bank aus besser.
+Ich bin mit dem Kopf noch in der ersten {rille:Rille}
+Ein {echo:Echo} ganz hinten zwischen die Blätter.
+Ein wenig {hall:Hall} unter die {melodie:Fläche} hier.
+Da geht noch ein wenig {rot:Rot} in den Akkord.
+Ich hör es sogar, wenn das {laub:Laub} raschelt.
+Ich schau mir die {rille:Rillen} im Fensterlicht an.
+Das Licht auf dem {regler:Fader} nehm ich als Maß.
+Hier passt der ganze lange Ausklang hin.
+
+[outfit]
+&hut Der Hut hat mehr Nächte gesehen als mein {laecheln:Mixer}.
+&zopf Der Zopf ist noch {nicken:genau} auf der Zwei.
+&bogen15b Die Haare stehen. Der {blick:Rest} tanzt.
+&hut Der Hut steht dir.
+&hut Was für ein Hut.
+&finger Schönes Silber.
+&finger Ich mag das runde Gestell.
+&grosser Den Schritt behalt ich.
+@66-88 &hut Ich grins, du {laecheln:zurück}
+&zopf Ich kenn den {haare:Zopf} von der anderen Seite.
+
+# hands: finding
+[aufbau Aufschieben]
+Ich schieb den Anfang auf.
+Wie lang?
+Bis {jetzt:jetzt}
+
+# hands: first
+[aufbau Bleiben]
+Wie lang noch?
+{jetzt:Länger}
+
+# hands: finding
+[aufbau Draußen]
+Vor der Scheibe hört die Platte auf.
+Hier
+{jetzt:weiter}
+
+# hands: finding
+[aufbau Drehung]
+Eine halbe Umdrehung noch.
+Dann
+{jetzt:loslassen}
+
+# hands: finding
+[aufbau Einmal]
+Gibst du mir den nächsten Takt?
+Den
+{jetzt:ganzen}
+
+[aufbau Fenster]
+Alle {still:Fenster} zu.
+Luft anhalten.
+{jetzt:Durchzug}
+[kurz]
+{still:Zu}.
+{jetzt:Durchzug}
+
+# hands: finding
+[aufbau Fenster]
+Das bunte Glas hat noch eine Farbe.
+{jetzt+rot:Rot}
+
+# hands: finding
+[aufbau Geduld]
+Ich wollte nur den Anfang hören.
+Jetzt die
+{jetzt:Seite}
+
+# hands: flying
+[aufbau Gipfel Bank]
+Für die eine Platte würd ich wirklich gern auf die Bank
+und neben dir sitzen, bis du zu der Stelle kommst,
+an der ich jedes Mal wieder aufstehe.
+Noch einen Moment.
+Du auch?
+{jetzt:Komm}
+
+# hands: flying
+[aufbau Gipfel Regen]
+Ich hab die hier mal bei offenem Fenster aufgenommen.
+Jetzt such ich jedes Mal im Kopfhörer die Stelle,
+wo man draußen den Regen hört.
+Der war gar nicht auf der Platte.
+{jetzt+regen:Regen}
+
+# hands: first
+[aufbau Heute]
+Für heute
+und {jetzt:morgen}
+
+# hands: flying
+[aufbau Hören]
+Du kannst nachher gern die Platte mitnehmen,
+wenn ich noch die zweite Seite spielen darf.
+Die dauert ein bisschen.
+Du hast Zeit?
+{jetzt:Bleib}
+
+# hands: finding
+[aufbau Hülle]
+Die Hülle kannst du haben.
+Die Platte
+{jetzt:bleibt}
+
+[aufbau Intro]
+Das ist nur das Intro.
+Immer noch.
+Immer noch.
+{jetzt:Kick}
+
+# hands: finding
+[aufbau Licht noch]
+Siehst du den Regler?
+Ich brauch mehr
+{jetzt+hell:Licht}
+
+# hands: first
+[aufbau Licht]
+Durch das Glas
+{jetzt+fenster:Licht}
+
+# hands: finding
+[aufbau Lücke]
+Wie lang darf denn ein Ton sein?
+So richtig
+{jetzt:lang}
+
+# hands: first
+[aufbau Meine]
+Eine für
+{jetzt:später}
+
+# hands: first
+[aufbau Oben]
+Ein Fenster
+{jetzt+fenster:hell}
+
+# hands: finding
+[aufbau Offen]
+Wie viel darf durch den Filter?
+Warte.
+{jetzt:Alles}
+
+# hands: finding
+[aufbau Regen]
+Hast du noch Platz auf der Platte?
+Für
+{jetzt+regen:Regen}
+
+# hands: flowing
+[aufbau Rückseite]
+Auf der Rückseite von dieser Platte
+ist ein Stück, das heißt genauso.
+Ich nenn es einfach
+{jetzt:Morgen}
+
+# hands: flowing
+[aufbau Sitzen]
+Ich dachte, die spielt man eher im Sitzen.
+Ich wollte mich schon setzen.
+Der erste Ton.
+{jetzt:Stehen}
+
+# hands: flying
+[aufbau Sonntag]
+Für Sonntag hatte ich mir diese Seite aufgehoben
+und ich weiß gar nicht, ob schon Sonntag ist.
+Ich seh mal kurz nach.
+Am Fenster.
+{jetzt+fenster:Licht}
+
+[aufbau Später]
+Den {bass_weg:Bass} gibt es später.
+Viel später.
+{jetzt:Ach was}
+[kurz]
+{bass_weg:Später}.
+{jetzt:Jetzt}
+
+# hands: flowing
+[aufbau Stille]
+Den Bass {bass_weg:raus} bis ich die Blätter höre.
+Ein ganz leiser {wind:Wind}
+Sonst lass ich alles
+{jetzt:offen}
+[kurz]
+{bass_weg:Weg}
+{wind:Wind}
+{jetzt:Offen}
+
+# hands: finding
+[aufbau Stück]
+Noch ein Stück von der langen Seite.
+{jetzt:Alles}
+
+# hands: flowing
+[aufbau Versetzt]
+Ich fang hier immer ein bisschen zu früh an
+mit dem nächsten Stück.
+Diesmal hör ich das
+{jetzt:Ende}
+
+# hands: finding
+[aufbau Vom Sofa]
+Vom Sofa klingt sie anders.
+Von hier
+{jetzt:weiter}
+
+# hands: first
+[aufbau Zeit]
+Erst zu Ende
+{jetzt:hören}
+
+# hands: finding
+[aufbau Zur Seite]
+Ein wenig zur Seite.
+Ich brauch das
+{jetzt+fenster:Fenster}
+
+# hands: finding
+[break Atmen]
+Der Ton darf aus.
+
+# hands: finding
+[break Blatt]
+Ganz leises {laub:Laub}
+
+[break Blätter]
+Die {wind:Blätter}.
+Dann wieder nichts.
+[kurz]
+{wind:Laub}.
+Stille.
+
+# hands: first
+[break Da]
+Bleib kurz hier.
+
+# hands: flying
+[break Farbe]
+Jetzt hör ich sogar, wie das Papier raschelt.
+
+[break Farben]
+{fenster:Farben} auf dem Boden.
+
+[break Glasdach]
+Kein Bass.
+Nur {glas:Glas} und Luft.
+
+[break Klavier]
+Ein {melodie:Klavier}.
+Weit weg.
+[kurz]
+{melodie:Töne}.
+So fern
+
+# hands: first
+[break Lang]
+Nimm dir Zeit.
+
+# hands: flying
+[break Leise]
+Ich hab die Hand schon wieder auf der Hülle.
+Kann warten.
+
+# hands: flowing
+[break Märkte]
+Noch Licht im {fenster:Glas}
+
+# hands: flowing
+[break Regen]
+@0-60 {regen:Regen} auf dem Dach.
+Den mische ich nicht.
+[kurz]
+{regen:Regen}
+Lassen
+
+# hands: flowing
+[break Scheibe]
+Einmal an die kühle {fenster:Scheibe}
+
+# hands: flying
+[break Zwischenraum]
+Der Ton eben, der darf ruhig noch ein bisschen.
+
+[drop]
+Jetzt ist alles da, und es ist trotzdem noch Platz.
+Von hier oben sieht das aus wie Gras im Wind.
+Die Platte macht auf, und dahinter ist noch ein Raum.
+Mehr passiert jetzt nicht, und mehr muss auch nicht.
+Das war die hier.
+Schon wieder wach.
+Die lasse ich an.
+Geht weit auf.
+Noch ein Stück.
+Oh, die.
+Die darf.
+Sehr gern.
+Da bleibt er.
+Die auch noch.
+Ich sitz das mal aus.
+Schön, dass du noch da bist.
+Zum Schluss noch {regen:Regen}
+So geht die Seite weiter.
+Den {hall:Hall} lass ich da.
+Das ist die Stelle, wegen der ich sie gekauft habe.
+Jetzt kann ich die andere wieder einpacken.
+Ich hab die ganze Zeit auf diesen Ton gewartet.
+Bei dem Teil hier leg ich den Kopfhörer ab.
+Ich hör sie jetzt zum ersten Mal mit euch.
+Warum spiel ich die eigentlich so selten?
+
+# hands: finding
+[uebergang Anfang]
+Eine läuft aus.
+Die andere fängt {tausch:an}
+
+# hands: flowing
+[uebergang Bank]
+Lass uns noch einen Moment so sitzen.
+Bis hier.
+Ich {tausch:wechsle}
+
+[uebergang Durchsichtig]
+Die alte Platte wird immer dünner, fast schon durchsichtig.
+Dahinter steht längst die {tausch:neue}
+
+# hands: finding
+[uebergang Fenster]
+Zwei Seiten am Fenster.
+Die nächste {tausch:bitte}
+
+# hands: flying
+[uebergang Lang]
+Ich mag das, wenn man beide für sich hören kann.
+Und dazwischen etwas, das auf keiner von beiden {tausch:steht}
+
+[uebergang Lange Blende]
+Ganz lange Blende, ganz ruhige Hand.
+Den Bass {tausch:zuletzt}
+
+# hands: flowing
+[uebergang Oben]
+Die eine klingt oben noch nach.
+Die zweite darf unten {tausch:rein}
+
+# hands: flowing
+[uebergang Spät]
+Ich lass der ersten den ganzen Schluss.
+Die zweite kann {tausch:anfangen}
+
+# hands: flying
+[uebergang Stehen]
+Der letzte Ton von der anderen Seite
+hängt mir immer noch im Ohr.
+Den nehm ich mit {tausch:rüber}
+
+# hands: flying
+[uebergang Trennen]
+Die beiden liefen vorhin schon zusammen.
+Im Kopfhörer, da hat es schon gepasst.
+Jetzt {tausch:hier}
+
+# hands: finding
+[uebergang Weich]
+Die hier noch halten.
+Und sacht {tausch:ablösen}
+
+# hands: flying
+[uebergang Ärmel]
+Wenn ich hier rübergreife, komm ich mit dem Ärmel
+immer an den anderen Fader.
+So, und jetzt {tausch:rüber}

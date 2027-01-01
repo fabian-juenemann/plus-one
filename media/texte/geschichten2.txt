@@ -1,0 +1,161 @@
+# Die Geschichten vom zweiten Abend. Dieselben Leute, eine Nacht später.
+# abend: 2 heißt, sie kommen nur am zweiten, fünften, achten Abend und so weiter.
+abend: 2
+
+raum: kstreet
+[geschichte Sonnenbrille 1]
+Die Sonnenbrille ist wieder da. Anderer Platz, gleiche Miene.
+Neben sich hält sie einen Platz frei.
+Keiner kommt.
+Also steht da jetzt ihre Tasche.
+
+[geschichte Der Große 1]
+Der Große trägt heute flache Schuhe.
+Jetzt passt er unter der Tür durch.
+Mit eingezogenem Kopf. Aber immerhin.
+
+[geschichte Zwei 1]
+Mütze und Zopf kommen heute zusammen.
+Sie haben die gleichen Socken an. Aus Versehen.
+Alle tun so, als wäre nichts.
+
+[geschichte Zwei 2]
+Die beiden haben sich einen Schritt ausgedacht.
+Links, links, Kartoffel.
+Keiner weiß, was Kartoffel ist.
+Zehn Minuten später macht die halbe Reihe Kartoffel.
+
+[geschichte Fächer 1]
+Der Fächer trägt einen Verband aus Klebeband.
+Seitdem klingt er tiefer.
+Sie sagt, er ist erwachsen geworden.
+
+[geschichte Rucksack 1]
+Hinten tanzt ein Rucksack. Darunter ist eine Frau.
+Sie war nur kurz einkaufen, sagt sie.
+Das war am Freitag.
+
+raum: rombus
+[geschichte Sonnenbrille 2]
+Jemand fragt die Sonnenbrille nach einem Taschentuch.
+Sie gibt ihm die ganze Packung.
+Mehr reden die beiden nicht.
+Für sie war das ein langes Gespräch.
+
+[geschichte Der Große 2]
+Der Große trägt heute Ohrstöpsel in Rosa.
+Sie stehen ihm.
+Er schenkt dem Neuen neben sich auch ein Paar.
+
+[geschichte Zwei 3]
+Mütze und Zopf haben sich in der Halle verloren.
+Die Mütze läuft links rum. Der Zopf läuft links rum.
+So findet man sich nie.
+
+[geschichte Zwei 4]
+Die Mütze ruft nach dem Zopf. Zu laut hier.
+Der Zopf pfeift auf zwei Fingern.
+Das hört man bis zur Rückwand.
+
+[geschichte Fächer 2]
+Da ist noch jemand mit Fächer. Ein Neuer.
+Die zwei schauen sich an wie im Western.
+Ihrer macht {faecher:klack}.
+Seiner macht auch klack. Seitdem sind sie ein Orchester.
+
+[geschichte Hausmeister 1]
+Der Hausmeister wollte nur eine Birne wechseln.
+Die Leiter steht noch da.
+Er tanzt daneben und bewacht sie.
+
+raum: kisskat
+[geschichte Sonnenbrille 3]
+Jemand bietet ihr eine Maske an.
+Sie zeigt auf ihre Sonnenbrille.
+Das ist die Maske.
+
+[geschichte Der Große 3]
+Der Große sagt, er ist heute als Baum da.
+Man sieht es nicht. Man muss es wissen.
+An ihm lehnt einer und schläft.
+Der Steuerberater.
+
+[geschichte Zwei 5]
+Der Zopf ist heute eine Meerjungfrau. Innerlich.
+Die Mütze ist der Fels.
+Er muss nichts sagen. Er ist ein Fels.
+
+[geschichte Zwei 6]
+Die Mütze hat seit Mitternacht Geburtstag.
+Der Zopf weiß es und tut ganz ahnungslos.
+Einer in Lack bringt eine Kerze auf einer Brezel.
+Pusten! Nicht so doll.
+
+[geschichte Fächer 3]
+Der Barmann hatte sich vorhin den Fächer geliehen.
+Die Theke war danach sehr aufgeräumt.
+Er gab ihn nur ungern zurück.
+
+[geschichte Schluckauf 1]
+Der Längste im Raum hat Schluckauf.
+Alle erschrecken ihn der Reihe nach.
+Am Ende hilft ein Glas Wasser, falsch herum getrunken.
+
+raum: housegarden
+[geschichte Sonnenbrille 4]
+Die mit der Sonnenbrille redet mit Herbert.
+Herbert ist der Stein im Aquarium.
+Er hört wirklich gut zu.
+
+[geschichte Der Große 4]
+Der Große passt in keinen Sessel.
+Also bleibt er stehen, neben der Lampe.
+Zum ersten Mal erzählt er was. Es geht um Tomaten.
+
+[geschichte Zwei 7]
+Mütze und Zopf streiten über eine Pflanze.
+Farn, sagt die Mütze. Palme, sagt der Zopf.
+Es ist ein Kleiderständer.
+
+[geschichte Zwei 8]
+Die Mütze schläft im Stehen.
+Der Zopf hält ihr den Kopf fest.
+So bleiben die beiden drei Platten lang.
+
+[geschichte Fächer 4]
+Sie zeigt einer Fremden, wie man den Fächer aufschlägt.
+Nicht aus dem Arm. Aus dem Handgelenk.
+Erst klemmt er.
+Dann macht es {faecher:klack}, und die Fremde strahlt.
+
+[geschichte Oma 1]
+Die eine Oma legt jetzt wirklich auf.
+Ihre Platten kommen aus einer Kuchenform.
+Nach der zweiten steht das Sofa allein da.
+
+raum: barn
+[geschichte Sonnenbrille 5]
+Ein Blatt landet auf ihrer Brille.
+Sie lässt es da.
+Die {ente:Ente} legt den Kopf schief.
+Sie auch. Und dann {laecheln:lächelt} sie.
+
+[geschichte Sonnenbrille 6]
+Ihre Tasche hat die ganze Nacht den Platz freigehalten.
+Jetzt nimmt sie die Tasche weg und schaut dich an.
+Setz dich, sagt sie. War für dich.
+
+[geschichte Der Große 5]
+Der Große steht mit den Füßen im Wasser und schläft.
+Jemand legt ihm eine Jacke um.
+Sie reicht bis zum Bauchnabel.
+
+[geschichte Zwei 9]
+Mütze und Zopf tauschen ihre Sachen zurück.
+Die Mütze behält ein Haargummi.
+Nur für den Fall.
+
+[geschichte Fächer 5]
+Sie zieht das Klebeband vom Fächer. Er hält.
+Dann macht sie Wind für eine Schnecke.
+Die Schnecke wird kein bisschen schneller.

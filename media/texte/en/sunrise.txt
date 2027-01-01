@@ -1,0 +1,238 @@
+raum: sunrise
+[ankommen]
+There is the last flight of stairs.
+I kept a warm record for this room.
+Let me get these headphones straight.
+[groove]
+An old piano sneaks into the mix.
+One {melodie:chord} and I know where we are.
+Let the {hihat:hats} dance round the bass.
+I can see a line of light by the blinds.
+Give the {stimme:voice} the whole bar.
+A little {hall:space} for the last note.
+One hand on the {regler:fader}. The other is waving.
+There is a tiny skip on my favourite side.
+I still have the first record we played outside.
+The {rille:needle} knows the way home.
+I am saving the warmest {bass:bass} for last.
+[aufbau Slats]
+Hold the last note.
+Keep your {haende:hands} up.
+{jetzt:Rise}
+[aufbau Gipfel Blinds]
+We started on a patch of wet grass.
+Now I can see the whole room waiting.
+Let the piano take one more trip around us.
+Keep the bass under it for just a moment.
+Open the blinds to the {jetzt+rollladen:day}
+[break Last]
+Listen for that little breath.
+[drop]
+@weiter Play the {melodie:piano} over the kick.
+@weiter Keep the {hihat:hats} loose.
+[uebergang Sunrise]
+The last record has a second side.
+Turn it {tausch:over}
+[ausklang]
+I brought the first record back for this.
+The last {melodie:chord} is yours.
+I can hear the stairs again.
+We owe that little speaker a drink.
+Somebody save me a seat on the train.
+[ankommen]
+The stairs end here.
+I have mud on my record bag.
+Someone take my coat.
+This booth gets the first light.
+I recognise that yellow tape.
+Mina made it up here too.
+I left a space for you by the decks.
+
+[groove]
+The slats rattle.
+I know that grin.
+Mina waves back.
+The sky turns pink.
+Karo is dancing.
+That {melodie:piano} is back.
+I catch her eye.
+My hands are warm.
+It fits at last.
+The stairs shake.
+One blind sticks.
+I ease it down.
+The {bass:bass} rolls in.
+The sun peeks in.
+I hear the train.
+The brass kicks in.
+My ring glints.
+Her heel taps twice.
+The dust lights up.
+A sleeve slips out.
+The floor tilts.
+I know this part.
+One {stimme:voice} cracks.
+The sky is clear.
+The pad hums on.
+I hear a whistle.
+The room turns gold.
+I saved this mix.
+The strings swell.
+Her eyes are shut.
+The ceiling glows.
+The {regler:fader} is warm.
+That note stays put.
+We all lean left.
+The sky has changed while we danced.
+Someone waves a paper fan.
+Karo turns to face the light.
+The blinds have a loose cord.
+A thin stripe of sun hits the keys.
+The {melodie:piano} plays a little late.
+I know who taped that lead.
+The red lead has a new jack.
+A jazz chord slips past us.
+I can hear a quiet laugh.
+Time to try the other mix.
+The kick has a soft edge.
+I roll my sleeves up too.
+We share a pair of headphones.
+Mina raises her tattooed arm.
+A {klatschen:clap} comes up the stairs.
+That last chord was a dare.
+I tap the lid of the case.
+The window catches my eye.
+The {rille:record} spins in sunlight.
+I let the {hall:tail} reach the door.
+The whole bar hums along.
+Someone pours the last cup.
+The front row splits in two.
+A bit of grit falls from my bag.
+I can see the seams in the sky.
+A red scarf lands on my case.
+The dust moves with the {kick:kick}.
+I hear a tiny buzz in one ear.
+The high note makes us wince.
+The {hihat:hats} sparkle for a beat.
+I draw a star by the title.
+The bassline knows a shortcut.
+Here comes that quiet part again.
+The first eight are somewhere in here.
+I can still see the field in my head.
+I know that squeak from the little box.
+The same song fills a much bigger room.
+There is grass in the fold of the sleeve.
+The needle jumps and lands on the beat.
+That bright stripe has reached my shoes.
+I still have a roll of that yellow tape.
+I left a little room for her favourite mix.
+Someone has tied a bow in the blind cord.
+One of the singers takes a noisy breath.
+The {stimme:choir} keeps going after the drums stop.
+A thumbprint shines on the black vinyl.
+We used to count this bit out loud.
+Karo points at me and mouths the words.
+A tram goes by in the gap between kicks.
+My hand finds the knob without a glance.
+The low end makes the ice jump in a glass.
+I can pick out eight faces in the light.
+I send an {echo:echo} all the way down the stairs.
+
+[drop]
+@weiter Leave the {melodie:piano} up.
+@weiter Keep those {haende:hands} high.
+@weiter Hold that {loop:chord}.
+@weiter Let the brass answer it.
+@weiter Give the singers room.
+@weiter Let the {bass:bass} curl round it.
+@weiter Save that {echo:echo}.
+@weiter Take the long way home.
+@weiter Watch the window now.
+@weiter Drop the snare in late.
+@weiter Mina takes the next step.
+@weiter Follow the clap upstairs.
+@weiter Roll the {hihat:hats} across it.
+@weiter Take the beat to the bar.
+@weiter Let that {hall:note} hang.
+@weiter Catch the second {kick:kick}.
+@weiter I hear you in the back.
+@weiter Keep a hand on the {regler:fader}.
+
+[break Ray]
+Light creeps under the blind.
+[break Thread]
+Only the hum of a guitar string.
+[break Steps]
+I hear shoes on the stairs.
+[break Dawn]
+There goes the first train.
+[break Mark]
+The little star on the label comes round.
+[break Close]
+I hear a soft breath on the record.
+[break Dust]
+A fleck of dust floats past my eye.
+[break Seat]
+I sit on the record case for a beat.
+
+[uebergang Seat]
+Save my seat by the {tausch:window}
+[uebergang Keys]
+The next piano is in {tausch:tune}
+[uebergang Light]
+From shade into {tausch:light}
+[uebergang Brass]
+Here come the {tausch:horns}
+[uebergang Note]
+They share a {tausch:note}
+[uebergang Train]
+Catch the morning {tausch:train}
+[uebergang Lift]
+Give the new one a {tausch:lift}
+[uebergang Field]
+Back to the {tausch:field}
+[uebergang Seam]
+Hide the {tausch:seam}
+
+[aufbau Rail]
+Hands on the rail.
+Feel it {jetzt:hum}
+[aufbau Yellow]
+Watch the yellow tape.
+Here comes {jetzt:Mina}
+[aufbau Rain]
+Remember the rain?
+Here comes the {jetzt:sun}
+[aufbau Chord]
+Let the chord stretch.
+One more {jetzt:note}
+[aufbau Feet]
+Rest those feet.
+Time to {jetzt:jump}
+[aufbau Fan]
+The paper fan stops.
+The horns come {jetzt:in}
+[aufbau Stair]
+All the way upstairs.
+One more {jetzt:step}
+[aufbau Faces]
+Eight faces in the light.
+I know them {jetzt:all}
+[aufbau Case]
+Hear the lid rattle?
+That is the {jetzt:bass}
+[aufbau Morning]
+The sky is turning pink.
+Wake {jetzt:up}
+[aufbau Dew]
+The grass was wet.
+Our shoes are {jetzt:dry}
+[aufbau Flash]
+A flash across the glass.
+Eyes {jetzt:open}
+[aufbau Home]
+The first record in my bag.
+Take us {jetzt:home}
+[aufbau Room]
+From that tiny speaker
+to this whole {jetzt:room}

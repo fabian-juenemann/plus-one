@@ -1,0 +1,12 @@
+# Wörter für Wortreihen und für die Lücken in vorlagen.txt. Alles aus Musik, Pult und Nacht.
+# Nach Lernstufen geordnet, das Spiel sucht sich selbst heraus, was gerade passt.
+Nadel Kanal Saal Knall Faden Ende Fall laden fallen landen senken öffnen lassen
+Rille Linie Kreis Fader Keller Kern Rand Serie leise leiser feiner klar frei rein drinnen
+Takt Hall Halle Höhen Stille Stelle Tiefe Filter Titel Seite Kette Detail Taste Saite Stahl Raster drehen halten hart hell tief härter tiefer
+Kick Druck Deck Licht Nacht Luft Rauch Schicht Schritt Schulter Stunde Ruhe Tunnel Funk Technik laut dunkel dicht rau lauter dunkler dichter
+Echo Ton Regler Klang Anfang Gold Sog Sound Rotation Kontakt Regen Akkord Eingang Ausgang Ohr Orgel
+Bass Beat Moment Stimme Trommel Becken Boden Beton Nebel Melodie Bogen Monitor Hammer Mono Stereo Membran Bassdrum Kabel
+Welle Wand Schwung Zug Schwelle Netz Wechsel Wucht Zentrum Zeit Satz Zwischenton Schwingung Widerhall
+Pult Platte Pegel Loop Drop Clap Puls Groove Tempo Pause Spur Impuls Vocal Kopfhörer Plattenteller Aufbau Spule
+Fläche Kanäle Übergang Verstärker Bühne Wärme Stärke Rückkopplung Lautstärke Gänsehaut Geräusch
+Synthie Rhythmus Vinyl Mixer Equalizer Sequenzer Frequenz Crossfader Oszillator Delay Hypnose Mixtape

@@ -1,0 +1,20 @@
+# Words for the decks. Initial capitals let the selector use these as titles.
+Needle Lead Fade Fader Fall Lane Sand Glass Salt Shade
+Ease Feel Knees Sneak Endless Lean Send Sends Fades Falls Dance Silk Steps Fadeout
+Silence Snare Steel Hiss Heat Hat Tide Line Ride Rain Rise
+Kick Click Clap Light Tape Dust Drum Deck Depth Detail Drone
+Floor Funk Filter Flow Flight Frequency Feedback Flash Frame
+Echo Edge End Energy Air Arc Acid Amp Angle Attack Afterglow
+Bass Beat Bell Blue Brass Break Breath Bridge Bloom Buzz
+Cut Coil Curve Chord Channel Cable Clicks Chorus Circuit Crackle
+Groove Gate Grain Glow Ghost Glide Gold Ground Gravity Grip Glasshouse
+Loop Level Lift Label Left Low Layers Laser Leak
+Moon Mist Motion Modulation Motor Mirror Mix Midnight Monitor
+Noise Notes North Night Neon Needlework
+Pulse Pad Pitch Piano Pause Pressure Phase Pattern Pocket Pop
+Quartz Quiet Queue Room Rhythm Release Reverb Record Rust Rolls
+Space Swing Sound Song Speed Static Signal Snap Switch Smoke
+Synth Sample Shaker Speaker Skyline Soul Step Sub Stone Spark
+Track Turn Tone Touch Time Tom Thunder Tension Train
+Voice Volume Vinyl Velocity Verse Vibration
+Window Wire Wave Water Wind Warmth Width Yard Yellow Zoom Zero

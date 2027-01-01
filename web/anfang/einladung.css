@@ -1,0 +1,22 @@
+/* Eine Nachricht neben der Bühne. Die Eingabe bleibt beim Pult. */
+.karo-einladung {
+ position:fixed; right:max(2.4vw,calc(50vw - 76vh)); top:calc(50vh - .41 * min(100vh,62.5vw));
+ max-width:95vw; z-index:3; pointer-events:none; user-select:none;
+ color:#f9f6f0; font:500 clamp(13px,min(1.05vw,1.9vh),22px)/1.32 Tafel,system-ui,sans-serif;
+ font-variant-numeric:tabular-nums;
+}
+.karo-text {
+ padding:.54em .94em .58em;
+ background:linear-gradient(115deg,rgba(13,14,18,.96),rgba(17,18,19,.86));
+ border-left:2px solid #e8c796; box-shadow:0 .25em 2em #0003;
+}
+.karo-gruss b { margin-right:.68em; font-weight:600; color:#e8c796; text-transform:uppercase; font-size:.88em; letter-spacing:.09em }
+.karo-gruss span { color:#f6f4f0 }
+.karo-ziel { margin-top:.15em; color:#dad9d7 }
+.karo-ziel strong { font-weight:600; color:#ffecd0; white-space:nowrap }
+@media (max-width:760px), (max-height:460px) {
+ .karo-text { font-size:clamp(11px,3.35vw,12px); padding:.3em .65em .36em }
+}
+@media (max-aspect-ratio:1/1) {
+ .karo-einladung { top:auto; bottom:calc(50vh + 31.25vw + .5em) }
+}

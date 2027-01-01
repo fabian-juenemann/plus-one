@@ -1,0 +1,60 @@
+raum: weg
+[ankommen]
+Watch the step.
+The door swings both ways.
+One hand on the case.
+[groove]
+Follow the {schritte:footsteps}.
+The tiles give every step a tail.
+The record bag keeps knocking my knee.
+That green sign points the other way.
+Mind the latch on the steel door.
+One wheel on this case has a swing to it.
+The tube overhead hums a steady note.
+The bass gets through two doors.
+I can feel the next room in the handle.
+Even the pipes have a rhythm.
+Wet soles on the tiles.
+I count the steps in fours.
+The kick comes through the hinges.
+You take the front. I have the back.
+My stamp is coming off on the handle.
+The other side is running faster.
+I can hear two kicks through this wall.
+That coat hook catches every cable.
+The door closes on the offbeat.
+Here comes the next room.
+[ausklang]
+Last turn before the exit.
+Keep the case upright.
+[groove]
+The rail is cold.
+The door sticks.
+I hear the stairs creak.
+I lift the case.
+The handle slips.
+I count each step.
+The floor is wet.
+I see the exit sign.
+A key turns in the lock.
+I wait on the landing.
+The latch clicks twice.
+My bag catches on the rail.
+The door is heavy on this side.
+I follow the sound of the kick.
+The hall is cooler than the booth.
+I stop to tie a lace.
+A {schritte:footstep} echoes in the stairwell.
+Someone holds the door with one boot.
+We trade places on the landing.
+The bass rattles a row of coat hooks.
+The paint on the handrail feels new.
+The lift is full of empty cases.
+I keep the box close to my chest.
+My left shoe squeaks on every other step.
+We turn the case to get it through.
+I feel a draught under the door.
+The last light takes a second to come on.
+I can hear a new tune up ahead.
+Two sets of footsteps fall into time.
+The kick from the last room fades.

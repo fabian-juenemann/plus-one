@@ -1,0 +1,111 @@
++One · 05
+
+Free for everyone learning to touch type. This edition with its included
+media is for non-commercial use only. Each component retains its own terms.
+
+Our game code is licensed under the GNU General Public License, version 3
+only (GPL-3.0-only). See LICENSE. Media terms do not restrict GPL rights
+in the code. The matching source package includes build instructions in
+README.md. Source and licence notices are available at
+https://github.com/fabian-juenemann/plus-one
+
+The Plus One project team licenses its original 3D models, venue designs,
+graphics, textures, posters, comic art and accompanying story text under
+CC BY-NC 4.0 to the extent it holds those rights, including embedded works.
+Credit the creator and source, link to the licence and indicate changes.
+Suggested attribution
+
+Plus One · Project team · Edition 05 · CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+See licenses/CC-BY-NC-4.0.txt.
+
+Music and adaptations follow the terms for each track. See F4 and
+docs/MUSIC.md for sources, licences and changes. Individual credits cover
+sound effects, speech, third-party material, motion data, fonts and word
+data, including embedded content. See docs/MEDIA.md. Salt Engine retains
+Apache 2.0 with the notices below. The standalone werkzeuge/platte.py
+importer and original instructions retain Apache 2.0, see
+licenses/Apache-2.0.txt.
+
+Deutsch
+
+Kostenlos für alle, die Zehnfingerschreiben lernen möchten.
+Die Fassung mit den enthaltenen Medien ist nur zur nichtkommerziellen
+Nutzung bestimmt. Für die einzelnen Bestandteile gelten folgende Regeln.
+
+Eigener Spielcode
+Der eigene Spielcode steht unter der GNU General Public License, Version 3
+(GPL-3.0-only). Der vollständige Text steht in LICENSE. Die Medienbedingungen
+schränken die Rechte am GPL-Code nicht ein. Der Quelltext zur Browserfassung
+liegt im zugehörigen Quellpaket 05. README.de.md beschreibt den Bau.
+
+Eigene Gestaltung
+Plus One Projektteam, 2026. Eigene 3D-Modelle, Raumgestaltung, Grafiken,
+Texturen, Plakate, Comicbilder und zugehörige Erzähltexte stehen im Umfang
+der eigenen Rechte unter CC BY-NC 4.0. Das gilt auch für eingebettete Werke.
+Bei Weitergabe Urheber, Quelle und Lizenz nennen und Änderungen kenntlich
+machen. Beispiel für die Nennung
+
+Plus One · Projektteam · Fassung 05 · CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+Lizenztext in licenses/CC-BY-NC-4.0.txt
+
+Getrennte Bestandteile
+Musik und ihre Bearbeitungen behalten die Bedingungen des jeweiligen Titels.
+F4 und docs/MUSIK.md nennen Quellen, Lizenzen und Änderungen. Für Geräusche,
+Stimmen, fremde Vorlagen, Bewegungsdaten, Schriften und Wortdaten gelten die
+Einzelnachweise, auch bei Einbettung in Spielcode. Siehe docs/MEDIEN.md.
+Salt Engine behält Apache 2.0 samt den unten genannten Hinweisen.
+Die eigenständige Importhilfe werkzeuge/platte.py und die eigenen Anleitungen
+behalten Apache 2.0, siehe licenses/Apache-2.0.txt.
+
+Software
+
+Salt Engine 2.3.0 (saltkit-webgl)
+Copyright 2026 Fabian Juenemann
+https://github.com/fabian-juenemann/salt-engine
+Apache License, Version 2.0 · https://www.apache.org/licenses/LICENSE-2.0
+Plus One contains modified copies of engine/lens.js and engine/haze-field.js.
+The engine modules are bundled for the web. See licenses/Salt-Engine.txt
+for the changes, complete Salt NOTICE and third-party notices, including
+the original individual attributions. Some entries describe optional
+components or examples from the engine distribution.
+
+Three.js 0.187.0 (r187), including Pass.js
+Copyright © 2010-2026 three.js authors
+MIT · licenses/Three.txt
+https://github.com/mrdoob/three.js/commit/7e89746a687bb88271253698fa108b1dd59825d0
+
+Fonts · SIL Open Font License 1.1
+
+Atkinson Hyperlegible Next 2.001
+Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors
+Latin variable upright subset from Fontsource 5.2.5. WOFF2 file renamed.
+licenses/Atkinson.txt and licenses/atkinson-LICENSE.txt
+
+Saira Stencil One 1.004
+Copyright 2019 The Saira Stencil Project Authors
+Hector Gatti · Omnibus-Type
+licenses/Saira.txt
+
+EMS Allure and EMS Delight
+Sheldon B. Michaels · SVG conversion by Windell H. Oskay
+Derived from Allura by Rob Leuschke, TypeSETit, and Delius by Natalia Raices.
+See licenses/EMS.txt and licenses/OFL.txt for original credits, copyright
+and reserved font names, including the credit to Igino Marini.
+
+Word data
+
+daten/saetze.json · Tatoeba · CC BY 2.0 FR
+https://tatoeba.org/
+https://creativecommons.org/licenses/by/2.0/fr/
+Selection of 230 sentences, cue word markup and updated internal venue
+identifiers. The original sentence IDs and credits are retained.
+See licenses/Tatoeba.txt for individual names and source links.
+
+daten/woerter.json · FrequencyWords 2018 DE
+Hermit Dave · OpenSubtitles 2018
+https://github.com/hermitdave/FrequencyWords
+https://creativecommons.org/licenses/by-sa/4.0/
+The adapted list of 3,989 words with adjusted capitalization remains
+under Creative Commons Attribution-ShareAlike 4.0 International.

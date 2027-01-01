@@ -1,0 +1,351 @@
+raum: kisskat
+
+[ankommen]
+Bring your own rhythm.
+Take all the space you need.
+That colour suits this {bass:bass}.
+Coats off, masks on.
+Even the {kick:kick} dressed up.
+Ask first. Then dance.
+You can hear the heels from the booth.
+You bring the feathers. I brought the speed.
+A little {schwarzlicht:UV} for the white seams.
+Good evening, trouble.
+
+[groove]
+Set the pace.
+Cut it close to the snare.
+Stay on my heels.
+That {kick:kick} means business.
+Just a shade late.
+This record walks in backwards.
+Slide into it.
+The hats are razor sharp.
+Fast suits you.
+Leave a gap for the clap.
+A clean {regler:fader} cut.
+Somebody taught that {bass:bassline} manners.
+
+Make it {rot:red}.
+The bass has a dress code.
+Velvet or vinyl?
+Soften the {hoehen_weg:highs} a touch.
+Keep it sleek.
+Try doing that turn in platform boots.
+Watch the seams.
+The zip is in perfect time.
+Lose the jacket.
+The snare needs more bite.
+More {gold:gold}, please.
+A little swing on the second snare.
+
+Hold that pose.
+I want your heels on two.
+No photos here.
+Can you hear me at the {bar:bar}?
+Your turn to lead.
+I can hear a buckle keeping time.
+Trust the pause.
+A whole beat of {still:silence}.
+Watch that hem.
+That entrance took style.
+Raise those {haende:hands}.
+A slow turn looks wicked at this speed.
+
+More {hihat:hats} up top.
+Keep the low end tight.
+Easy on the EQ.
+That synth has sharp edges.
+Half time, please.
+I know that {stimme:voice} from another mix.
+Go on, surprise me.
+The clap comes in sideways.
+On tiptoe now.
+Slide under the downbeat.
+Lose the {kick_weg:drums}.
+See how much room that bassline needs.
+
+A flash of silver.
+Light the painted {wand:wall}.
+Is that a cape?
+You make black look loud.
+More room to spin.
+The mirror ball has serious competition.
+Catch the {kugel:sparkle}.
+That red silk moves so well.
+Keep your mask on.
+A train of sequins goes by.
+Follow the dots.
+Let the {decke:ceiling} show you where to look.
+
+Too fast for doubt.
+That note is pure theatre.
+The bass can wait.
+Catch the {loop:loop} on the turn.
+I meant to do that.
+Let the drums run ahead of the tune.
+A {nicken:nod} says yes.
+Can you feel the triplets?
+Double time now.
+The lead comes in barefoot.
+Mute the {bass_weg:bass}.
+You get the rhythm, I get the blame.
+
+Ask me nicely.
+This mix wants an audience.
+I saw that {laecheln:smile}.
+Who needs a guest list?
+Take a bow.
+Even the claps sound overdressed tonight.
+No dress rehearsal.
+Glitter on my cue button?
+Turn on the {nebel:haze}.
+The snare is showing off.
+Keep the snare dry.
+Even the {rille:needle} came in polished shoes.
+
+Let it soar.
+Do you hear the {melodie:strings}?
+Clear the runway.
+The bass takes long steps.
+Let the pad swell.
+We can go slower and still hit harder.
+Pure drama.
+Give the chords some {hall:space}.
+Just one octave.
+The kick plays it straight.
+Throw an {echo:echo}.
+Hear how the last hit changes shape.
+
+Eyes on me.
+Save the big move for four.
+Fan me, please.
+Do the heels come in my size?
+Harder on the one.
+Give the first row a wash of {blau:blue}.
+Push the mids up.
+I want the rougher mix.
+The {boden:floor} is yours.
+Make that last step count.
+Hold my place.
+That {faecher:fan} snaps right on the offbeat.
+
+Back to the hook.
+Leave the glitter in the mix.
+One {klatschen:clap} for luck.
+That bass has quite a strut.
+Hear the buzz?
+The kick leaves a mark on the velvet.
+Stay for the flip.
+A little {schwarzlicht:UV} on the cuffs.
+Slow on the turn.
+These chords know no shame.
+Twist the {regler:dial}.
+My headphones are full of your heels.
+
+[drop]
+@weiter Give that {bass:bass} a little space.
+@weiter Save a {klatschen:clap} for the next bar.
+@weiter Ride the kick through the turn.
+@weiter Let the strings climb.
+@weiter Catch the high note.
+@weiter Keep the {hihat:hats} wide open.
+@weiter Go easy on the next cut.
+@weiter Leave the melody on top.
+@weiter Take the long way round the floor.
+@weiter Follow the snare into the next eight.
+There go the heels.
+Even the back row gets the full bassline.
+This is what we got dressed up for.
+The {kugel:mirror ball} can barely keep up.
+You make that speed look easy.
+What a place for a key change.
+From velvet to steel in one beat.
+The low end goes right through the platform.
+All that glitter and I can still see your {haende:hands}.
+Now the drums get a solo.
+
+[aufbau Colour]
+Pick your colour.
+I am going with {rot:red}.
+{jetzt:Turn}
+[kurz]
+{rot:Red}.
+{jetzt:Turn}
+
+[aufbau Zip]
+All zipped up?
+Hold tight.
+{jetzt:Let it rip}
+[kurz]
+{jetzt:Let it rip}
+
+[aufbau Heels]
+One high heel.
+Then the other.
+Now {jetzt:both}
+
+[aufbau Mirror]
+Face the mirror.
+Take one step.
+Straight {jetzt:through}
+
+[aufbau Velvet]
+Filter {dumpf:down}.
+Nothing but velvet.
+Let the curtain {jetzt:rise}
+[kurz]
+{dumpf:Soft}.
+{jetzt:Rise}
+
+[aufbau Poise]
+Stand up straight.
+Chin up.
+Now go {jetzt:wild}
+
+[aufbau Fan]
+Fold that fan.
+Wait for my cue.
+One sharp {jetzt:snap}
+
+[aufbau Polite]
+Say please.
+Once more, with feeling.
+{jetzt:Granted}
+
+[aufbau Hem]
+Hold the hem.
+Clear a little space.
+And {jetzt:spin}
+
+[aufbau Heat]
+Too warm for leather?
+Good.
+More {jetzt:heat}
+
+[aufbau Flash]
+Just the {schwarzlicht:UV}.
+Find the white thread.
+Let it {jetzt:glow}
+[kurz]
+{schwarzlicht:UV} on.
+{jetzt:Glow}
+
+[aufbau Late]
+I know when you expect it.
+Right here.
+You can wait.
+Now {jetzt:move}
+
+[aufbau Runway]
+Walk slowly.
+Yes, at this tempo.
+Make an {jetzt:entrance}
+
+[aufbau Signature]
+One last beat.
+Who has the highest heels?
+Make it {jetzt:count}
+
+[aufbau Gipfel Glitter]
+I found a speck of glitter on this record.
+I tried to brush it off before the set.
+Then I saw the same colour on your jacket.
+I left it right there in the groove.
+Take it for a {jetzt:spin}
+
+[aufbau Gipfel Steps]
+I took the drums out to hear your heels.
+One pair kept going through the quiet.
+I had a much faster record lined up.
+Then I heard where you put the second step.
+We go at your {jetzt:pace}
+
+[break Frame]
+A little room for the {stimme:voice}.
+
+[break Silk]
+Hear the silk move?
+I can.
+
+[break Heel]
+One heel on the floor.
+Keep it there.
+
+[break Pin]
+Someone needs a safety pin.
+Take mine.
+
+[break High note]
+Just that high note.
+Let it hang.
+
+[break Hush]
+The fan goes quiet.
+
+[break Lining]
+The lining is silver too.
+
+[break Whisper]
+I can hear you whisper.
+All the way from the {bar:bar}.
+
+[break Space]
+Rest those {augen_zu:eyes}.
+I have the count.
+
+[uebergang Turn]
+Keep the swing and change the record.
+Your {tausch:turn}
+
+[uebergang Wardrobe]
+This one came in velvet.
+The next wears {tausch:vinyl}
+
+[uebergang Catwalk]
+One more length of the runway.
+Change {tausch:sides}
+
+[uebergang Thread]
+Hold on to that last high note.
+It runs right into the next {tausch:track}
+
+[uebergang Pitch]
+I have both kicks lined up.
+Time to trade {tausch:basslines}
+
+[uebergang Booth]
+Left hand on the outgoing tune.
+Right hand on the new {tausch:fader}
+
+[uebergang Bow]
+Let the old one take a bow.
+The floor is {tausch:yours}
+
+[uebergang Mirror]
+Two records facing each other.
+Keep the one in the {tausch:mirror}
+
+[uebergang Pace]
+The shoes stay on.
+The tempo goes up a {tausch:notch}
+
+[uebergang Cut]
+The new drums are already here.
+Make the {tausch:cut}
+
+[ausklang]
+I found a sequin in the mixer.
+Keep the mask if you like.
+One last turn under the mirror ball.
+Leave the heels on till the last note.
+
+[outfit]
+&bogen9b Those turquoise feathers deserve an entrance.
+&bogen9a Silver right up to the collar. Beautiful.
+&bogen10b Those silver gloves go all the way up.
+&bogen8a Red vinyl and glitter. I like your style.
+&bogen15b That pink hair is impossible to miss.
+&bogen8b I salute the purple top hat.
+&brille Those slim frames are just right.
+&bogen9b The red hair and the feathers work together.

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Sources &amp; licenses · +One</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="quellen.css">
+  <script defer src="nachweise.js"></script>
+  <script defer src="quellen.js"></script>
+</head>
+<body id="oben">
+  <header>
+    <div class="marke"><div>+One</div><span>Non-commercial</span></div>
+    <nav aria-label="Language">
+      <a href="./index.html?lang=de" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+      <a href="./index.html?lang=en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+    </nav>
+  </header>
+  <main>
+    <div class="kopf">
+      <div class="platte" aria-hidden="true"></div>
+      <h1>Sources <span>&amp;</span> licenses</h1>
+    </div>
+    <noscript>
+      <p>Enable JavaScript to read the credits.</p>
+      <p lang="de">Aktiviere JavaScript, um die Nachweise zu lesen.</p>
+    </noscript>
+    <div role="search" hidden>
+      <label class="suche">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15 L22 22"/></svg>
+        <input type="search" autocomplete="off" spellcheck="false" aria-label="Search credits">
+      </label>
+      <select id="typ" aria-label="Category"></select>
+      <select id="lizenz" aria-label="License"></select>
+    </div>
+    <div class="stand">
+      <p role="status" aria-atomic="true"></p>
+      <button hidden type="button"></button>
+    </div>
+    <div id="liste"></div>
+  </main>
+  <footer>
+    <a href="#oben">Back to top ↑</a>
+  </footer>
+</body>
+</html>

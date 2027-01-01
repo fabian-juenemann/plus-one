@@ -1,0 +1,185 @@
+# Zurufe aus der Menge. Erst einer, dann ein paar, dann viele.
+# Entscheidung vom 25.12.2026: nicht gesprochen und nicht gezeigt. Die Menge ruft ohne Worte ({rufe:...}), die Antwort des DJs tippt der Spieler, siehe „Die Menge ruft“ in den Raumdateien.
+# Nur wenn gerade etwas gelungen ist oder im Raum etwas passiert ist. Nie, wenn jemand sich vertippt hat, und nie ein Wort darüber.
+# 1 einer ruft   2 ein paar, kurz danach, von woanders   3 viele, nur nach großen Stellen
+# f Frau, m Mann, beides fehlt: egal. | trennt Stimmen, die sich überlappen dürfen. (nah) (fern) (heiser) (lachend) sagt, wie es klingt.
+# Höchstens vier Wörter je Ruf. Höchstens ein Zuruf in zwei Minuten, nach einem Drop öfter. Kein Ruf zweimal am selben Abend.
+
+[drop]
+1 m Alter!
+2 f Ja! | m Ja, genau der!
+3 Hey! Hey! Hey!
+
+1 f Da ist er!
+2 m Endlich! | f Ja!
+3 Oh! Oh! Oh!
+
+1 m (heiser) Ja, Mann!
+2 m Jawoll! | f Weiter!
+
+1 f Oh, der!
+2 m Genau der! | f Weiter!
+
+1 m Was ist das denn?
+2 f Lauter! | m Lauter!
+3 Lauter! Lauter!
+
+1 f Mein Bier!
+2 m Egal! | f (lachend) Meins auch!
+
+1 m (fern) Hier hinten auch!
+2 f Hier auch! | m Und hier!
+
+1 f Oh, der ist fies!
+2 m Ganz fies! | f Lass ihn!
+
+[gipfel]
+1 f Das ist sie!
+2 m Das ist die! | f Die kenn ich! | m Leise, hör zu!
+3 Oh! Oh! Oh! Oh!
+
+1 m Nicht so kurz diesmal!
+2 f Der geht noch! | m Weiter!
+3 Weiter! Weiter! Weiter!
+
+1 f Wo waren wir eben?
+2 m Hier! | f Weiter oben!
+3 Hey! Hey! Hey! Hey!
+
+[hereingelegt]
+1 m (lachend) Du Hund!
+2 f Frech! | m Noch mal!
+3 Komm! Komm! Komm!
+
+1 f Wo bleibt er?
+2 m Gib her! | f Komm schon!
+
+1 m Der spielt mit uns!
+2 f Soll er! | m Gern!
+
+[stille]
+1 f (fern) Atmen!
+2 m (lachend) Kann nicht!
+
+1 m Psst!
+2 f Psst! | m Psst!
+
+1 f Jetzt!
+2 m Noch nicht! | f Doch, jetzt!
+
+[bass weg]
+1 m Fehlt da nicht was?
+2 f Warte! | m Gleich!
+
+1 f Gib ihn wieder her!
+2 m Bitte! | f Danke!
+
+[bass da]
+1 m Da isser!
+2 f Da! | m Da ist er ja!
+
+1 f Oh, tief!
+2 m Spürst du das? | f Und wie!
+
+[kick weg]
+1 f Wer zählt?
+2 m Drei! | f Vier!
+
+[loop]
+1 m Hängt der?
+2 f Der soll so! | m Lass ihn hängen!
+
+[echo]
+1 f Hallo?
+2 m Hallo! | f Hallo! | m Hallo!
+
+[dunkel]
+1 m Licht aus war gut!
+2 f Bleib so! | m Lass aus!
+
+1 f (nah) Wer war das?
+2 m Ich nicht! | f (lachend) Ich auch nicht!
+
+[nebel]
+1 m Ich seh nichts!
+2 f Brauchst du auch nicht! | m Stimmt!
+
+1 f Wo seid ihr?
+2 m Hier! | f Hier! | m Immer noch hier!
+
+[neue platte]
+1 f Was läuft da?
+2 m Keine Ahnung! | f Egal, bleib!
+
+1 m Hast du das gemerkt?
+2 f Was denn? | m Eben!
+
+[viele gute zeilen]
+1 m Wie lang spielt der noch?
+2 f Hoffentlich lang! | m Bis acht!
+3 Hey! Hey! Hey!
+
+1 f Sieht der mal hoch?
+2 m Der hat zu tun!
+
+1 m Lass den nicht weg!
+2 f Tür zu! | m Der bleibt!
+
+[lob fürs outfit]
+1 f Danke!
+2 m Hat recht! | f Steht dir!
+
+1 m Meinst du mich?
+2 f Wen denn sonst?
+
+[ankommen]
+1 f Da bist du ja!
+2 m Na endlich! | f Leg los!
+
+1 m Wer ist das?
+2 f Wart ab!
+
+[letzte platte]
+1 f Einen noch!
+2 m Einen! | f Einen noch!
+3 Noch einen! Noch einen! Noch einen!
+
+1 m Ich hab morgen frei!
+2 f Es ist morgen! | m (lachend) Eben!
+
+[raum kstreet]
+1 m (fern) Kommt da noch wer?
+2 f Rückt auf! | m Noch enger?
+
+[raum rombus]
+1 m Das kam von unten!
+2 m Ich steh drauf! | f Ich auch!
+
+[raum kisskat]
+1 f Dreh dich mal!
+2 m Zu eng! | f Geht doch!
+
+[raum berghall]
+1 m (fern) Welcher Tag?
+2 f Sonntag! | m Immer noch?
+
+1 f Bleibst du?
+2 m Ich wohn hier!
+
+[raum waterbridge]
+1 f Guck mal hoch!
+2 m Seit einer Stunde!
+
+1 m Die Sonne!
+2 f Pst! | m Tu so, als ob nicht!
+
+[raum housegarden]
+1 f Mach die Augen zu!
+2 m Schon längst! | f Schön, oder?
+
+[raum barn]
+1 m (heiser) Ist es hell?
+2 f Schon lange! | m Egal!
+
+1 f Wer hat Hunger?
+2 m Später! | f Erst tanzen!

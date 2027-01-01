@@ -1,0 +1,6 @@
+{"raum":"sunrise","name":"sunrise","wirkungen":{"jalousie":[0],"glaeser":[1,2,3,4]},"datei":"klangsatz.webm","rate":48000,"kanaele":1,"sekunden":4.221,"marke":0.05,"bezug_lufs80":-20.0,"instrumente":{"jalousie":{"rolle":"wirkung","klaenge":[0]},"glaeser":{"rolle":"wirkung","klaenge":[1,2,3,4]}},"klaenge":[
+{"instrument":"jalousie","rolle":"wirkung","wirkung":"jalousie","name":"bsb-1498-rollladen-auf_1","start":0.101,"dauer":2.2,"pegel":-1.72},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-rattle-01_1","start":2.361,"dauer":0.41,"pegel":-6.57},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-rattle-02_1","start":2.821,"dauer":0.419312,"pegel":-6.71},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-chink_1","start":3.301,"dauer":0.38,"pegel":-9.22},
+{"instrument":"glaeser","rolle":"wirkung","wirkung":"glaeser","name":"glass-tap_1","start":3.741,"dauer":0.34,"pegel":-6.11}]}
